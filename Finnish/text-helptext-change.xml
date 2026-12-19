@@ -643,9 +643,9 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_NATIONAL_AMBITION</zType>
-		<fi>Kansalliset tavoitteet ovat link(VICTORY_AMBITION,1) viimeinen välttämätön osa. Muut tavoitteet liittyvät tiettyyn johtajaan, mutta kansalliset tavoitteet ovat erityisiä ja laajempia: ne pysyvät voimassa sen sijaan, että niistä tulisi link(CONCEPT_LEGACY,11). Niitä voi olla aktiivisena vain yksi kerrallaan.
+		<fi>Kansalliset tavoitteet ovat {lowercase:link(VICTORY_AMBITION,1)} viimeinen välttämätön osa. Muut tavoitteet liittyvät tiettyyn johtajaan, mutta kansalliset tavoitteet ovat erityisiä ja laajempia: ne pysyvät voimassa sen sijaan, että niistä tulisi {lowercase:link(CONCEPT_LEGACY,11)}. Niitä voi olla aktiivisena vain yksi kerrallaan.
 
-Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavoitetta viimeiseksi huipennukseksi. Kansallinen tavoite voidaan kuitenkin joskus tarjota ja saavuttaa jo aiemmin, mikä helpottaa ratkaisevasti link(VICTORY_AMBITION,1) tavoittelua.</fi>
+Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavoitetta viimeiseksi huipennukseksi. Kansallinen tavoite voidaan kuitenkin joskus tarjota ja saavuttaa jo aiemmin, mikä helpottaa ratkaisevasti {lowercase:link(VICTORY_AMBITION,1)} tavoittelua.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_AMBITIONS_FINISHED_ALL</zType>
@@ -2013,7 +2013,7 @@ Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavo
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_FORTIFY</zType>
-		<fi>Yksikön link(CONCEPT_FORTIFY)
+		<fi>Yksikön {lowercase:link(CONCEPT_FORTIFY)}
 Saa {0_amount} aikayksikössä {1_turnScale}, enintään {2_max} %. Enimmäistasolla yksikkö tekee vastahyökkäyksen lähitaistelussa.</fi>
 	</Entry>
 	<Entry>
@@ -2123,7 +2123,7 @@ Saa {0_amount} aikayksikössä {1_turnScale}, enintään {2_max} %. Enimmäistas
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_SLEEP</zType>
 		<fi>Nuku (kunnes yksikköä liikutetaan, siihen hyökätään tai se paranee)
-({0_value} link(CONCEPT_HP,13) aikayksikössä {1_turnScale})</fi>
+({0_value} {lowercase:link(CONCEPT_HP,13)} aikayksikössä {1_turnScale})</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_SLEEP_HEALED</zType>
@@ -2783,59 +2783,59 @@ Saa {0_amount} aikayksikössä {1_turnScale}, enintään {2_max} %. Enimmäistas
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_ORDERS</zType>
-		<fi>Yksiköt voivat liikkua useita kertoja vuorossa, mutta jokainen liike kuluttaa yhden link(YIELD_ORDERS,1). Myös muut toimet, kuten hyökkääminen ja rakentaminen, kuluttavat link(YIELD_ORDERS,13).
+		<fi>Yksiköt voivat liikkua useita kertoja vuorossa, mutta jokainen liike kuluttaa yhden {lowercase:link(YIELD_ORDERS,1)}. Myös muut toimet, kuten hyökkääminen ja rakentaminen, kuluttavat {lowercase:link(YIELD_ORDERS,13)}.
 
-Jäljellä olevat link(YIELD_ORDERS,11) näkyvät ruudun vasemmassa alakulmassa johtajasi muotokuvan oikealla puolella. Harkitse tarkkaan, käytätkö link(YIELD_ORDERS,13) ensisijaisesti rakentamiseen, taisteluun vai liikkumiseen.
+Jäljellä olevat {lowercase:link(YIELD_ORDERS,11)} näkyvät ruudun vasemmassa alakulmassa johtajasi muotokuvan oikealla puolella. Harkitse tarkkaan, käytätkö {lowercase:link(YIELD_ORDERS,13)} ensisijaisesti rakentamiseen, taisteluun vai liikkumiseen.
 		
-Vuoron lopussa käyttämättömät link(YIELD_ORDERS,11) vaihdetaan link(YIELD_MONEY,10).
+Vuoron lopussa käyttämättömät {lowercase:link(YIELD_ORDERS,11)} vaihdetaan {lowercase:link(YIELD_MONEY,10)}.
 
-Yksiköt eivät voi toimia ilman link(YIELD_ORDERS,2), jolla annat niille käskyjä. Saat lisää link(YIELD_ORDERS,13) jokaisen vuoron alussa, mutta voit tarvittaessa käyttää int(TRAINING_PER_ORDER) link(YIELD_TRAINING,2) saadaksesi yhden uuden link(YIELD_ORDERS,1).
+Yksiköt eivät voi toimia ilman {lowercase:link(YIELD_ORDERS,2)}, jolla annat niille käskyjä. Saat lisää {lowercase:link(YIELD_ORDERS,13)} jokaisen vuoron alussa, mutta voit tarvittaessa käyttää int(TRAINING_PER_ORDER) {lowercase:link(YIELD_TRAINING,2)} saadaksesi yhden uuden {lowercase:link(YIELD_ORDERS,1)}.
 
-Tärkein link(YIELD_ORDERS,12) lähde on icon(YIELD_LEGITIMACY)link(CONCEPT_LEGITIMACY).</fi>
+Tärkein {lowercase:link(YIELD_ORDERS,12)} lähde on icon(YIELD_LEGITIMACY){lowercase:link(CONCEPT_LEGITIMACY)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_SCOUTS</zType>
-		<fi>link(UNIT_SCOUT,11) ovat erinomaisia löytöretkeilijöitä, jotka näkevät tuntemattomaan kauemmas kuin muut yksiköt. He voivat myös piiloutua link(VEGETATION_TREES,5), mikä tekee heistä korvaamattomia vihollisen hyökkäyksistä varoittajia.
+		<fi>link(UNIT_SCOUT,11) ovat erinomaisia löytöretkeilijöitä, jotka näkevät tuntemattomaan kauemmas kuin muut yksiköt. He voivat myös piiloutua {lowercase:link(VEGETATION_TREES,5)}, mikä tekee heistä korvaamattomia vihollisen hyökkäyksistä varoittajia.
 
-Lähetä link(UNIT_SCOUT,13) erämaahan etsimään uusia link(IMPROVEMENT_CITY_SITE,13) ja salaperäisiä link(IMPROVEMENT_ANCIENT_RUINS,13). link(UNIT_SCOUT,11) sekä link(UNIT_SETTLER,11) ja link(UNIT_WORKER,11) voivat myös suorittaa toiminnon link(CONCEPT_HARVEST_RESOURCE).</fi>
+Lähetä {lowercase:link(UNIT_SCOUT,13)} erämaahan etsimään uusia {lowercase:link(IMPROVEMENT_CITY_SITE,13)} ja salaperäisiä {lowercase:link(IMPROVEMENT_ANCIENT_RUINS,13)}. link(UNIT_SCOUT,11) sekä {lowercase:link(UNIT_SETTLER,11)} ja {lowercase:link(UNIT_WORKER,11)} voivat myös suorittaa toiminnon {lowercase:link(CONCEPT_HARVEST_RESOURCE)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_AGENTS</zType>
-		<fi>Jos neuvostossasi on link(COUNCIL_SPYMASTER), voit perustaa link(CONCEPT_AGENT_NETWORK,1) kilpailevaan kaupunkiin link(UNIT_SCOUT,1) avulla. Tiedustelija kuluu samalla tilapäisesti. Kun siirrät link(UNIT_SCOUT,1) kaupungin alueen viereen, link(CONCEPT_AGENT_NETWORK,1) painike icon(CREATE_AGENT_NETWORK) aktivoituu vasemman reunan yksikköpaneelissa. 
+		<fi>Jos neuvostossasi on {lowercase:link(COUNCIL_SPYMASTER)}, voit perustaa {lowercase:link(CONCEPT_AGENT_NETWORK,1)} kilpailevaan kaupunkiin {lowercase:link(UNIT_SCOUT,1)} avulla. Tiedustelija kuluu samalla tilapäisesti. Kun siirrät {lowercase:link(UNIT_SCOUT,1)} kaupungin alueen viereen, {lowercase:link(CONCEPT_AGENT_NETWORK,1)} painike icon(CREATE_AGENT_NETWORK) aktivoituu vasemman reunan yksikköpaneelissa. 
 
-Kun olet perustanut link(CONCEPT_AGENT_NETWORK,1) kaupunkiin, voit nimittää sinne sopivan henkilön paikalliseksi link(CONCEPT_AGENT,10). Napsauta sitä varten link(CONCEPT_AGENT,1) painiketta icon(AGENT_HIGHLIGHTED) kaupungin tunnuksen alapuolella.
+Kun olet perustanut {lowercase:link(CONCEPT_AGENT_NETWORK,1)} kaupunkiin, voit nimittää sinne sopivan henkilön paikalliseksi {lowercase:link(CONCEPT_AGENT,10)}. Napsauta sitä varten {lowercase:link(CONCEPT_AGENT,1)} painiketta icon(AGENT_HIGHLIGHTED) kaupungin tunnuksen alapuolella.
 
-Nimitetty link(CONCEPT_AGENT) voi suorittaa tehtäviä link(MISSION_INSURRECTION) ja link(MISSION_TREACHERY) sekä kerätä osuuden kaupungin tuotoista henkilön ominaisarvojen mukaan. Esimerkiksi link(RATING_WISDOM) määrää, kuinka paljon {YIELD_SCIENCE}link(YIELD_SCIENCE,2) hän kerää.
+Nimitetty {lowercase:link(CONCEPT_AGENT)} voi suorittaa tehtäviä link(MISSION_INSURRECTION) ja link(MISSION_TREACHERY) sekä kerätä osuuden kaupungin tuotoista henkilön ominaisarvojen mukaan. Esimerkiksi {lowercase:link(RATING_WISDOM)} määrää, kuinka paljon {YIELD_SCIENCE}{lowercase:link(YIELD_SCIENCE,2)} hän kerää.
 
-Voit valita link(CONCEPT_AGENT,1) tehtävät hänen omasta paneelistaan, link(COUNCIL_SPYMASTER,1) paneelista tai suoraan kyseisestä kaupungista napsauttamalla link(CONCEPT_AGENT,1) painiketta icon(AGENT_HIGHLIGHTED) kaupungin tunnuksen alla.</fi>
+Voit valita {lowercase:link(CONCEPT_AGENT,1)} tehtävät hänen omasta paneelistaan, {lowercase:link(COUNCIL_SPYMASTER,1)} paneelista tai suoraan kyseisestä kaupungista napsauttamalla {lowercase:link(CONCEPT_AGENT,1)} painiketta icon(AGENT_HIGHLIGHTED) kaupungin tunnuksen alla.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_SPYMASTER</zType>
-		<fi>Voit käyttää link(COUNCIL_SPYMASTER,2) salaisiin tehtäviin! Valitse link(COUNCIL_SPYMASTER,1) muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa.
+		<fi>Voit käyttää {lowercase:link(COUNCIL_SPYMASTER,2)} salaisiin tehtäviin! Valitse {lowercase:link(COUNCIL_SPYMASTER,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa.
 
 link(COUNCIL_SPYMASTER) voi suorittaa tehtäviä, kuten link(MISSION_INFILTRATE), link(MISSION_STEAL_RESEARCH) ja link(MISSION_ASSASSINATE), sekä monia muita!		
 	
-Jos olet tutkinut teknologian link(TECH_PORTCULLIS) ja hovissasi on sopiva ehdokas, jolla on ominaisuus link(TRAIT_TACTICIAN_ARCHETYPE), link(TRAIT_SCHEMER_ARCHETYPE) tai link(TRAIT_SCHOLAR_ARCHETYPE), voit nimittää link(COUNCIL_SPYMASTER,1) ruudun oikeassa yläkulmassa olevalla hehkuvalla silmäkuvakkeella icon(COUNCIL_SPYMASTER).</fi>
+Jos olet tutkinut teknologian {lowercase:link(TECH_PORTCULLIS)} ja hovissasi on sopiva ehdokas, jolla on ominaisuus {lowercase:link(TRAIT_TACTICIAN_ARCHETYPE)}, {lowercase:link(TRAIT_SCHEMER_ARCHETYPE)} tai {lowercase:link(TRAIT_SCHOLAR_ARCHETYPE)}, voit nimittää {lowercase:link(COUNCIL_SPYMASTER,1)} ruudun oikeassa yläkulmassa olevalla hehkuvalla silmäkuvakkeella icon(COUNCIL_SPYMASTER).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_CHANCELLOR</zType>
-		<fi>Voit käyttää link(COUNCIL_CHANCELLOR,2) valtakuntasi hallintaan erityisten tehtävien avulla. Valitse link(COUNCIL_CHANCELLOR,1) muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa.
+		<fi>Voit käyttää {lowercase:link(COUNCIL_CHANCELLOR,2)} valtakuntasi hallintaan erityisten tehtävien avulla. Valitse {lowercase:link(COUNCIL_CHANCELLOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa.
 
-link(COUNCIL_CHANCELLOR) voi antaa link(MISSION_FAMILY_GIFT,1) parantaakseen suhteita vaikutusvaltaisiin link(CONCEPT_FAMILY,13), vähentää {YIELD_DISCONTENT}link(YIELD_DISCONTENT,2) tehtävällä link(MISSION_PACIFY_CITY) ja jopa suorittaa tehtävän link(MISSION_IMPRISON) hankalille henkilöille!
+link(COUNCIL_CHANCELLOR) voi antaa link(MISSION_FAMILY_GIFT,1) parantaakseen suhteita vaikutusvaltaisiin {lowercase:link(CONCEPT_FAMILY,13)}, vähentää {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,2)} tehtävällä link(MISSION_PACIFY_CITY) ja jopa suorittaa tehtävän link(MISSION_IMPRISON) hankalille henkilöille!
 	
-Jos olet tutkinut teknologian link(TECH_SPOKED_WHEEL) ja hovissasi on sopiva ehdokas, jolla on ominaisuus link(TRAIT_ZEALOT_ARCHETYPE), link(TRAIT_JUDGE_ARCHETYPE) tai link(TRAIT_BUILDER_ARCHETYPE), voit nimittää link(COUNCIL_CHANCELLOR,1) ruudun oikeassa yläkulmassa olevalla hehkuvalla sulkakynäkuvakkeella icon(COUNCIL_CHANCELLOR).</fi>
+Jos olet tutkinut teknologian {lowercase:link(TECH_SPOKED_WHEEL)} ja hovissasi on sopiva ehdokas, jolla on ominaisuus {lowercase:link(TRAIT_ZEALOT_ARCHETYPE)}, {lowercase:link(TRAIT_JUDGE_ARCHETYPE)} tai {lowercase:link(TRAIT_BUILDER_ARCHETYPE)}, voit nimittää {lowercase:link(COUNCIL_CHANCELLOR,1)} ruudun oikeassa yläkulmassa olevalla hehkuvalla sulkakynäkuvakkeella icon(COUNCIL_CHANCELLOR).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_AMBASSADOR</zType>
-		<fi>Voit käyttää link(COUNCIL_AMBASSADOR,2) diplomaattisiin tehtäviin. Valitse link(COUNCIL_AMBASSADOR,1) muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa. link(COUNCIL_AMBASSADOR) voi solmia link(DIPLOMACY_PEACE,1) link(CONCEPT_NATION,12) ja link(CONCEPT_TRIBE,12) kanssa, perustaa link(MISSION_TRADE_MISSION,1), tarjota ja vaatia tribuuttia ja paljon muuta!	
+		<fi>Voit käyttää {lowercase:link(COUNCIL_AMBASSADOR,2)} diplomaattisiin tehtäviin. Valitse {lowercase:link(COUNCIL_AMBASSADOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa. link(COUNCIL_AMBASSADOR) voi solmia {lowercase:link(DIPLOMACY_PEACE,1)} {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} kanssa, perustaa {lowercase:link(MISSION_TRADE_MISSION,1)}, tarjota ja vaatia tribuuttia ja paljon muuta!	
 	
-Kun olet tutkinut teknologian link(TECH_ARISTOCRACY) ja hovissasi on sopiva ehdokas, jolla on ominaisuus link(TRAIT_ORATOR_ARCHETYPE), link(TRAIT_DIPLOMAT_ARCHETYPE) tai link(TRAIT_COMMANDER_ARCHETYPE), voit nimittää link(COUNCIL_AMBASSADOR,1) ruudun oikeassa yläkulmassa olevalla hehkuvalla käärökuvakkeella icon(COUNCIL_AMBASSADOR).</fi>
+Kun olet tutkinut teknologian {lowercase:link(TECH_ARISTOCRACY)} ja hovissasi on sopiva ehdokas, jolla on ominaisuus {lowercase:link(TRAIT_ORATOR_ARCHETYPE)}, {lowercase:link(TRAIT_DIPLOMAT_ARCHETYPE)} tai {lowercase:link(TRAIT_COMMANDER_ARCHETYPE)}, voit nimittää {lowercase:link(COUNCIL_AMBASSADOR,1)} ruudun oikeassa yläkulmassa olevalla hehkuvalla käärökuvakkeella icon(COUNCIL_AMBASSADOR).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_GRAND_VIZIER</zType>
-		<fi>link(COUNCIL_GRAND_VIZIER) on erityisvirka, jolla on valtavasti valtaa kaupunkiesi hallinnossa. link(TRAIT_RISING_STAR) omaa virkaan tarvittavan poliittisen vallan, samoin jokainen riittävän link(TRAIT_POWER_HUNGRY) henkilö. Kun virassa on link(COUNCIL_GRAND_VIZIER), et voi itse hallita tuotantoa kaupungeissa, joissa ei ole link(CONCEPT_GOVERNOR,2). Virkaan kelpaavat henkilöt eivät myöskään luovu tällaisesta vallasta helposti. 
+		<fi>link(COUNCIL_GRAND_VIZIER) on erityisvirka, jolla on valtavasti valtaa kaupunkiesi hallinnossa. link(TRAIT_RISING_STAR) omaa virkaan tarvittavan poliittisen vallan, samoin jokainen riittävän link(TRAIT_POWER_HUNGRY) henkilö. Kun virassa on link(COUNCIL_GRAND_VIZIER), et voi itse hallita tuotantoa kaupungeissa, joissa ei ole {lowercase:link(CONCEPT_GOVERNOR,2)}. Virkaan kelpaavat henkilöt eivät myöskään luovu tällaisesta vallasta helposti. 
 		
-Toisaalta link(COUNCIL_GRAND_VIZIER) voi tuoda merkittäviä etuja hallinnoimilleen kaupungeille. Kuten käskynhaltijoillakin, edut perustuvat suurvisiirin link(CONCEPT_RATING,8) ja ominaisuuksiin.
+Toisaalta link(COUNCIL_GRAND_VIZIER) voi tuoda merkittäviä etuja hallinnoimilleen kaupungeille. Kuten käskynhaltijoillakin, edut perustuvat suurvisiirin {lowercase:link(CONCEPT_RATING,8)} ja ominaisuuksiin.
 	 </fi>
 	</Entry>
 	<Entry>
@@ -2854,43 +2854,43 @@ Toisaalta link(COUNCIL_GRAND_VIZIER) voi tuoda merkittäviä etuja hallinnoimill
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_SUCCESSION</zType>
 		<fi>Vahvojen perillisten kouluttaminen on elintärkeää kansakuntasi selviytymiselle: kun nykyinen hallitsijasi kuolee, jonkun on tartuttava ohjaksiin. Kun perillisesi on kasvanut hieman, voit valita hänelle koulutuspolun, joka ohjaa häntä tarvitsemaasi tehtävään.
 
-link(CONCEPT_SUCCESSION,1) neljä ensimmäistä perillistä kuuluvat link(CONCEPT_COURT,5), ja heidän ominaisarvonsa vaikuttavat kansakunnan kokonaistuottoihin. Esimerkiksi perillinen, jolla on korkea link(RATING_WISDOM), lisää tuottoasi {YIELD_SCIENCE}link(YIELD_SCIENCE).</fi>
+link(CONCEPT_SUCCESSION,1) neljä ensimmäistä perillistä kuuluvat {lowercase:link(CONCEPT_COURT,5)}, ja heidän ominaisarvonsa vaikuttavat kansakunnan kokonaistuottoihin. Esimerkiksi perillinen, jolla on korkea {lowercase:link(RATING_WISDOM)}, lisää tuottoasi {YIELD_SCIENCE}{lowercase:link(YIELD_SCIENCE)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_AMBITION</zType>
-		<fi>link(CONCEPT_AMBITION,11) ovat päämääriä, joita link(CONCEPT_FAMILY,11) haluavat sinun tavoittelevan. Niiden saavuttaminen antaa sinulle ja kaikille jälkeläisillesi pysyvän lisän: icon(YIELD_LEGITIMACY)link(CONCEPT_LEGITIMACY).
+		<fi>link(CONCEPT_AMBITION,11) ovat päämääriä, joita {lowercase:link(CONCEPT_FAMILY,11)} haluavat sinun tavoittelevan. Niiden saavuttaminen antaa sinulle ja kaikille jälkeläisillesi pysyvän lisän: icon(YIELD_LEGITIMACY){lowercase:link(CONCEPT_LEGITIMACY)}.
 
-link(CONCEPT_AMBITION,1) saavuttaminen avaa uuden, ja kymmenen saavuttaminen on yksi tapa saada link(VICTORY_AMBITION). Pyri siis aina täyttämään nykyiset link(CONCEPT_AMBITION,11).</fi>
+link(CONCEPT_AMBITION,1) saavuttaminen avaa uuden, ja kymmenen saavuttaminen on yksi tapa saada {lowercase:link(VICTORY_AMBITION)}. Pyri siis aina täyttämään nykyiset {lowercase:link(CONCEPT_AMBITION,11)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_SPECIALIST</zType>
-		<fi>Voit värvätä link(CONCEPT_SPECIALIST,1) kaupunkinäkymässä napsauttamalla link(CONCEPT_IMPROVEMENT,1) icon(specialist_border) -painiketta, kunhan käytettävissäsi on link(CONCEPT_CITIZEN). Vaikka link(CONCEPT_IMPROVEMENT,11) tuottavat jo itsessään, link(CONCEPT_SPECIALIST) voi lisätä niiden tuottoa.
+		<fi>Voit värvätä {lowercase:link(CONCEPT_SPECIALIST,1)} kaupunkinäkymässä napsauttamalla {lowercase:link(CONCEPT_IMPROVEMENT,1)} icon(specialist_border) -painiketta, kunhan käytettävissäsi on {lowercase:link(CONCEPT_CITIZEN)}. Vaikka {lowercase:link(CONCEPT_IMPROVEMENT,11)} tuottavat jo itsessään, {lowercase:link(CONCEPT_SPECIALIST)} voi lisätä niiden tuottoa.
 
-link(CONCEPT_LUXURY,11) ovat erityisresursseja, joita saat lisäämällä maaseudun link(CONCEPT_SPECIALIST,1) oikeassa ruudussa olevaan link(CONCEPT_IMPROVEMENT,5). Esimerkiksi saat käyttöösi resurssin link(RESOURCE_GEM) lisäämällä link(SPECIALIST_MINER) link(CONCEPT_SPECIALIST,1) link(IMPROVEMENT_MINE) link(CONCEPT_IMPROVEMENT,5), joka on link(RESOURCE_GEM) -ruudussa.
+link(CONCEPT_LUXURY,11) ovat erityisresursseja, joita saat lisäämällä maaseudun {lowercase:link(CONCEPT_SPECIALIST,1)} oikeassa ruudussa olevaan {lowercase:link(CONCEPT_IMPROVEMENT,5)}. Esimerkiksi saat käyttöösi resurssin {lowercase:link(RESOURCE_GEM)} lisäämällä {lowercase:link(SPECIALIST_MINER)} {lowercase:link(CONCEPT_SPECIALIST,1)} {lowercase:link(IMPROVEMENT_MINE)} {lowercase:link(CONCEPT_IMPROVEMENT,5)}, joka on {lowercase:link(RESOURCE_GEM)} -ruudussa.
 
-Kaupungin link(CONCEPT_SPECIALIST,13), kuten link(SPECIALISTCLASS_ACOLYTE,13) ja link(SPECIALISTCLASS_OFFICER,13), voi kouluttaa korkeammille tasoille tuoton lisäämiseksi.</fi>
+Kaupungin {lowercase:link(CONCEPT_SPECIALIST,13)}, kuten {lowercase:link(SPECIALISTCLASS_ACOLYTE,13)} ja {lowercase:link(SPECIALISTCLASS_OFFICER,13)}, voi kouluttaa korkeammille tasoille tuoton lisäämiseksi.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_TRIBES</zType>
-		<fi>Kun olet ajanut paikalliset link(CONCEPT_TRIBE,13) pois link(IMPROVEMENT_CITY_SITE,6), voit ottaa paikan haltuun sijoittamalla siihen yksikön. Tämä estää link(CONCEPT_TRIBE,1) paluun ja muita kansakuntia perustamasta sinne kaupunkia.
+		<fi>Kun olet ajanut paikalliset {lowercase:link(CONCEPT_TRIBE,13)} pois {lowercase:link(IMPROVEMENT_CITY_SITE,6)}, voit ottaa paikan haltuun sijoittamalla siihen yksikön. Tämä estää {lowercase:link(CONCEPT_TRIBE,1)} paluun ja muita kansakuntia perustamasta sinne kaupunkia.
 
-link(CONCEPT_TRIBE,11) voivat harjoittaa rajoitettua diplomatiaa, mutta eivät yleensä toimi yhtä koordinoidusti kuin vastustavat kansakunnat. Heikon link(CONCEPT_TRIBE,1) löytäminen ja sen link(IMPROVEMENT_CITY_SITE,12) valtaaminen itsellesi on tärkeä askel kansakuntasi laajentamisessa.
+link(CONCEPT_TRIBE,11) voivat harjoittaa rajoitettua diplomatiaa, mutta eivät yleensä toimi yhtä koordinoidusti kuin vastustavat kansakunnat. Heikon {lowercase:link(CONCEPT_TRIBE,1)} löytäminen ja sen {lowercase:link(IMPROVEMENT_CITY_SITE,12)} valtaaminen itsellesi on tärkeä askel kansakuntasi laajentamisessa.
 			
-Saatat joutua kukistamaan link(TRIBE_BARBARIANS,24) päästäksesi uusille link(IMPROVEMENT_CITY_SITE,8). link(TRIBE_BARBARIANS) eivät käyttäydy kuten link(CONCEPT_TRIBE,11), sillä olet aina link(DIPLOMACY_WAR,3) heidän kanssaan. He ovat hyviä kohteita varhaiselle laajentumiselle, koska heidät on helpompi ajaa pois kuin järjestäytyneempi link(CONCEPT_TRIBE).</fi>
+Saatat joutua kukistamaan link(TRIBE_BARBARIANS,24) päästäksesi uusille {lowercase:link(IMPROVEMENT_CITY_SITE,8)}. link(TRIBE_BARBARIANS) eivät käyttäydy kuten {lowercase:link(CONCEPT_TRIBE,11)}, sillä olet aina {lowercase:link(DIPLOMACY_WAR,3)} heidän kanssaan. He ovat hyviä kohteita varhaiselle laajentumiselle, koska heidät on helpompi ajaa pois kuin järjestäytyneempi {lowercase:link(CONCEPT_TRIBE)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_NATION_CONTACT</zType>
-		<fi>Kilpailevat kansakunnat ovat tärkeimmät vastustajasi Old Worldissa. Voit harjoittaa diplomatiaa, mikä voi tuoda sinulle mahtavan kauppakumppanin ja liittolaisen, tai julistaa niille link(DIPLOMACY_WAR,1) ja valloittaa niiden alueet. Päätät itse, mitkä kansakunnat ansaitsevat olla liittolaisiasi ja mitkä on yksinkertaisesti valloitettava.
+		<fi>Kilpailevat kansakunnat ovat tärkeimmät vastustajasi Old Worldissa. Voit harjoittaa diplomatiaa, mikä voi tuoda sinulle mahtavan kauppakumppanin ja liittolaisen, tai julistaa niille {lowercase:link(DIPLOMACY_WAR,1)} ja valloittaa niiden alueet. Päätät itse, mitkä kansakunnat ansaitsevat olla liittolaisiasi ja mitkä on yksinkertaisesti valloitettava.
 
-Joillakin vaikeustasoilla muut kansakunnat aloittavat pelin jo vakiintuneina, mukanaan useita kaupunkeja, yksiköitä ja rakennelmia. Viemällä hiiren kansakunnan nimen päälle ruudun vasemman yläkulman tulostaulussa saat siitä tärkeitä tietoja, kuten kaupunkien määrän, armeijan vahvuuden, teknologisen kehityksen sekä sen, kenen kanssa se on link(DIPLOMACY_WAR,3) tai link(DIPLOMACY_PEACE,3).
+Joillakin vaikeustasoilla muut kansakunnat aloittavat pelin jo vakiintuneina, mukanaan useita kaupunkeja, yksiköitä ja rakennelmia. Viemällä hiiren kansakunnan nimen päälle ruudun vasemman yläkulman tulostaulussa saat siitä tärkeitä tietoja, kuten kaupunkien määrän, armeijan vahvuuden, teknologisen kehityksen sekä sen, kenen kanssa se on {lowercase:link(DIPLOMACY_WAR,3)} tai {lowercase:link(DIPLOMACY_PEACE,3)}.
 
-Diplomatiaa varten sinun on nimitettävä link(COUNCIL_AMBASSADOR) (vaatii teknologian link(TECH_ARISTOCRACY)).</fi>
+Diplomatiaa varten sinun on nimitettävä {lowercase:link(COUNCIL_AMBASSADOR)} (vaatii teknologian {lowercase:link(TECH_ARISTOCRACY)}).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_RELIGION</zType>
-		<fi>link(CONCEPT_RELIGION,11) tuottavat link(YIELD_CULTURE,2) ja vaikuttavat link(YIELD_HAPPINESS,5) kaupungeissa, joissa niitä on. Esimerkiksi kaupunki, jossa on link(OPINIONRELIGION_FRIENDLY) link(CONCEPT_RELIGION), saa kaksi tasoa lisää link(YIELD_HAPPINESS,2).
+		<fi>link(CONCEPT_RELIGION,11) tuottavat {lowercase:link(YIELD_CULTURE,2)} ja vaikuttavat {lowercase:link(YIELD_HAPPINESS,5)} kaupungeissa, joissa niitä on. Esimerkiksi kaupunki, jossa on {lowercase:link(OPINIONRELIGION_FRIENDLY)} {lowercase:link(CONCEPT_RELIGION)}, saa kaksi tasoa lisää {lowercase:link(YIELD_HAPPINESS,2)}.
 		
-Voit ottaa kansakunnallesi link(CONCEPT_STATE_RELIGION,1) ja ohjata link(CONCEPT_RELIGION,1) vaikutusta kaupunkeihisi link(CONCEPT_THEOLOGY,12) avulla.</fi>
+Voit ottaa kansakunnallesi {lowercase:link(CONCEPT_STATE_RELIGION,1)} ja ohjata {lowercase:link(CONCEPT_RELIGION,1)} vaikutusta kaupunkeihisi {lowercase:link(CONCEPT_THEOLOGY,12)} avulla.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_UNDO</zType>
@@ -2898,15 +2898,15 @@ Voit ottaa kansakunnallesi link(CONCEPT_STATE_RELIGION,1) ja ohjata link(CONCEPT
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_LUXURIES</zType>
-		<fi>link(CONCEPT_LUXURY,11) ovat erityisresursseja, kuten link(RESOURCE_GEM) tai link(RESOURCE_DYE), joita voi vaihtaa muiden link(CONCEPT_NATION,12), link(CONCEPT_TRIBE,12) ja link(CONCEPT_FAMILY,12) kanssa niiden suhtautumisen parantamiseksi. Tietyillä link(CONCEPT_FAMILY_CLASS,6) on jopa omia suosittuja link(CONCEPT_LUXURY,13), joita ne erityisesti haluavat! Saadaksesi link(CONCEPT_LUXURY,1) sinun on rakennettava resurssin kohdalle oikea link(CONCEPT_IMPROVEMENT) ja lisättävä siihen link(CONCEPT_SPECIALIST).
+		<fi>link(CONCEPT_LUXURY,11) ovat erityisresursseja, kuten {lowercase:link(RESOURCE_GEM)} tai {lowercase:link(RESOURCE_DYE)}, joita voi vaihtaa muiden {lowercase:link(CONCEPT_NATION,12)}, {lowercase:link(CONCEPT_TRIBE,12)} ja {lowercase:link(CONCEPT_FAMILY,12)} kanssa niiden suhtautumisen parantamiseksi. Tietyillä {lowercase:link(CONCEPT_FAMILY_CLASS,6)} on jopa omia suosittuja {lowercase:link(CONCEPT_LUXURY,13)}, joita ne erityisesti haluavat! Saadaksesi {lowercase:link(CONCEPT_LUXURY,1)} sinun on rakennettava resurssin kohdalle oikea {lowercase:link(CONCEPT_IMPROVEMENT)} ja lisättävä siihen {lowercase:link(CONCEPT_SPECIALIST)}.
 
-Voit lähettää link(CONCEPT_LUXURY,12) haluamallesi kohteelle toimintopaneelin ylellisyystuotteiden hallintapainikkeella icon(LuxuryUp), kun kansakunta, link(CONCEPT_TRIBE) tai link(CONCEPT_FAMILY) on valittuna. Kaupungeille lähettäminen onnistuu kaupunkinäkymän vasemmasta alakulmasta. Lähettääksesi samaa link(CONCEPT_LUXURY,2) usealle kohteelle tarvitset sille useita lähteitä.</fi>
+Voit lähettää {lowercase:link(CONCEPT_LUXURY,12)} haluamallesi kohteelle toimintopaneelin ylellisyystuotteiden hallintapainikkeella icon(LuxuryUp), kun kansakunta, {lowercase:link(CONCEPT_TRIBE)} tai {lowercase:link(CONCEPT_FAMILY)} on valittuna. Kaupungeille lähettäminen onnistuu kaupunkinäkymän vasemmasta alakulmasta. Lähettääksesi samaa {lowercase:link(CONCEPT_LUXURY,2)} usealle kohteelle tarvitset sille useita lähteitä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_TOOLTIPS</zType>
 		<fi>Old Worldin sisäkkäiset työkaluvihjeet mahdollistavat ikkunoiden pitämisen auki siirtyessäsi linkistä toiseen. Pidä hotkey(HOTKEY_FREEZE_TOOLTIP) painettuna napsauttaessasi linkkiä tai napsauta sitä hiiren keskipainikkeella lukitaksesi uuden ikkunan paikalleen. Näin voit pitää ikkunan näkyvissä avatessasi lisää linkkejä, vaikka siirtäisit osoittimen kokonaan pois ikkunasta.
 
-Kokeile tätä yksikkölinkillä link(UNIT_SPEARMAN). Paina Esc-näppäintä tai napsauta kaikkien työkaluvihjeikkunoiden ulkopuolelle sulkeaksesi lukitut ikkunat.</fi>
+Kokeile tätä yksikkölinkillä {lowercase:link(UNIT_SPEARMAN)}. Paina Esc-näppäintä tai napsauta kaikkien työkaluvihjeikkunoiden ulkopuolelle sulkeaksesi lukitut ikkunat.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_TECH_DECK</zType>
@@ -2918,61 +2918,61 @@ Ilmaisia yksikkö- ja bonuskortteja ei koskaan kierrätetä, vaan ne poistetaan 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_CHOP_WOODS</zType>
-		<fi>link(UNIT_WORKER,11) voivat käyttää yhden link(YIELD_ORDERS,1) kaataakseen link(VEGETATION_TREES,13) vasemman reunan toimintopaneelin icon(REMOVE_TREES) -painikkeella ja kaksi muuta link(YIELD_ORDERS,2) raivatakseen maan kokonaan. Molemmat toimet tuottavat link(YIELD_WOOD,2) varastoosi. Ruudun ei tarvitse olla alueellasi, jotta voit kaataa sen link(VEGETATION_TREES,13) icon(REMOVE_TREES).
+		<fi>link(UNIT_WORKER,11) voivat käyttää yhden {lowercase:link(YIELD_ORDERS,1)} kaataakseen {lowercase:link(VEGETATION_TREES,13)} vasemman reunan toimintopaneelin icon(REMOVE_TREES) -painikkeella ja kaksi muuta {lowercase:link(YIELD_ORDERS,2)} raivatakseen maan kokonaan. Molemmat toimet tuottavat {lowercase:link(YIELD_WOOD,2)} varastoosi. Ruudun ei tarvitse olla alueellasi, jotta voit kaataa sen {lowercase:link(VEGETATION_TREES,13)} icon(REMOVE_TREES).
 
-Kaadetut link(VEGETATION_TREES,11) kasvavat takaisin ajan myötä. Jos rakennat link(CONCEPT_IMPROVEMENT,1) link(VEGETATION_TREES,1) ruutuun, link(YIELD_WOOD) korjataan automaattisesti maan raivauksen yhteydessä. Koko toimi maksaa kolme link(YIELD_ORDERS,2).
+Kaadetut {lowercase:link(VEGETATION_TREES,11)} kasvavat takaisin ajan myötä. Jos rakennat {lowercase:link(CONCEPT_IMPROVEMENT,1)} {lowercase:link(VEGETATION_TREES,1)} ruutuun, {lowercase:link(YIELD_WOOD)} korjataan automaattisesti maan raivauksen yhteydessä. Koko toimi maksaa kolme {lowercase:link(YIELD_ORDERS,2)}.
 
-Myöhemmin voit tutkia teknologian link(TECH_FORESTRY), joka mahdollistaa link(IMPROVEMENT_LUMBERMILL,12) rakentamisen. Ne tuottavat link(YIELD_WOOD,2) säännöllisemmin ja kestävämmin, mutta ne on rakennettava link(VEGETATION_TREES,1) ruutuun, joten älä kaada kaikkia metsiäsi!
+Myöhemmin voit tutkia teknologian {lowercase:link(TECH_FORESTRY)}, joka mahdollistaa {lowercase:link(IMPROVEMENT_LUMBERMILL,12)} rakentamisen. Ne tuottavat {lowercase:link(YIELD_WOOD,2)} säännöllisemmin ja kestävämmin, mutta ne on rakennettava {lowercase:link(VEGETATION_TREES,1)} ruutuun, joten älä kaada kaikkia metsiäsi!
 
-Voit myös käyttää link(YIELD_MONEY,2) ostaaksesi link(YIELD_WOOD,2) suoraan yläpalkista, jossa nykyiset varastosi näkyvät.</fi>
+Voit myös käyttää {lowercase:link(YIELD_MONEY,2)} ostaaksesi {lowercase:link(YIELD_WOOD,2)} suoraan yläpalkista, jossa nykyiset varastosi näkyvät.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_ANCHORING</zType>
-		<fi>link(UNITTRAIT_SHIP) -yksiköt, kuten link(UNIT_BIREME), link(UNIT_TRIREME) ja link(UNIT_DROMON), voivat suorittaa toiminnon link(CONCEPT_ANCHORED), jolloin maayksiköt voivat liikkua vesiruutujen yli. Ilman link(CONCEPT_ANCHORED) -tilassa olevaa link(UNITTRAIT_SHIP,2) maayksiköt voivat liikkua vesiruuduissa vain kansakuntansa alueella.
+		<fi>link(UNITTRAIT_SHIP) -yksiköt, kuten {lowercase:link(UNIT_BIREME)}, {lowercase:link(UNIT_TRIREME)} ja {lowercase:link(UNIT_DROMON)}, voivat suorittaa toiminnon {lowercase:link(CONCEPT_ANCHORED)}, jolloin maayksiköt voivat liikkua vesiruutujen yli. Ilman {lowercase:link(CONCEPT_ANCHORED)} -tilassa olevaa {lowercase:link(UNITTRAIT_SHIP,2)} maayksiköt voivat liikkua vesiruuduissa vain kansakuntansa alueella.
 
-link(CONCEPT_ANCHORED) maksaa yhden link(YIELD_ORDERS,1) ja asettaa link(UNITTRAIT_SHIP) -yksikön odotustilaan. Maayksiköt voivat liikkua vedessä link(CONCEPT_ANCHORED) -tilassa olevan link(UNITTRAIT_SHIP,1) liikealueella ankkurointia seuraavasta vuorosta alkaen. 
+link(CONCEPT_ANCHORED) maksaa yhden {lowercase:link(YIELD_ORDERS,1)} ja asettaa {lowercase:link(UNITTRAIT_SHIP)} -yksikön odotustilaan. Maayksiköt voivat liikkua vedessä {lowercase:link(CONCEPT_ANCHORED)} -tilassa olevan {lowercase:link(UNITTRAIT_SHIP,1)} liikealueella ankkurointia seuraavasta vuorosta alkaen. 
 
-link(UNITTRAIT_SHIP,1) link(CONCEPT_ANCHORED) kestää, kunnes sitä liikutetaan. Ankkuroi link(UNITTRAIT_SHIP) valitsemalla se ja painamalla ruudun vasemman reunan toimintopaneelin icon(ANCHOR) -painiketta.</fi>
+link(UNITTRAIT_SHIP,1) {lowercase:link(CONCEPT_ANCHORED)} kestää, kunnes sitä liikutetaan. Ankkuroi {lowercase:link(UNITTRAIT_SHIP)} valitsemalla se ja painamalla ruudun vasemman reunan toimintopaneelin icon(ANCHOR) -painiketta.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_SECOND_CITY</zType>
-		<fi>link(UNIT_SETTLER,11) ovat avain link(CONCEPT_NATION,1) laajentamiseen, sillä vain ne voivat perustaa uusia kaupunkeja. Siirrä link(UNIT_SETTLER) link(CONCEPT_CITY_SITE,8) perustaaksesi uuden kaupungin.
+		<fi>link(UNIT_SETTLER,11) ovat avain {lowercase:link(CONCEPT_NATION,1)} laajentamiseen, sillä vain ne voivat perustaa uusia kaupunkeja. Siirrä {lowercase:link(UNIT_SETTLER)} {lowercase:link(CONCEPT_CITY_SITE,8)} perustaaksesi uuden kaupungin.
 
-Voit ottaa link(CONCEPT_CITY_SITE,12) haltuun ennen kuin lähetät link(UNIT_SETTLER,1) asuttamaan ne. Sijoita mikä tahansa yksikkö link(CONCEPT_CITY_SITE,1) ruutuun ottaaksesi paikan omaksesi ja estääksesi vieraita link(UNIT_SETTLER,13) perustamasta sinne kaupunkia.
+Voit ottaa {lowercase:link(CONCEPT_CITY_SITE,12)} haltuun ennen kuin lähetät {lowercase:link(UNIT_SETTLER,1)} asuttamaan ne. Sijoita mikä tahansa yksikkö {lowercase:link(CONCEPT_CITY_SITE,1)} ruutuun ottaaksesi paikan omaksesi ja estääksesi vieraita {lowercase:link(UNIT_SETTLER,13)} perustamasta sinne kaupunkia.
 
-Kun perustat kaupungin, sinun on valittava, mille link(CONCEPT_FAMILY,8) annat sen. Tämä link(CONCEPT_FAMILY) antaa kaupungille huomattavia bonuksia. Kun olet antanut kaupungin kolmannelle eri link(CONCEPT_FAMILY,8), et voi enää käyttää kansakuntasi neljättä link(CONCEPT_FAMILY,2). Harkitse siis tarkkaan, mitä bonuksia haluat ja mistä link(CONCEPT_FAMILY,4) voit luopua.</fi>
+Kun perustat kaupungin, sinun on valittava, mille {lowercase:link(CONCEPT_FAMILY,8)} annat sen. Tämä {lowercase:link(CONCEPT_FAMILY)} antaa kaupungille huomattavia bonuksia. Kun olet antanut kaupungin kolmannelle eri {lowercase:link(CONCEPT_FAMILY,8)}, et voi enää käyttää kansakuntasi neljättä {lowercase:link(CONCEPT_FAMILY,2)}. Harkitse siis tarkkaan, mitä bonuksia haluat ja mistä {lowercase:link(CONCEPT_FAMILY,4)} voit luopua.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_INFLUENCE</zType>
-		<fi>link(MISSION_INFLUENCE) -tehtävät antavat sinulle mahdollisuuden parantaa toisen henkilön suhtautumista johtajaasi muutaman link(YIELD_ORDERS,1) ja pienen link(YIELD_MONEY,1) määrän hinnalla. Ne voivat myös johtaa jatkotapahtumiin.
+		<fi>link(MISSION_INFLUENCE) -tehtävät antavat sinulle mahdollisuuden parantaa toisen henkilön suhtautumista johtajaasi muutaman {lowercase:link(YIELD_ORDERS,1)} ja pienen {lowercase:link(YIELD_MONEY,1)} määrän hinnalla. Ne voivat myös johtaa jatkotapahtumiin.
 
-Voit suorittaa link(MISSION_INFLUENCE) -tehtävän valitsemalla muun henkilön kuin johtajasi ja napsauttamalla oikean reunan toimintopaneelin siluettipainiketta icon(MISSION_INFLUENCE). Voit vaikuttaa minkä tahansa link(CONCEPT_NATION,1) jäseniin, et vain omiesi.</fi>
+Voit suorittaa link(MISSION_INFLUENCE) -tehtävän valitsemalla muun henkilön kuin johtajasi ja napsauttamalla oikean reunan toimintopaneelin siluettipainiketta icon(MISSION_INFLUENCE). Voit vaikuttaa minkä tahansa {lowercase:link(CONCEPT_NATION,1)} jäseniin, et vain omiesi.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_INTERCESSION</zType>
-		<fi>link(MISSION_INTERCESSION_RELIGION) ja link(MISSION_INTERCESSION_FAMILY) antavat kansakuntasi link(OPINIONCHARACTER_PLEASED,12) link(CONCEPT_FAMILY,1) tai link(CONCEPT_RELIGION,1) johtajien puhua toiselle henkilölle puolestasi. link(YIELD_ORDERS,12) ja link(YIELD_MONEY,1) hinnalla voit parantaa link(CONCEPT_OPINION_CHARACTER,2), ja tehtävät voivat myös johtaa jatkotapahtumiin.
+		<fi>link(MISSION_INTERCESSION_RELIGION) ja link(MISSION_INTERCESSION_FAMILY) antavat kansakuntasi {lowercase:link(OPINIONCHARACTER_PLEASED,12)} {lowercase:link(CONCEPT_FAMILY,1)} tai {lowercase:link(CONCEPT_RELIGION,1)} johtajien puhua toiselle henkilölle puolestasi. link(YIELD_ORDERS,12) ja {lowercase:link(YIELD_MONEY,1)} hinnalla voit parantaa {lowercase:link(CONCEPT_OPINION_CHARACTER,2)}, ja tehtävät voivat myös johtaa jatkotapahtumiin.
 
-Voit suorittaa nämä tehtävät valitsemalla haluamasi kohdehenkilön tai link(CONCEPT_FAMILY,1) tai link(CONCEPT_RELIGION,1) johtajan ja napsauttamalla sitten oikean yläkulman toimintopaneelin välityspainiketta icon(MISSION_INTERCESSION).
+Voit suorittaa nämä tehtävät valitsemalla haluamasi kohdehenkilön tai {lowercase:link(CONCEPT_FAMILY,1)} tai {lowercase:link(CONCEPT_RELIGION,1)} johtajan ja napsauttamalla sitten oikean yläkulman toimintopaneelin välityspainiketta icon(MISSION_INTERCESSION).
 
 link(CONCEPT_RELIGION,1) johtajat voivat välittää lähes kenen tahansa samaan uskontoon kuuluvan, jopa toisten johtajien, kanssa. link(CONCEPT_FAMILY,1) johtajat voivat välittää sukunsa jäsenten kanssa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_WORKER</zType>
-		<fi>link(UNIT_WORKER,11) rakentavat rakennelmia kaupunkiisi. Maaseudun link(CONCEPT_IMPROVEMENT,11), kuten link(IMPROVEMENT_FARM,11) ja link(IMPROVEMENT_MINE,11), keräävät raaka-aineita. link(CONCEPT_URBAN,1) rakennelmat, kuten link(IMPROVEMENT_BARRACKS,11) ja link(IMPROVEMENT_THEATER_1,11), tuottavat {YIELD_TRAINING}link(YIELD_TRAINING,2) tai {YIELD_CULTURE}link(YIELD_CULTURE,2).
+		<fi>link(UNIT_WORKER,11) rakentavat rakennelmia kaupunkiisi. Maaseudun {lowercase:link(CONCEPT_IMPROVEMENT,11)}, kuten {lowercase:link(IMPROVEMENT_FARM,11)} ja {lowercase:link(IMPROVEMENT_MINE,11)}, keräävät raaka-aineita. link(CONCEPT_URBAN,1) rakennelmat, kuten {lowercase:link(IMPROVEMENT_BARRACKS,11)} ja {lowercase:link(IMPROVEMENT_THEATER_1,11)}, tuottavat {YIELD_TRAINING}{lowercase:link(YIELD_TRAINING,2)} tai {YIELD_CULTURE}{lowercase:link(YIELD_CULTURE,2)}.
 
-Muutamia poikkeuksia lukuun ottamatta link(CONCEPT_URBAN,1) rakennelmat on rakennettava toiseen link(CONCEPT_URBAN,1) ruutuun tai sen viereen. link(CONCEPT_URBAN,1) rakennelmien puute johtaa {YIELD_DISCONTENT}link(YIELD_DISCONTENT,5), joten suunnittele huolellisesti ja jätä niille tilaa kaupunkiesi lähelle. link(CONCEPT_IMPROVEMENT,1) tuottoa voi parantaa link(CONCEPT_SPECIALIST,12) avulla kaupunkinäkymässä.</fi>
+Muutamia poikkeuksia lukuun ottamatta {lowercase:link(CONCEPT_URBAN,1)} rakennelmat on rakennettava toiseen {lowercase:link(CONCEPT_URBAN,1)} ruutuun tai sen viereen. link(CONCEPT_URBAN,1) rakennelmien puute johtaa {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,5)}, joten suunnittele huolellisesti ja jätä niille tilaa kaupunkiesi lähelle. link(CONCEPT_IMPROVEMENT,1) tuottoa voi parantaa {lowercase:link(CONCEPT_SPECIALIST,12)} avulla kaupunkinäkymässä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_RURAL_YIELDS</zType>
-		<fi>Maaseudun tuotot ovat link(YIELD_FOOD), link(YIELD_IRON), link(YIELD_STONE) ja link(YIELD_WOOD). Ne saadaan pääasiassa maaseudun link(CONCEPT_IMPROVEMENT,12) kautta ja kerätään yhteiseen varastoon. Voit käyttää link(YIELD_MONEY,2) ostaaksesi maaseudun tuottoja suoraan yläpalkista, jossa nykyinen varastosi näkyy.  
+		<fi>Maaseudun tuotot ovat {lowercase:link(YIELD_FOOD)}, {lowercase:link(YIELD_IRON)}, {lowercase:link(YIELD_STONE)} ja {lowercase:link(YIELD_WOOD)}. Ne saadaan pääasiassa maaseudun {lowercase:link(CONCEPT_IMPROVEMENT,12)} kautta ja kerätään yhteiseen varastoon. Voit käyttää {lowercase:link(YIELD_MONEY,2)} ostaaksesi maaseudun tuottoja suoraan yläpalkista, jossa nykyinen varastosi näkyy.  
 
-Tärkein link(YIELD_FOOD,1) lähde ovat link(IMPROVEMENT_FARM,11), jotka tuottavat eniten link(CONCEPT_FRESH_WATER,1) vieressä ja link(TERRAIN_LUSH) -maastossa. link(YIELD_FOOD,2) tarvitaan link(CONCEPT_POPULATION,1) ruokkimiseen ja uusien link(UNIT_SETTLER,12) tuottamiseen.
+Tärkein {lowercase:link(YIELD_FOOD,1)} lähde ovat {lowercase:link(IMPROVEMENT_FARM,11)}, jotka tuottavat eniten {lowercase:link(CONCEPT_FRESH_WATER,1)} vieressä ja {lowercase:link(TERRAIN_LUSH)} -maastossa. link(YIELD_FOOD,2) tarvitaan {lowercase:link(CONCEPT_POPULATION,1)} ruokkimiseen ja uusien {lowercase:link(UNIT_SETTLER,12)} tuottamiseen.
 
-Tärkein link(YIELD_IRON,1) lähde ovat link(IMPROVEMENT_MINE,11), jotka tuottavat eniten link(RESOURCE_ORE,1) ja link(HEIGHT_HILL,12) kohdalla. link(YIELD_IRON,2) tarvitaan monenlaisten sotilasyksiköiden, kuten link(UNIT_WARRIOR,12) ja link(UNIT_AXEMAN,12), tuottamiseen.
+Tärkein {lowercase:link(YIELD_IRON,1)} lähde ovat {lowercase:link(IMPROVEMENT_MINE,11)}, jotka tuottavat eniten {lowercase:link(RESOURCE_ORE,1)} ja {lowercase:link(HEIGHT_HILL,12)} kohdalla. link(YIELD_IRON,2) tarvitaan monenlaisten sotilasyksiköiden, kuten {lowercase:link(UNIT_WARRIOR,12)} ja {lowercase:link(UNIT_AXEMAN,12)}, tuottamiseen.
 
-Tärkein link(YIELD_STONE,1) lähde ovat link(IMPROVEMENT_QUARRY,11), jotka tuottavat eniten link(RESOURCE_MARBLE,1) kohdalla, link(TERRAIN_ARID) -maastossa ja link(HEIGHT_MOUNTAIN,12) vieressä. link(YIELD_STONE,2) tarvitaan pääasiassa link(CONCEPT_IMPROVEMENT,12), kuten link(IMPROVEMENTCLASS_SHRINE,12), sekä kaupungin link(CONCEPT_PROJECT,12), kuten link(PROJECT_WALLS,1), rakentamiseen.
+Tärkein {lowercase:link(YIELD_STONE,1)} lähde ovat {lowercase:link(IMPROVEMENT_QUARRY,11)}, jotka tuottavat eniten {lowercase:link(RESOURCE_MARBLE,1)} kohdalla, {lowercase:link(TERRAIN_ARID)} -maastossa ja {lowercase:link(HEIGHT_MOUNTAIN,12)} vieressä. link(YIELD_STONE,2) tarvitaan pääasiassa {lowercase:link(CONCEPT_IMPROVEMENT,12)}, kuten {lowercase:link(IMPROVEMENTCLASS_SHRINE,12)}, sekä kaupungin {lowercase:link(CONCEPT_PROJECT,12)}, kuten {lowercase:link(PROJECT_WALLS,1)}, rakentamiseen.
 
-Teknologia link(TECH_FORESTRY) mahdollistaa link(IMPROVEMENT_LUMBERMILL,12) rakentamisen link(VEGETATION_TREES,5), jotta voit tuottaa link(YIELD_WOOD,2). link(UNIT_WORKER,11) voivat myös kaataa link(VEGETATION_TREES,13) toimintopaneelin icon(REMOVE_TREES) -painikkeella. link(YIELD_WOOD,2) tarvitaan kaupunkien link(CONCEPT_IMPROVEMENT,12), kuten link(IMPROVEMENT_BARRACKS,1), sotilasyksiköiden, kuten link(UNIT_ARCHER,12), ja link(UNITTRAIT_SHIP) -yksiköiden, kuten link(UNIT_BIREME,12), rakentamiseen.</fi>
+Teknologia {lowercase:link(TECH_FORESTRY)} mahdollistaa {lowercase:link(IMPROVEMENT_LUMBERMILL,12)} rakentamisen {lowercase:link(VEGETATION_TREES,5)}, jotta voit tuottaa {lowercase:link(YIELD_WOOD,2)}. link(UNIT_WORKER,11) voivat myös kaataa {lowercase:link(VEGETATION_TREES,13)} toimintopaneelin icon(REMOVE_TREES) -painikkeella. link(YIELD_WOOD,2) tarvitaan kaupunkien {lowercase:link(CONCEPT_IMPROVEMENT,12)}, kuten {lowercase:link(IMPROVEMENT_BARRACKS,1)}, sotilasyksiköiden, kuten {lowercase:link(UNIT_ARCHER,12)}, ja {lowercase:link(UNITTRAIT_SHIP)} -yksiköiden, kuten {lowercase:link(UNIT_BIREME,12)}, rakentamiseen.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_URBAN_YIELDS</zType>
@@ -2984,15 +2984,15 @@ Teknologia link(TECH_FORESTRY) mahdollistaa link(IMPROVEMENT_LUMBERMILL,12) rake
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_IMPRISON</zType>
-		<fi>link(COUNCIL_CHANCELLOR) voi suorittaa link(MISSION_IMPRISON) -tehtävän vangitakseen hankalia henkilöitä kansakunnassasi link(YIELD_TRAINING,1) ja link(YIELD_ORDERS,12) hinnalla. link(TRAIT_IMPRISONED,11) henkilöt eivät voi mennä naimisiin, saada lapsia, periä valtaistuinta tai toimia missään virassa. 
+		<fi>link(COUNCIL_CHANCELLOR) voi suorittaa link(MISSION_IMPRISON) -tehtävän vangitakseen hankalia henkilöitä kansakunnassasi {lowercase:link(YIELD_TRAINING,1)} ja {lowercase:link(YIELD_ORDERS,12)} hinnalla. link(TRAIT_IMPRISONED,11) henkilöt eivät voi mennä naimisiin, saada lapsia, periä valtaistuinta tai toimia missään virassa. 
 
-Aloita link(MISSION_IMPRISON) -tehtävä valitsemalla link(COUNCIL_CHANCELLOR) tai henkilö, jonka haluat vangita toiminnolla link(MISSION_IMPRISON), ja napsauttamalla oikean reunan toimintopaneelin icon(MISSION_IMPRISON) -painiketta.</fi>
+Aloita link(MISSION_IMPRISON) -tehtävä valitsemalla {lowercase:link(COUNCIL_CHANCELLOR)} tai henkilö, jonka haluat vangita toiminnolla link(MISSION_IMPRISON), ja napsauttamalla oikean reunan toimintopaneelin icon(MISSION_IMPRISON) -painiketta.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_TRADE_NETWORK</zType>
-		<fi>link(IMPROVEMENT_HAMLET) ja sen päivitykset link(IMPROVEMENT_VILLAGE) ja link(IMPROVEMENT_TOWN) tuottavat lisää {YIELD_MONEY}link(YIELD_MONEY,2), jos liität ne link(CONCEPT_TRADE_NETWORK,5)! Kaupungin liittäminen link(CONCEPT_TRADE_NETWORK,5) lisää siellä {YIELD_HAPPINESS}link(YIELD_HAPPINESS,2).
+		<fi>link(IMPROVEMENT_HAMLET) ja sen päivitykset {lowercase:link(IMPROVEMENT_VILLAGE)} ja {lowercase:link(IMPROVEMENT_TOWN)} tuottavat lisää {YIELD_MONEY}{lowercase:link(YIELD_MONEY,2)}, jos liität ne {lowercase:link(CONCEPT_TRADE_NETWORK,5)}! Kaupungin liittäminen {lowercase:link(CONCEPT_TRADE_NETWORK,5)} lisää siellä {YIELD_HAPPINESS}{lowercase:link(YIELD_HAPPINESS,2)}.
 
-link(CONCEPT_TRADE_NETWORK) koostuu kaikista ruuduista, joilla on yhteys link(CONCEPT_CAPITAL,5). Kaupungit ja link(IMPROVEMENT_HAMLET,11) voi yhdistää toisiinsa link(CONCEPT_ROAD,12), link(CONCEPT_RIVER,12), link(TERRAIN_URBAN) -ruutujen ja jopa avoveden kautta. Voit yhdistää kaupungin sen link(IMPROVEMENT_HARBOR,5) link(CONCEPT_ROAD,6). Voit tarkistaa link(CONCEPT_TRADE_NETWORK,1) karttatason pienoiskartan alla olevalla icon(MAP_OVERLAY_NETWORK) -painikkeella tai näppäimellä hotkey(HOTKEY_SHOW_TRADE_NETWORK). Kaupungin tunnuksen alla näkyvä icon(CONNECTED) -kuvake kertoo, että kaupunki on link(EFFECTCITY_CONNECTED) link(CONCEPT_TRADE_NETWORK,5).</fi>
+link(CONCEPT_TRADE_NETWORK) koostuu kaikista ruuduista, joilla on yhteys {lowercase:link(CONCEPT_CAPITAL,5)}. Kaupungit ja {lowercase:link(IMPROVEMENT_HAMLET,11)} voi yhdistää toisiinsa {lowercase:link(CONCEPT_ROAD,12)}, {lowercase:link(CONCEPT_RIVER,12)}, {lowercase:link(TERRAIN_URBAN)} -ruutujen ja jopa avoveden kautta. Voit yhdistää kaupungin sen {lowercase:link(IMPROVEMENT_HARBOR,5)} {lowercase:link(CONCEPT_ROAD,6)}. Voit tarkistaa {lowercase:link(CONCEPT_TRADE_NETWORK,1)} karttatason pienoiskartan alla olevalla icon(MAP_OVERLAY_NETWORK) -painikkeella tai näppäimellä hotkey(HOTKEY_SHOW_TRADE_NETWORK). Kaupungin tunnuksen alla näkyvä icon(CONNECTED) -kuvake kertoo, että kaupunki on {lowercase:link(EFFECTCITY_CONNECTED)} {lowercase:link(CONCEPT_TRADE_NETWORK,5)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_HARVEST_RESOURCE</zType>
@@ -3008,9 +3008,9 @@ link(CONCEPT_TRADE_NETWORK) koostuu kaikista ruuduista, joilla on yhteys link(CO
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_AGENT_NETWORK</zType>
-		<fi>Kun sinulla on link(COUNCIL_SPYMASTER), link(UNIT_SCOUT) voi luoda agenttiverkoston vieraaseen kaupunkiin. link(UNIT_SCOUT) on poissa käytöstä int(AGENT_NETWORK_TURNS) vuoroa.
+		<fi>Kun sinulla on {lowercase:link(COUNCIL_SPYMASTER)}, {lowercase:link(UNIT_SCOUT)} voi luoda agenttiverkoston vieraaseen kaupunkiin. link(UNIT_SCOUT) on poissa käytöstä int(AGENT_NETWORK_TURNS) vuoroa.
 		
-Tämän jälkeen voit lähettää kaupunkiin henkilön toimimaan link(CONCEPT_AGENT,9), jolloin saat tuottoja, näkyvyyden kaupungin alueelle ja mahdollisuuden suorittaa esimerkiksi tehtävän link(MISSION_TREACHERY).</fi>
+Tämän jälkeen voit lähettää kaupunkiin henkilön toimimaan {lowercase:link(CONCEPT_AGENT,9)}, jolloin saat tuottoja, näkyvyyden kaupungin alueelle ja mahdollisuuden suorittaa esimerkiksi tehtävän link(MISSION_TREACHERY).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_HELP_ALLIANCE_TRIBE</zType>
@@ -3133,9 +3133,9 @@ Laivat eivät voi pysähtyä kanavaan. Niiden on aloitettava ja päätettävä l
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CITY_SITE</zType>
-		<fi>Kartalla on runsaasti kaupunkipaikkoja, joihin ainoastaan link(UNIT_SETTLER,11) voivat perustaa uusia link(CONCEPT_CITY,13). (link(CONCEPT_CITY) voidaan perustaa mihin tahansa kaupunkipaikkaan liittyvään link(CONCEPT_URBAN,1) ruutuun.) Monet kaupunkipaikat ovat link(CONCEPT_TRIBE,12) hallussa. Ne on joko voitettava tai niiden kanssa on solmittava link(CONCEPT_ALLIANCE_TRIBE) ennen kuin link(CONCEPT_CITY) voidaan perustaa.
+		<fi>Kartalla on runsaasti kaupunkipaikkoja, joihin ainoastaan {lowercase:link(UNIT_SETTLER,11)} voivat perustaa uusia {lowercase:link(CONCEPT_CITY,13)}. ({lowercase:link(CONCEPT_CITY)} voidaan perustaa mihin tahansa kaupunkipaikkaan liittyvään {lowercase:link(CONCEPT_URBAN,1)} ruutuun.) Monet kaupunkipaikat ovat {lowercase:link(CONCEPT_TRIBE,12)} hallussa. Ne on joko voitettava tai niiden kanssa on solmittava {lowercase:link(CONCEPT_ALLIANCE_TRIBE)} ennen kuin {lowercase:link(CONCEPT_CITY)} voidaan perustaa.
 
-Suoraan kaupunkipaikkaan sijoitettu yksikkö estää muita link(CONCEPT_NATION,13) perustamasta sinne link(CONCEPT_CITY,2).</fi>
+Suoraan kaupunkipaikkaan sijoitettu yksikkö estää muita {lowercase:link(CONCEPT_NATION,13)} perustamasta sinne {lowercase:link(CONCEPT_CITY,2)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CITY</zType>
@@ -3151,12 +3151,12 @@ Suoraan kaupunkipaikkaan sijoitettu yksikkö estää muita link(CONCEPT_NATION,1
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CONNECTED_FOREIGN</zType>
-		<fi>Pääkaupunkiisi {0_capital} yhdistetyt vieraat kaupungit (vaatii link(DIPLOMACY_PEACE,1)):
+		<fi>Pääkaupunkiisi {0_capital} yhdistetyt vieraat kaupungit (vaatii {lowercase:link(DIPLOMACY_PEACE,1)}):
 (Suuremmat ja kaukaisemmat kaupungit tuottavat enemmän)</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CRITICAL_HIT</zType>
-		<fi>Täysosumat aiheuttavat yksiköille kaksinkertaisen vahingon. Täysosuman mahdollisuutta parantavat jotkin link(CONCEPT_PROMOTION,11) sekä link(CONCEPT_GENERAL,11), joilla on link(RATING_WISDOM,2). Kaupungit ovat immuuneja täysosumille.
+		<fi>Täysosumat aiheuttavat yksiköille kaksinkertaisen vahingon. Täysosuman mahdollisuutta parantavat jotkin {lowercase:link(CONCEPT_PROMOTION,11)} sekä {lowercase:link(CONCEPT_GENERAL,11)}, joilla on {lowercase:link(RATING_WISDOM,2)}. Kaupungit ovat immuuneja täysosumille.
 		
 Kun pelin lisäasetuksista valitaan ”Näytä tulevat täysosumat”, tulevan täysosuman saavien yksiköiden yläpuolella näkyy kuvake (icon(PENDING_CRITICAL)).</fi>
 	</Entry>
@@ -3234,15 +3234,15 @@ Kun pelin lisäasetuksista valitaan ”Näytä tulevat täysosumat”, tulevan t
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_FAMILY</zType>
-		<fi>Suvut ovat kansakuntasi huomattavia klaaneja. Jokainen kaupunki kuuluu yhdelle suvuistasi ja saa etuja link(CONCEPT_FAMILY_CLASS,1) mukaan. 
+		<fi>Suvut ovat kansakuntasi huomattavia klaaneja. Jokainen kaupunki kuuluu yhdelle suvuistasi ja saa etuja {lowercase:link(CONCEPT_FAMILY_CLASS,1)} mukaan. 
 		
-link(CONCEPT_OPINION_FAMILY) vaikuttaa suvun kaupunkeihin ja yksiköihin. Siihen vaikuttavat etenkin suvun johtajan link(CONCEPT_OPINION_CHARACTER), suvun kaupunkien {YIELD_DISCONTENT}link(YIELD_DISCONTENT), suvulle lähetetyt link(CONCEPT_LUXURY,11) ja link(CONCEPT_OPINION_RELIGION), jos suku kuuluu uskontoon.</fi>
+link(CONCEPT_OPINION_FAMILY) vaikuttaa suvun kaupunkeihin ja yksiköihin. Siihen vaikuttavat etenkin suvun johtajan {lowercase:link(CONCEPT_OPINION_CHARACTER)}, suvun kaupunkien {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT)}, suvulle lähetetyt {lowercase:link(CONCEPT_LUXURY,11)} ja {lowercase:link(CONCEPT_OPINION_RELIGION)}, jos suku kuuluu uskontoon.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_FAMILY_CLASS</zType>
-		<fi>link(CONCEPT_FAMILY,1) luokka määrää, miten link(CONCEPT_FAMILY) vaikuttaa kaupunkeihinsa sekä mitkä lait, link(CONCEPT_LUXURY,11) ja muut olosuhteet tekevät sen tyytyväiseksi.
+		<fi>link(CONCEPT_FAMILY,1) luokka määrää, miten {lowercase:link(CONCEPT_FAMILY)} vaikuttaa kaupunkeihinsa sekä mitkä lait, {lowercase:link(CONCEPT_LUXURY,11)} ja muut olosuhteet tekevät sen tyytyväiseksi.
 
-Sukuluokkia ovat link(FAMILYCLASS_LANDOWNERS), link(FAMILYCLASS_CHAMPIONS), link(FAMILYCLASS_STATESMEN), link(FAMILYCLASS_PATRONS), link(FAMILYCLASS_CLERICS), link(FAMILYCLASS_SAGES), link(FAMILYCLASS_TRADERS), link(FAMILYCLASS_ARTISANS), link(FAMILYCLASS_RIDERS) ja link(FAMILYCLASS_HUNTERS).</fi>
+Sukuluokkia ovat {lowercase:link(FAMILYCLASS_LANDOWNERS)}, {lowercase:link(FAMILYCLASS_CHAMPIONS)}, {lowercase:link(FAMILYCLASS_STATESMEN)}, {lowercase:link(FAMILYCLASS_PATRONS)}, {lowercase:link(FAMILYCLASS_CLERICS)}, {lowercase:link(FAMILYCLASS_SAGES)}, {lowercase:link(FAMILYCLASS_TRADERS)}, {lowercase:link(FAMILYCLASS_ARTISANS)}, {lowercase:link(FAMILYCLASS_RIDERS)} ja {lowercase:link(FAMILYCLASS_HUNTERS)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_FROM_CHARACTER</zType>
@@ -3484,7 +3484,7 @@ Hyökkääjä ei kärsi vastahyökkäyksen aiheuttamaa vahinkoa sivustahyökkäy
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_KNOWLEDGE</zType>
-		<fi>Kahden link(CONCEPT_NATION,1) teknologisen edistyksen vertailu käyttää seuraavia tasoja:
+		<fi>Kahden {lowercase:link(CONCEPT_NATION,1)} teknologisen edistyksen vertailu käyttää seuraavia tasoja:
 {bullet}Alkeellinen
 {bullet}Naiivi
 {bullet}Pätevä
@@ -3497,9 +3497,9 @@ Hyökkääjä ei kärsi vastahyökkäyksen aiheuttamaa vahinkoa sivustahyökkäy
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_LEGITIMACY</zType>
-		<fi>Legitimiteettiä saa saavuttamalla link(CONCEPT_AMBITION,13) ja hankkimalla parempia link(CONCEPT_COGNOMEN,13), kuten link(COGNOMEN_GREAT). Aiemmista johtajien link(CONCEPT_COGNOMEN,14) saatu legitimiteetti vähenee aina uuden johtajan noustessa valtaan.
+		<fi>Legitimiteettiä saa saavuttamalla {lowercase:link(CONCEPT_AMBITION,13)} ja hankkimalla parempia {lowercase:link(CONCEPT_COGNOMEN,13)}, kuten link(COGNOMEN_GREAT). Aiemmista johtajien {lowercase:link(CONCEPT_COGNOMEN,14)} saatu legitimiteetti vähenee aina uuden johtajan noustessa valtaan.
 		
-Korkeampi legitimiteetti parantaa link(CONCEPT_OPINION_FAMILY,2) ja tuottaa enemmän link(YIELD_ORDERS,13) vuoroa kohti.</fi>
+Korkeampi legitimiteetti parantaa {lowercase:link(CONCEPT_OPINION_FAMILY,2)} ja tuottaa enemmän {lowercase:link(YIELD_ORDERS,13)} vuoroa kohti.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_LEGITIMACY_OPINIONS</zType>
@@ -3519,7 +3519,7 @@ Korkeampi legitimiteetti parantaa link(CONCEPT_OPINION_FAMILY,2) ja tuottaa enem
 
 {bullet}Alex – Tarkoittaa hahmoa link(CHARACTER_ALEXANDER), joka on link(NATION_GREECE,1) ensimmäinen perillinen.
 
-{bullet}Babs – Tarkoittaa link(CONCEPT_NATION,2) link(NATION_BABYLONIA).
+{bullet}Babs – Tarkoittaa {lowercase:link(CONCEPT_NATION,2)} link(NATION_BABYLONIA).
 
 {bullet}Chad/Neb – Tarkoittaa hahmoa link(CHARACTER_NEBUCHADNEZZAR), joka on link(NATION_BABYLONIA,1) ensimmäinen johtaja.
 
@@ -3539,21 +3539,21 @@ Korkeampi legitimiteetti parantaa link(CONCEPT_OPINION_FAMILY,2) ja tuottaa enem
 
 {bullet}Haty – Tarkoittaa hahmoa link(CHARACTER_HATSHEPSUT), joka on link(NATION_EGYPT,1) ensimmäinen johtaja.
 
-{bullet}ICS – Infinite City Sleaze: kaupunkien rakentaminen mahdollisimman tiheään, jotta resursseja saadaan mahdollisimman paljon mahdollisimman vähällä kehityksellä. Ongelma toistuu strategiapeleissä; Old World ratkaisee sen ennalta määrätyillä link(CONCEPT_CITY_SITE,14).
+{bullet}ICS – Infinite City Sleaze: kaupunkien rakentaminen mahdollisimman tiheään, jotta resursseja saadaan mahdollisimman paljon mahdollisimman vähällä kehityksellä. Ongelma toistuu strategiapeleissä; Old World ratkaisee sen ennalta määrätyillä {lowercase:link(CONCEPT_CITY_SITE,14)}.
 
 {bullet}Main – Main Branch: pelin julkinen julkaisuversio. Mohawk päivittää päähaaran vasta sen jälkeen, kun päivitykset on testattu testihaarassa.
 
-{bullet}Mod – Modifikaatio eli pelin lisäosa, joka muuttaa peruspeliä. Suosittuja modeja ovat uudet link(CONCEPT_NATION,11), pelitilat ja hahmomuotokuvat. Modien hallinnan voi avata pelin päävalikosta.
+{bullet}Mod – Modifikaatio eli pelin lisäosa, joka muuttaa peruspeliä. Suosittuja modeja ovat uudet {lowercase:link(CONCEPT_NATION,11)}, pelitilat ja hahmomuotokuvat. Modien hallinnan voi avata pelin päävalikosta.
 
 {bullet}Mohawk/s – Tarkoittaa joko Old Worldin kehittänyttä Mohawk Games -studiota tai sen työntekijöitä.
 
 {bullet}MP – Multiplayer: moninpeli, jossa on useita ihmispelaajia. Sitä voi pelata verkossa, pilvipelinä, samalla koneella vuorotellen tai palvelintilassa (PITBOSS).
 
-{bullet}OCC – link(CONCEPT_ONE_CITY_CHALLENGE): peliasetus, jossa ihmispelaajilla on vain yksi kaupunki. He eivät voi rakentaa link(UNIT_SETTLER,13).
+{bullet}OCC – link(CONCEPT_ONE_CITY_CHALLENGE): peliasetus, jossa ihmispelaajilla on vain yksi kaupunki. He eivät voi rakentaa {lowercase:link(UNIT_SETTLER,13)}.
 
 {bullet}OTC – Offworld Trading Company, Mohawk Gamesin Marsiin sijoittuva talousstrategiapeli.
 
-{bullet}RAI/PTW – Ruthless AI (aiemmin Play To Win): peliasetus, jossa tekoälypelaajat kilpailevat link(CONCEPT_CITY_SITE,12) valtaamisesta ja suhtautuvat kielteisemmin pelaajaan, joka lähestyy voittoa.
+{bullet}RAI/PTW – Ruthless AI (aiemmin Play To Win): peliasetus, jossa tekoälypelaajat kilpailevat {lowercase:link(CONCEPT_CITY_SITE,12)} valtaamisesta ja suhtautuvat kielteisemmin pelaajaan, joka lähestyy voittoa.
 
 {bullet}RNG – Random Number Generator: satunnaislukugeneraattori eli pelimekaniikan satunnaistekijä. Esimerkiksi täysosuman prosentuaaliseen todennäköisyyteen vaikuttaa satunnaisluku.
 
@@ -3567,9 +3567,9 @@ Korkeampi legitimiteetti parantaa link(CONCEPT_OPINION_FAMILY,2) ja tuottaa enem
 
 {bullet}Test – Test Branch: julkinen testiversio, jossa Mohawk kokeilee päivityksiä. Se voi siksi olla epävakaa. Sitä ei suositella moninpeliin tai viikon peliin; käytä niissä päähaaraa.
 
-{bullet}UU – Unique Unit: link(CONCEPT_NATION,1) oma yksikkö, jota voi rakentaa kaupungeissa, joissa on link(IMPROVEMENT_GARRISON_2) tai link(IMPROVEMENT_GARRISON_3). Esimerkiksi link(NATION_ROME,1) link(UNIT_LEGIONARY).
+{bullet}UU – Unique Unit: link(CONCEPT_NATION,1) oma yksikkö, jota voi rakentaa kaupungeissa, joissa on {lowercase:link(IMPROVEMENT_GARRISON_2)} tai {lowercase:link(IMPROVEMENT_GARRISON_3)}. Esimerkiksi link(NATION_ROME,1) {lowercase:link(UNIT_LEGIONARY)}.
 
-{bullet}VHA – Very High Advantage: peliasetus, joka antaa tekoälylle suurimman mahdollisen edun ja paljon bonuksia vuoroa kohti. Yhdessä asetusten link(DIFFICULTY_GREAT), link(TRIBELEVEL_RAGING) link(TRIBE_BARBARIANS) ja Play to Win kanssa se tekee Old Worldista mahdollisimman vaikean.
+{bullet}VHA – Very High Advantage: peliasetus, joka antaa tekoälylle suurimman mahdollisen edun ja paljon bonuksia vuoroa kohti. Yhdessä asetusten {lowercase:link(DIFFICULTY_GREAT)}, {lowercase:link(TRIBELEVEL_RAGING)} link(TRIBE_BARBARIANS) ja Play to Win kanssa se tekee Old Worldista mahdollisimman vaikean.
 
 {bullet}XML – Merkintäkieltä sisältävät tekstitiedostot, joihin tallennetaan pelin tapahtumien, hahmojen, bonusten ja muiden asioiden rakenteita. Ne toimitetaan pelin Reference-kansiossa.
 </fi>
@@ -3584,17 +3584,17 @@ Korkeampi legitimiteetti parantaa link(CONCEPT_OPINION_FAMILY,2) ja tuottaa enem
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_LUXURY</zType>
-		<fi>Ylellisyystuotteita voi toimittaa kaupunkiin sen link(YIELD_HAPPINESS,1) lisäämiseksi. Niitä voi myös toimittaa muille link(CONCEPT_NATION,19), link(CONCEPT_TRIBE,19) ja link(CONCEPT_FAMILY,19) niiden sinusta muodostaman mielipiteen parantamiseksi.
+		<fi>Ylellisyystuotteita voi toimittaa kaupunkiin sen {lowercase:link(YIELD_HAPPINESS,1)} lisäämiseksi. Niitä voi myös toimittaa muille {lowercase:link(CONCEPT_NATION,19)}, {lowercase:link(CONCEPT_TRIBE,19)} ja {lowercase:link(CONCEPT_FAMILY,19)} niiden sinusta muodostaman mielipiteen parantamiseksi.
 		
-Jokaisella link(CONCEPT_FAMILY_CLASS,6) on kaksi ylellisyystuotetta, jotka parantavat link(CONCEPT_OPINION_FAMILY,2) tavallista enemmän. Esimerkiksi link(FAMILYCLASS_CLERICS) suosivat link(RESOURCE_INCENSE,2) ja link(RESOURCE_LAVENDER,2).
+Jokaisella {lowercase:link(CONCEPT_FAMILY_CLASS,6)} on kaksi ylellisyystuotetta, jotka parantavat {lowercase:link(CONCEPT_OPINION_FAMILY,2)} tavallista enemmän. Esimerkiksi {lowercase:link(FAMILYCLASS_CLERICS)} suosivat {lowercase:link(RESOURCE_INCENSE,2)} ja {lowercase:link(RESOURCE_LAVENDER,2)}.
 
 Ylellisyystuotteita saadaan seuraavista resursseista:</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_MERCENARY</zType>
-		<fi>link(NATION_CARTHAGE) ja kansakunnat, joiden johtaja on link(TRAIT_ORATOR_ARCHETYPE), voivat palkata heimojen palkkasoturiyksiköitä link(CONCEPT_TRIBE,14). Hinta riippuu yksikön icon(ATTACKDEFENSE)voimasta, sen heimon link(CONCEPT_OPINION_TRIBE,4) sinusta ja tähän mennessä värvättyjen palkkasoturien määrästä. Muita palkkasotureita voi palkata tapahtumista.
+		<fi>link(NATION_CARTHAGE) ja kansakunnat, joiden johtaja on {lowercase:link(TRAIT_ORATOR_ARCHETYPE)}, voivat palkata heimojen palkkasoturiyksiköitä {lowercase:link(CONCEPT_TRIBE,14)}. Hinta riippuu yksikön icon(ATTACKDEFENSE)voimasta, sen heimon {lowercase:link(CONCEPT_OPINION_TRIBE,4)} sinusta ja tähän mennessä värvättyjen palkkasoturien määrästä. Muita palkkasotureita voi palkata tapahtumista.
 		
-Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % suuremmat, eivätkä he kuulu mihinkään link(CONCEPT_FAMILY,5).</fi>
+Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % suuremmat, eivätkä he kuulu mihinkään {lowercase:link(CONCEPT_FAMILY,5)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_MINOR_CITY</zType>
@@ -3674,9 +3674,9 @@ Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % su
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OPINION_RELIGION</zType>
-		<fi>Uskonnon mielipide vaikuttaa suoraan sen seuraajien eli hahmojen, link(CONCEPT_FAMILY,12), link(CONCEPT_NATION,12) ja link(CONCEPT_TRIBE,12) mielipiteisiin.
+		<fi>Uskonnon mielipide vaikuttaa suoraan sen seuraajien eli hahmojen, {lowercase:link(CONCEPT_FAMILY,12)}, {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} mielipiteisiin.
 		
-Lisäksi uskonnon mielipide vaikuttaa {YIELD_DISCONTENT}link(YIELD_DISCONTENT,5) kaupungeissa, joissa kyseinen uskonto on läsnä.</fi>
+Lisäksi uskonnon mielipide vaikuttaa {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,5)} kaupungeissa, joissa kyseinen uskonto on läsnä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OPINION_TRIBE</zType>
@@ -3700,7 +3700,7 @@ Lisäksi uskonnon mielipide vaikuttaa {YIELD_DISCONTENT}link(YIELD_DISCONTENT,5)
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_POWER</zType>
-		<fi>Kahden link(CONCEPT_NATION,1) ja/tai link(CONCEPT_TRIBE,1) sotilaallisen voiman vertailu käyttää seuraavia tasoja:
+		<fi>Kahden {lowercase:link(CONCEPT_NATION,1)} ja/tai {lowercase:link(CONCEPT_TRIBE,1)} sotilaallisen voiman vertailu käyttää seuraavia tasoja:
 {bullet}Paljon heikompi
 {bullet}Heikompi
 {bullet}Tasavertainen
@@ -3713,9 +3713,9 @@ Lisäksi uskonnon mielipide vaikuttaa {YIELD_DISCONTENT}link(YIELD_DISCONTENT,5)
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_PROMOTION</zType>
-		<fi>Ylennykset antavat yksiköille erilaisia taistelubonuksia. Niitä ansaitaan noustaessa tasolle joko saamalla link(CONCEPT_XP,2) tai käyttämällä {YIELD_TRAINING}link(YIELD_TRAINING,2). Aina kun yksikkö valitsee ylennyksen, sen seuraavaa tasoa varten arvotaan kolme uutta sopivien ylennysten joukosta. Yksiköillä on enintään int(MAX_LEVELS) tasoa.
+		<fi>Ylennykset antavat yksiköille erilaisia taistelubonuksia. Niitä ansaitaan noustaessa tasolle joko saamalla {lowercase:link(CONCEPT_XP,2)} tai käyttämällä {YIELD_TRAINING}{lowercase:link(YIELD_TRAINING,2)}. Aina kun yksikkö valitsee ylennyksen, sen seuraavaa tasoa varten arvotaan kolme uutta sopivien ylennysten joukosta. Yksiköillä on enintään int(MAX_LEVELS) tasoa.
 
-Yksiköt voivat myös tilapäisesti periä ylennyksiä link(CONCEPT_GENERAL,12) piirteistä.
+Yksiköt voivat myös tilapäisesti periä ylennyksiä {lowercase:link(CONCEPT_GENERAL,12)} piirteistä.
 		</fi>
 	</Entry>
 	<Entry>
@@ -3724,7 +3724,7 @@ Yksiköt voivat myös tilapäisesti periä ylennyksiä link(CONCEPT_GENERAL,12) 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_PROXIMITY</zType>
-		<fi>Kahden link(CONCEPT_NATION,1) ja/tai link(CONCEPT_TRIBE,1) kaupunkien välisten etäisyyksien vertailu käyttää seuraavia tasoja:
+		<fi>Kahden {lowercase:link(CONCEPT_NATION,1)} ja/tai {lowercase:link(CONCEPT_TRIBE,1)} kaupunkien välisten etäisyyksien vertailu käyttää seuraavia tasoja:
 {bullet}Hyvin lähellä
 {bullet}Lähellä
 {bullet}Lähistöllä
@@ -3733,17 +3733,17 @@ Yksiköt voivat myös tilapäisesti periä ylennyksiä link(CONCEPT_GENERAL,12) 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RANGE</zType>
-		<fi>Kaukotaisteluyksiköt voivat hyökätä kauempana oleviin yksiköihin kantamansa rajoissa. link(HEIGHT_HILL,6) oleminen lisää kantamaa yhdellä, ellei kohdekin ole link(HEIGHT_HILL,6). Myös link(PROMOTION_MARKSMAN)-ylennys lisää kantamaa, samoin link(PROJECT_TOWERS) kaupungissa oleville kaukotaisteluyksiköille.
+		<fi>Kaukotaisteluyksiköt voivat hyökätä kauempana oleviin yksiköihin kantamansa rajoissa. link(HEIGHT_HILL,6) oleminen lisää kantamaa yhdellä, ellei kohdekin ole {lowercase:link(HEIGHT_HILL,6)}. Myös {lowercase:link(PROMOTION_MARKSMAN)}-ylennys lisää kantamaa, samoin {lowercase:link(PROJECT_TOWERS)} kaupungissa oleville kaukotaisteluyksiköille.
 			
-Joillakin kaukotaisteluyksiköillä, kuten link(UNIT_ONAGER,19), on myös vähimmäiskantama. Toisilla, kuten link(UNIT_CROSSBOWMAN,19), on kiinteä yhden ruudun kantama, jota ei voi kasvattaa.</fi>
+Joillakin kaukotaisteluyksiköillä, kuten {lowercase:link(UNIT_ONAGER,19)}, on myös vähimmäiskantama. Toisilla, kuten {lowercase:link(UNIT_CROSSBOWMAN,19)}, on kiinteä yhden ruudun kantama, jota ei voi kasvattaa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RATING</zType>
-		<fi>Hahmoilla on neljä ominaisuutta, joiden arvot perustuvat usein link(CONCEPT_ARCHETYPE,5) ja link(CONCEPT_TRAIT,15): link(RATING_WISDOM), link(RATING_CHARISMA), link(RATING_COURAGE) ja link(RATING_DISCIPLINE).
+		<fi>Hahmoilla on neljä ominaisuutta, joiden arvot perustuvat usein {lowercase:link(CONCEPT_ARCHETYPE,5)} ja {lowercase:link(CONCEPT_TRAIT,15)}: link(RATING_WISDOM), {lowercase:link(RATING_CHARISMA)}, {lowercase:link(RATING_COURAGE)} ja {lowercase:link(RATING_DISCIPLINE)}.
 
-Johtajasi, jokaisen hänen link(CONCEPT_SPOUSE,1), läheisten perillisten ja link(CONCEPT_COURTIER,12) ominaisuudet lisäävät kaikki kansakunnan tuotoksia. Esimerkiksi kaikkien näiden hahmojen link(RATING_WISDOM) vaikuttaa suoraan kansakuntasi link(YIELD_SCIENCE,5). 
+Johtajasi, jokaisen hänen {lowercase:link(CONCEPT_SPOUSE,1)}, läheisten perillisten ja {lowercase:link(CONCEPT_COURTIER,12)} ominaisuudet lisäävät kaikki kansakunnan tuotoksia. Esimerkiksi kaikkien näiden hahmojen {lowercase:link(RATING_WISDOM)} vaikuttaa suoraan kansakuntasi {lowercase:link(YIELD_SCIENCE,5)}. 
 
-Hahmon ominaisuudet voivat lisäksi vaikuttaa kansakunnan tuotoksiin ja suhteisiin, kun hänet nimitetään link(CONCEPT_COUNCILOR,10) tai link(CONCEPT_AGENT,10). Yksittäisten yksiköiden ja kaupunkien osalta link(CONCEPT_GENERAL,1) ominaisuudet vaikuttavat hänen yksiköidensä taistelukykyyn ja link(CONCEPT_GOVERNOR,1) ominaisuudet toimivat joidenkin kaupungin tuotosten kertoimena.</fi>
+Hahmon ominaisuudet voivat lisäksi vaikuttaa kansakunnan tuotoksiin ja suhteisiin, kun hänet nimitetään {lowercase:link(CONCEPT_COUNCILOR,10)} tai {lowercase:link(CONCEPT_AGENT,10)}. Yksittäisten yksiköiden ja kaupunkien osalta {lowercase:link(CONCEPT_GENERAL,1)} ominaisuudet vaikuttavat hänen yksiköidensä taistelukykyyn ja {lowercase:link(CONCEPT_GOVERNOR,1)} ominaisuudet toimivat joidenkin kaupungin tuotosten kertoimena.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_REGENT</zType>
@@ -3751,9 +3751,9 @@ Hahmon ominaisuudet voivat lisäksi vaikuttaa kansakunnan tuotoksiin ja suhteisi
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RELIGION</zType>
-		<fi>Uskontoja on kahdenlaisia: maailmanuskontoja ja pakanauskontoja. link(CONCEPT_WORLD_RELIGION,11), kuten link(RELIGION_JUDAISM), perustaa ensimmäinen link(CONCEPT_NATION), joka täyttää niiden erityisvaatimukset. link(CONCEPT_PAGAN_RELIGION,11) perustetaan rakentamalla kansakunnan ensimmäinen link(CONCEPT_SHRINE).
+		<fi>Uskontoja on kahdenlaisia: maailmanuskontoja ja pakanauskontoja. link(CONCEPT_WORLD_RELIGION,11), kuten link(RELIGION_JUDAISM), perustaa ensimmäinen {lowercase:link(CONCEPT_NATION)}, joka täyttää niiden erityisvaatimukset. link(CONCEPT_PAGAN_RELIGION,11) perustetaan rakentamalla kansakunnan ensimmäinen {lowercase:link(CONCEPT_SHRINE)}.
 		
-Kaikki uskonnot tuottavat {YIELD_CULTURE}link(YIELD_CULTURE,2) ja vaikuttavat {YIELD_HAPPINESS}link(YIELD_HAPPINESS,5) link(CONCEPT_OPINION_RELIGION,1) mukaan. Uskonnoista voi myös tehdä link(CONCEPT_STATE_RELIGION,12) lisäetujen saamiseksi; link(CONCEPT_PAGAN_RELIGION) vaatii lain link(LAW_DIVINE_RULE) tullakseen link(CONCEPT_STATE_RELIGION,10). link(CONCEPT_WORLD_RELIGION,13) voi kehittää edelleen link(CONCEPT_THEOLOGY,14).</fi>
+Kaikki uskonnot tuottavat {YIELD_CULTURE}{lowercase:link(YIELD_CULTURE,2)} ja vaikuttavat {YIELD_HAPPINESS}{lowercase:link(YIELD_HAPPINESS,5)} {lowercase:link(CONCEPT_OPINION_RELIGION,1)} mukaan. Uskonnoista voi myös tehdä {lowercase:link(CONCEPT_STATE_RELIGION,12)} lisäetujen saamiseksi; {lowercase:link(CONCEPT_PAGAN_RELIGION)} vaatii lain {lowercase:link(LAW_DIVINE_RULE)} tullakseen {lowercase:link(CONCEPT_STATE_RELIGION,10)}. link(CONCEPT_WORLD_RELIGION,13) voi kehittää edelleen {lowercase:link(CONCEPT_THEOLOGY,14)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RETREAT</zType>
@@ -3761,9 +3761,9 @@ Kaikki uskonnot tuottavat {YIELD_CULTURE}link(YIELD_CULTURE,2) ja vaikuttavat {Y
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_DISCIPLE</zType>
-		<fi>Opetuslapsi voi levittää link(CONCEPT_RELIGION,2), rakentaa link(CONCEPT_RELIGION,1) link(CONCEPT_IMPROVEMENT,13) ja lain link(LAW_ORTHODOXY) avulla puhdistaa kaupungeista muita link(CONCEPT_RELIGION,13). Opetuslapsia voi tuottaa vain kaupungeissa, joissa on sen link(CONCEPT_RELIGION) ja jotka ovat kyseisen uskonnon link(CONCEPT_HOLY_CITY), jos se on link(CONCEPT_STATE_RELIGION), tai jos link(CONCEPT_NATION,6) on laki link(LAW_TOLERANCE).
+		<fi>Opetuslapsi voi levittää {lowercase:link(CONCEPT_RELIGION,2)}, rakentaa {lowercase:link(CONCEPT_RELIGION,1)} {lowercase:link(CONCEPT_IMPROVEMENT,13)} ja lain {lowercase:link(LAW_ORTHODOXY)} avulla puhdistaa kaupungeista muita {lowercase:link(CONCEPT_RELIGION,13)}. Opetuslapsia voi tuottaa vain kaupungeissa, joissa on sen {lowercase:link(CONCEPT_RELIGION)} ja jotka ovat kyseisen uskonnon {lowercase:link(CONCEPT_HOLY_CITY)}, jos se on {lowercase:link(CONCEPT_STATE_RELIGION)}, tai jos {lowercase:link(CONCEPT_NATION,6)} on laki {lowercase:link(LAW_TOLERANCE)}.
 		
-link(CONCEPT_IDLE,11) opetuslapset tuottavat hieman tuotoksia ollessaan link(CONCEPT_RELIGION,1) link(CONCEPT_IMPROVEMENT,3). Esimerkiksi link(IMPROVEMENTCLASS_MONASTERY,3) oleva opetuslapsi tuottaa hieman {YIELD_SCIENCE}link(YIELD_SCIENCE,2) joka vuoro.</fi>
+link(CONCEPT_IDLE,11) opetuslapset tuottavat hieman tuotoksia ollessaan {lowercase:link(CONCEPT_RELIGION,1)} {lowercase:link(CONCEPT_IMPROVEMENT,3)}. Esimerkiksi {lowercase:link(IMPROVEMENTCLASS_MONASTERY,3)} oleva opetuslapsi tuottaa hieman {YIELD_SCIENCE}{lowercase:link(YIELD_SCIENCE,2)} joka vuoro.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RELIGION_CITY_IMPROVEMENTS</zType>
@@ -3911,9 +3911,9 @@ link(CONCEPT_IDLE,11) opetuslapset tuottavat hieman tuotoksia ollessaan link(CON
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TRADE_NETWORK</zType>
-		<fi>Kauppaverkosto koostuu kaikista ruuduista, jotka ovat yhteydessä pääkaupunkiin {0_capital} link(CONCEPT_ROAD,12), link(CONCEPT_RIVER,12), link(CONCEPT_URBAN,1) ruutujen tai avoimen veden kautta.
+		<fi>Kauppaverkosto koostuu kaikista ruuduista, jotka ovat yhteydessä pääkaupunkiin {0_capital} {lowercase:link(CONCEPT_ROAD,12)}, {lowercase:link(CONCEPT_RIVER,12)}, {lowercase:link(CONCEPT_URBAN,1)} ruutujen tai avoimen veden kautta.
 
-Kauppaverkostosi vieraat kaupungit, mikä edellyttää link(CONCEPT_PEACE_PLAYER,2), tuottavat {YIELD_MONEY}link(YIELD_MONEY,2) joka vuoro.</fi>
+Kauppaverkostosi vieraat kaupungit, mikä edellyttää {lowercase:link(CONCEPT_PEACE_PLAYER,2)}, tuottavat {YIELD_MONEY}{lowercase:link(YIELD_MONEY,2)} joka vuoro.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_NEXT_TRADE_OUTPOST</zType>
@@ -4045,9 +4045,9 @@ Kauppaverkostosi vieraat kaupungit, mikä edellyttää link(CONCEPT_PEACE_PLAYER
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_URBAN_ADJACENCY</zType>
-		<fi>Useimmat kaupunkirakennelmat voi rakentaa vain ruutuihin, jotka ovat jo link(TERRAIN_URBAN,2) tai jotka sijaitsevat kaupungin keskustan tai kahden link(TERRAIN_URBAN,1) ruudun vieressä. Rannikolle rakennettaessa yksi viereinen rannikon link(TERRAIN_URBAN,1) ruutu riittää.
+		<fi>Useimmat kaupunkirakennelmat voi rakentaa vain ruutuihin, jotka ovat jo {lowercase:link(TERRAIN_URBAN,2)} tai jotka sijaitsevat kaupungin keskustan tai kahden {lowercase:link(TERRAIN_URBAN,1)} ruudun vieressä. Rannikolle rakennettaessa yksi viereinen rannikon {lowercase:link(TERRAIN_URBAN,1)} ruutu riittää.
 		
-Jotkin rakennelmat, kuten link(IMPROVEMENT_HAMLET,11) ja pyhäköt, sivuuttavat nämä vierekkäisyyssäännöt.</fi>
+Jotkin rakennelmat, kuten {lowercase:link(IMPROVEMENT_HAMLET,11)} ja pyhäköt, sivuuttavat nämä vierekkäisyyssäännöt.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_VISION</zType>
@@ -4059,7 +4059,7 @@ Jotkin rakennelmat, kuten link(IMPROVEMENT_HAMLET,11) ja pyhäköt, sivuuttavat 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_WONDER</zType>
-		<fi>Ihmeet ovat ainutlaatuisia link(CONCEPT_IMPROVEMENT,13), jotka voi rakentaa vain kerran. Heti kun yksi link(CONCEPT_NATION) aloittaa ihmeen rakentamisen, kukaan muu ei voi rakentaa sitä, ellei vihamielinen yksikkö tule keskeneräisen ihmeen ruutuun ja tuhoa sitä.
+		<fi>Ihmeet ovat ainutlaatuisia {lowercase:link(CONCEPT_IMPROVEMENT,13)}, jotka voi rakentaa vain kerran. Heti kun yksi {lowercase:link(CONCEPT_NATION)} aloittaa ihmeen rakentamisen, kukaan muu ei voi rakentaa sitä, ellei vihamielinen yksikkö tule keskeneräisen ihmeen ruutuun ja tuhoa sitä.
 		
 Kaikki ihmeet eivät ole saatavilla jokaisessa pelissä, vaan saatavilla olevat ihmeet valitaan satunnaisesti pelin alussa.</fi>
 	</Entry>
@@ -4069,11 +4069,11 @@ Kaikki ihmeet eivät ole saatavilla jokaisessa pelissä, vaan saatavilla olevat 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_XP</zType>
-		<fi>Yksiköt ja hahmot voivat ansaita kokemusta (XP), joka johtaa yksiköiden link(CONCEPT_PROMOTION,15) sekä hahmojen parempiin link(CONCEPT_TRAIT,15) ja link(CONCEPT_RATING,15).
+		<fi>Yksiköt ja hahmot voivat ansaita kokemusta (XP), joka johtaa yksiköiden {lowercase:link(CONCEPT_PROMOTION,15)} sekä hahmojen parempiin {lowercase:link(CONCEPT_TRAIT,15)} ja {lowercase:link(CONCEPT_RATING,15)}.
 		
-Yksiköt ansaitsevat kokemusta taistelussa tai ollessaan tietyissä link(CONCEPT_IMPROVEMENT,14). link(UNITTRAIT_MELEE)-yksiköt ansaitsevat kokemusta link(IMPROVEMENT_BARRACKS,3) ja link(UNITTRAIT_RANGED)-yksiköt link(IMPROVEMENT_RANGE,6).
+Yksiköt ansaitsevat kokemusta taistelussa tai ollessaan tietyissä {lowercase:link(CONCEPT_IMPROVEMENT,14)}. link(UNITTRAIT_MELEE)-yksiköt ansaitsevat kokemusta {lowercase:link(IMPROVEMENT_BARRACKS,3)} ja {lowercase:link(UNITTRAIT_RANGED)}-yksiköt {lowercase:link(IMPROVEMENT_RANGE,6)}.
 
-Hahmot ansaitsevat kokemusta suorittamalla tehtäviä, toimimalla esimerkiksi link(CONCEPT_GENERAL,9), link(CONCEPT_GOVERNOR,9) tai link(CONCEPT_COUNCILOR,9) sekä tapahtumissa.</fi>
+Hahmot ansaitsevat kokemusta suorittamalla tehtäviä, toimimalla esimerkiksi {lowercase:link(CONCEPT_GENERAL,9)}, {lowercase:link(CONCEPT_GOVERNOR,9)} tai {lowercase:link(CONCEPT_COUNCILOR,9)} sekä tapahtumissa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_HP</zType>
@@ -4097,9 +4097,9 @@ Hahmot ansaitsevat kokemusta suorittamalla tehtäviä, toimimalla esimerkiksi li
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CONCEPT_WATER_TRANSPORT</zType>
-		<fi>Maayksiköt voivat kulkea hyvin nopeasti omistettujen veden link(CONCEPT_TERRITORY,1) ruutujen tai jo link(CONCEPT_ANCHORED,12) laivojen kantamalla olevien ruutujen kautta missä tahansa yhdistelmässä.
+		<fi>Maayksiköt voivat kulkea hyvin nopeasti omistettujen veden {lowercase:link(CONCEPT_TERRITORY,1)} ruutujen tai jo {lowercase:link(CONCEPT_ANCHORED,12)} laivojen kantamalla olevien ruutujen kautta missä tahansa yhdistelmässä.
 
-Vesikuljetuksella liikkuvat yksiköt eivät tavallisesti voi pysähtyä vesiruutuun, mutta matkustamista minkä tahansa määrän ankkuroituja laivoja kautta yhdellä liikkeellä ei ole rajoitettu link(CONCEPT_FATIGUE,1) rajoissa.</fi>
+Vesikuljetuksella liikkuvat yksiköt eivät tavallisesti voi pysähtyä vesiruutuun, mutta matkustamista minkä tahansa määrän ankkuroituja laivoja kautta yhdellä liikkeellä ei ole rajoitettu {lowercase:link(CONCEPT_FATIGUE,1)} rajoissa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CONCEPT_COOLDOWN</zType>
@@ -9801,8 +9801,8 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OCCURRENCE_VEGETATION_REDUCE</zType>
-		<fi>[Kaikki ruudut] {1_percent} mahdollisuus, että ruutujen {0_vegetation} kasvillisuus muuttuu: {2_vegetation}
-   icon(bullet)[Rakennelmat] Vaikutusalueen ruutujen link(CONCEPT_IMPROVEMENT,11) saavat vaikutuksen link(CONCEPT_PILLAGE)
+		<fi>[Kaikki ruudut] {1_percent} mahdollisuus, että ruutujen {lowercase:{0_vegetation}} kasvillisuus muuttuu: {2_vegetation}
+   icon(bullet)[Rakennelmat] Vaikutusalueen ruutujen {lowercase:link(CONCEPT_IMPROVEMENT,11)} saavat vaikutuksen {lowercase:link(CONCEPT_PILLAGE)}
    icon(bullet)Vaikutus voi levitä viereisiin ruutuihin</fi>
 	</Entry>
 	<Entry>

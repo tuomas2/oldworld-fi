@@ -107,7 +107,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_PRECIOUS_RESOURCE</zType>
-		<fi>Arvokkaat luonnonvarat ovat luonnonvarojen alaryhmä, joka antaa joissakin tilanteissa lisäbonuksia, kuten link(FAMILYCLASS_PATRONS,1) link(CONCEPT_FAMILY_CLASS,1) 25 %:n link(YIELD_CULTURE,1) bonuksen.
+		<fi>Arvokkaat luonnonvarat ovat luonnonvarojen alaryhmä, joka antaa joissakin tilanteissa lisäbonuksia, kuten {lowercase:link(FAMILYCLASS_PATRONS,1)} {lowercase:link(CONCEPT_FAMILY_CLASS,1)} 25 %:n {lowercase:link(YIELD_CULTURE,1)} bonuksen.
 		
 Arvokkaisiin luonnonvaroihin kuuluvat seuraavat:</fi>
 	</Entry>

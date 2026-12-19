@@ -164,7 +164,7 @@ Tekijänoikeuksien suojatila</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_JUKEBOX_EXPLANATION</zType>
-		<fi>Pelin musiikki alkaa, kun tutkit link(TECH_DRAMA,1).
+		<fi>Pelin musiikki alkaa, kun tutkit {lowercase:link(TECH_DRAMA,1)}.
 Alla voit toistaa tai poistaa käytöstä yksittäisiä musiikkikappaleita.</fi>
 	</Entry>
 	<Entry>

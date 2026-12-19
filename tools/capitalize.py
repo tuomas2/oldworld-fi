@@ -14,6 +14,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import owtext as ow  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PO_GLOB = os.path.join(ROOT, "translations", "fi", "*.po")
 SRC_GLOB = os.path.join(ROOT, "source", "Reference", "XML", "Infos", "text-*.xml")
@@ -85,11 +88,13 @@ _TRAILING_MARKUP = re.compile(r"(?:<[^<>]*>|\{(?:/?[a-z_]+=?[^{}:]*|/?(?:if|else
 
 
 def at_sentence_start(pre):
-    pre = _TRAILING_MARKUP.sub("", pre)
-    pre = re.sub(r"(\\n)+$", "", pre).rstrip()
-    if not pre:
-        return True
-    return pre.endswith((".", "!", "?", ":", "\\n", "•", "-", "–", "\"", "{sentencecase:", "{uppercase:"))
+    """pre is unescaped msgstr text before the reference."""
+    pre = _TRAILING_MARKUP.sub(lambda m: "\n" if "\n" in m.group(0) else "", pre)
+    pre = re.sub(r"icon\(bullet\)\s*$", "\n", pre).rstrip(" \t")
+    if not pre or pre.endswith("\n"):
+        return True  # start of text, of a line or of a bullet item
+    return pre.endswith((".", "!", "?", ":", "•", "-", "–", "\"", "»", "”",
+                         "{sentencecase:", "{uppercase:"))
 
 
 def match_paren(s, i):
@@ -120,7 +125,16 @@ def wrap_refs(fi, terms):
         else:
             end = m.end()
         before = fi[:m.start()]
-        if before.endswith("{lowercase:") or at_sentence_start(before):
+        w = len("{lowercase:")
+        if before.endswith("{lowercase:"):
+            # wrapped earlier: unwrap if it actually starts a sentence or line
+            if at_sentence_start(before[:-w]) and fi[end:end + 1] == "}":
+                out.append(fi[i:m.start() - w])
+                out.append(fi[m.start():end])
+                i = end + 1
+                changed += 1
+            continue
+        if at_sentence_start(before):
             continue
         out.append(fi[i:m.start()])
         out.append("{lowercase:" + fi[m.start():end] + "}")
@@ -133,40 +147,42 @@ def wrap_refs(fi, terms):
 def main():
     dry = "--dry-run" in sys.argv
     src = source_names()
-    files = {p: open(p, encoding="utf-8").read() for p in sorted(glob.glob(PO_GLOB))}
+    pos = {p: ow.read_po(p) for p in sorted(glob.glob(PO_GLOB))}
     terms = set()
     if os.path.exists(TERMS_FILE):
         terms = set(open(TERMS_FILE, encoding="utf-8").read().split())
-    for text in files.values():
-        for m in ENTRY.finditer(text):
-            key, en, fi = m.group(2), m.group(3), m.group(4)
-            if is_term(key, en, fi, src) or (key.startswith(FAMILY) and fi[:1].islower()):
-                terms.add(key)
+    for _, entries in pos.values():
+        for e in entries:
+            if is_term(e.ctx, e.msgid, e.msgstr, src) or (
+                    e.ctx.startswith(FAMILY) and e.msgstr[:1].islower()):
+                terms.add(e.ctx)
     if not dry:
         open(TERMS_FILE, "w", encoding="utf-8").write("\n".join(sorted(terms)) + "\n")
     link_terms = {k for k in terms if not k.startswith(FAMILY)}
     ncap = nwrap = 0
     capped = {}
-    for p, text in files.items():
-        def repl(m):
-            nonlocal ncap, nwrap
-            key, fi = m.group(2), m.group(4)
-            new = fi
-            if key in terms:
-                new = capitalise(key, fi)
-                if new != fi:
+    for p, (header, entries) in pos.items():
+        changed = False
+        for e in entries:
+            if e.obsolete or not e.msgstr:
+                continue
+            new = e.msgstr
+            if e.ctx in terms:
+                new = capitalise(e.ctx, new)
+                if new != e.msgstr:
                     ncap += 1
-                    capped[key] = new
+                    capped[e.ctx] = new
             parts = []
             for form in new.split("~"):  # each form starts its own text
                 form, n = wrap_refs(form, link_terms)
                 parts.append(form)
                 nwrap += n
             new = "~".join(parts)
-            return m.group(1) + new + m.group(5)
-        new_text = ENTRY.sub(repl, text)
-        if new_text != text and not dry:
-            open(p, "w", encoding="utf-8").write(new_text)
+            if new != e.msgstr:
+                e.msgstr = new
+                changed = True
+        if changed and not dry:
+            ow.write_po(p, entries, header)
     if not dry and os.path.exists(GLOSSARY):
         rows = open(GLOSSARY, encoding="utf-8").read().split("\n")
         for i, row in enumerate(rows):

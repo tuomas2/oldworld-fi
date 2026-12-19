@@ -143,96 +143,96 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EPICS_EXPLORATION_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_EXPLORATION) ja link(LAW_EPICS) välillä on valinta liikkumisbonusten (nopeampi liikkuminen puolueettomia jokia pitkin ja tiedustelijoiden liikkuminen vedessä) TAI jokaisesta tapetusta sotilasyksiköstä saatavan +10 link(YIELD_CULTURE,1) välillä lähimpään kaupunkiin.
+		<fi>Valinta lakien {lowercase:link(LAW_EXPLORATION)} ja {lowercase:link(LAW_EPICS)} välillä on valinta liikkumisbonusten (nopeampi liikkuminen puolueettomia jokia pitkin ja tiedustelijoiden liikkuminen vedessä) TAI jokaisesta tapetusta sotilasyksiköstä saatavan +10 {lowercase:link(YIELD_CULTURE,1)} välillä lähimpään kaupunkiin.
        
 Nämä ovat varhaisimpia saatavilla olevia lakibonuksia, ja molempien hyöty riippuu tilanteesta. Löytöretket ovat erityisen hyödyllisiä vesipitoisilla kartoilla, kun taas eepokset sopivat etenkin ahtaisiin tai aggressiivisiin peleihin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SLAVERY_FREEDOM_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_SLAVERY) ja link(LAW_FREEDOM) välillä on valinta ylimääräisen link(YIELD_IRON,1) ja link(YIELD_STONE,1) tuotannon TAI kaupunkien nopeamman link(YIELD_GROWTH,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_SLAVERY)} ja {lowercase:link(LAW_FREEDOM)} välillä on valinta ylimääräisen {lowercase:link(YIELD_IRON,1)} ja {lowercase:link(YIELD_STONE,1)} tuotannon TAI kaupunkien nopeamman {lowercase:link(YIELD_GROWTH,1)} välillä.
 
-Molemmat lait ovat hyödyllisiä pelin alussa. Jos sinulla ei ole tarpeeksi link(IMPROVEMENT_QUARRY,13) tai link(IMPROVEMENT_MINE,13), valitse link(LAW_SLAVERY). Muussa tapauksessa link(LAW_FREEDOM) auttaa tuottamaan link(UNIT_SETTLER,13) ja link(UNIT_WORKER,13) nopeammin.
+Molemmat lait ovat hyödyllisiä pelin alussa. Jos sinulla ei ole tarpeeksi {lowercase:link(IMPROVEMENT_QUARRY,13)} tai {lowercase:link(IMPROVEMENT_MINE,13)}, valitse {lowercase:link(LAW_SLAVERY)}. Muussa tapauksessa {lowercase:link(LAW_FREEDOM)} auttaa tuottamaan {lowercase:link(UNIT_SETTLER,13)} ja {lowercase:link(UNIT_WORKER,13)} nopeammin.
 </fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_CENTRALIZATION_VASSALAGE_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_CENTRALIZATION) ja link(LAW_VASSALAGE) välillä on valinta suolle rakennettavien maatilojen ja pääkaupungin kulttuuritasoa kohti saatavan +2 link(YIELD_SCIENCE,1) TAI yksiköiden 50 % pienemmän ylläpidon ja rajojen ulkopuolella olevien yksiköiden lisäylläpidon poistumisen välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_CENTRALIZATION)} ja {lowercase:link(LAW_VASSALAGE)} välillä on valinta suolle rakennettavien maatilojen ja pääkaupungin kulttuuritasoa kohti saatavan +2 {lowercase:link(YIELD_SCIENCE,1)} TAI yksiköiden 50 % pienemmän ylläpidon ja rajojen ulkopuolella olevien yksiköiden lisäylläpidon poistumisen välillä.
 
 Vasalliteetin pienemmät rajojen ulkopuoliset ylläpitokulut ovat erittäin hyödyllisiä esimerkiksi varhaisessa laajentumisessa heimoja vastaan tai hyökkäyssodassa suuren armeijan kanssa. Keskittäminen puolestaan kiinnostaa etenkin valtakuntia, joita ympäröi suomaa tai joiden pääkaupungilla on varhainen kulttuurietu.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TYRANNY_CONSTITUTION_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_TYRANNY) ja link(LAW_CONSTITUTION) välillä on valinta kaupunkien korkeamman link(YIELD_TRAINING,1) ja omalla alueellasi olevista sotilasyksiköistä saatavan link(YIELD_MONEY,1) TAI kaupunkien ammattilaisista saatavan link(YIELD_SCIENCE,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_TYRANNY)} ja {lowercase:link(LAW_CONSTITUTION)} välillä on valinta kaupunkien korkeamman {lowercase:link(YIELD_TRAINING,1)} ja omalla alueellasi olevista sotilasyksiköistä saatavan {lowercase:link(YIELD_MONEY,1)} TAI kaupunkien ammattilaisista saatavan {lowercase:link(YIELD_SCIENCE,1)} välillä.
        
-Molemmat ovat vahvoja bonuksia, jotka vain kasvavat ajan myötä. Sotilaallisesti suuntautuneet kansakunnat suosivat kuitenkin yleensä lakia link(LAW_TYRANNY), kun taas rauhanomaiset rakentajat valitsevat lain link(LAW_CONSTITUTION).</fi>
+Molemmat ovat vahvoja bonuksia, jotka vain kasvavat ajan myötä. Sotilaallisesti suuntautuneet kansakunnat suosivat kuitenkin yleensä lakia {lowercase:link(LAW_TYRANNY)}, kun taas rauhanomaiset rakentajat valitsevat lain {lowercase:link(LAW_CONSTITUTION)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_COLONIES_SERFDOM_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_COLONIES) ja link(LAW_SERFDOM) välillä on valinta mahdollisuuden ostaa ruutuja rahalla TAI kaupunkikohtaisen +1 link(YIELD_DISCONTENT,1) ja viiden ylimääräisen link(YIELD_ORDERS,1) välillä vuorossa.
+		<fi>Valinta lakien {lowercase:link(LAW_COLONIES)} ja {lowercase:link(LAW_SERFDOM)} välillä on valinta mahdollisuuden ostaa ruutuja rahalla TAI kaupunkikohtaisen +1 {lowercase:link(YIELD_DISCONTENT,1)} ja viiden ylimääräisen {lowercase:link(YIELD_ORDERS,1)} välillä vuorossa.
   
 Suurimman osan pelistä maaorjuuden lisä-link(YIELD_ORDERS) palvelevat sinua paremmin, mutta siirtokunnista luopuminen on silti vaikeaa, sillä rajojen laajentaminen voi olla hyvin hyödyllistä. Pitkällä aikavälillä lakien välillä vaihtaminen voi olla toimiva kompromissi.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MONOTHEISM_POLYTHEISM_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_MONOTHEISM) ja link(LAW_POLYTHEISM) välillä on valinta jokaista link(CONCEPT_STATE_RELIGION,1) kaupunkia kohti saatavan +1 link(YIELD_ORDERS,1) TAI mahdollisuuden rakentaa jokainen link(CONCEPT_SHRINE) kaikkiin kaupunkeihisi välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_MONOTHEISM)} ja {lowercase:link(LAW_POLYTHEISM)} välillä on valinta jokaista {lowercase:link(CONCEPT_STATE_RELIGION,1)} kaupunkia kohti saatavan +1 {lowercase:link(YIELD_ORDERS,1)} TAI mahdollisuuden rakentaa jokainen {lowercase:link(CONCEPT_SHRINE)} kaikkiin kaupunkeihisi välillä.
        
 Pyhäköt voivat olla erittäin voimakkaita, ja haluat luultavasti ainakin muutaman niistä jokaiseen kaupunkiin. Siksi polyteismi kannattaa ottaa käyttöön ainakin siksi aikaa, että saat tärkeimmät pyhäköt rakennettua. Sen jälkeen monoteismin lisäkäskyt voivat kuitenkin olla korvaamattomia. Jos sinulla ei ole aikaa rakentaa pyhäköitä, suora siirtyminen lisäkäskyihin voi olla nopein ratkaisu.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_DIVINERULE_LEGALCODE_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_DIVINE_RULE) ja link(LAW_LEGAL_CODE) välillä on valinta link(CONCEPT_PAGAN_RELIGION,14) saatavien link(YIELD_ORDERS,12) ja laeista saatavan link(YIELD_CIVICS,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_DIVINE_RULE)} ja {lowercase:link(LAW_LEGAL_CODE)} välillä on valinta {lowercase:link(CONCEPT_PAGAN_RELIGION,14)} saatavien {lowercase:link(YIELD_ORDERS,12)} ja laeista saatavan {lowercase:link(YIELD_CIVICS,1)} välillä.
 
-Jos link(YIELD_CIVICS,2) on jatkuvasti liian vähän tai et ole panostanut link(IMPROVEMENTCLASS_SHRINE,15), link(LAW_LEGAL_CODE) voi olla helppo valinta. Jos taas olet levittänyt link(CONCEPT_PAGAN_RELIGION,2) pitkään voimassa olleen lain link(LAW_POLYTHEISM) avulla, link(LAW_DIVINE_RULE) voi lisätä link(YIELD_ORDERS,13) huomattavasti.
+Jos {lowercase:link(YIELD_CIVICS,2)} on jatkuvasti liian vähän tai et ole panostanut {lowercase:link(IMPROVEMENTCLASS_SHRINE,15)}, {lowercase:link(LAW_LEGAL_CODE)} voi olla helppo valinta. Jos taas olet levittänyt {lowercase:link(CONCEPT_PAGAN_RELIGION,2)} pitkään voimassa olleen lain {lowercase:link(LAW_POLYTHEISM)} avulla, {lowercase:link(LAW_DIVINE_RULE)} voi lisätä {lowercase:link(YIELD_ORDERS,13)} huomattavasti.
 		</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TOLERANCE_ORTHODOXY_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_TOLERANCE) ja link(LAW_ORTHODOXY) välillä on valinta kaupunkien jokaista muuta kuin valtionuskontoa kohti saatavan +2 link(YIELD_HAPPINESS,1) ja muiden kuin link(CONCEPT_STATE_RELIGION,1) opetuslasten kouluttamisen TAI opetuslasten link(CONCEPT_WORLD_RELIGION,12) poistamiskyvyn ja link(CONCEPT_HURRY,1) välillä käyttämällä link(YIELD_ORDERS,13).
+		<fi>Valinta lakien {lowercase:link(LAW_TOLERANCE)} ja {lowercase:link(LAW_ORTHODOXY)} välillä on valinta kaupunkien jokaista muuta kuin valtionuskontoa kohti saatavan +2 {lowercase:link(YIELD_HAPPINESS,1)} ja muiden kuin {lowercase:link(CONCEPT_STATE_RELIGION,1)} opetuslasten kouluttamisen TAI opetuslasten {lowercase:link(CONCEPT_WORLD_RELIGION,12)} poistamiskyvyn ja {lowercase:link(CONCEPT_HURRY,1)} välillä käyttämällä {lowercase:link(YIELD_ORDERS,13)}.
 
-Jos olet panostanut vahvasti valtionuskontoon, oikeaoppisuus on luonteva tapa vahvistaa sitä edelleen, ja mahdollisuus kiirehtiä käyttämällä link(YIELD_ORDERS,13) on erittäin voimakas. Naapurisi eivät kuitenkaan luultavasti ilahdu uskontojensa poistamisesta.
+Jos olet panostanut vahvasti valtionuskontoon, oikeaoppisuus on luonteva tapa vahvistaa sitä edelleen, ja mahdollisuus kiirehtiä käyttämällä {lowercase:link(YIELD_ORDERS,13)} on erittäin voimakas. Naapurisi eivät kuitenkaan luultavasti ilahdu uskontojensa poistamisesta.
 
 Jos kaupungeissasi on useita kilpailevia uskontoja, on yleensä helpompaa hyväksyä tilanne kuin yrittää taistella sitä vastaan. Silloin suvaitsevaisuus antaa uuden tehokkaan keinon torjua tyytymättömyyttä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROFESSIONALARMY_VOLUNTEERS_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_PROFESSIONAL_ARMY) ja link(LAW_VOLUNTEERS) välillä on valinta kaikkien yksiköiden taistelussa saaman +50 % link(CONCEPT_XP,1) ja jokaisen aarrekammiollisen kaupungin +2 link(YIELD_TRAINING,1) TAI link(CONCEPT_POPULATION,6) tehtävän link(CONCEPT_HURRY,1) ja sodasta riippuvan vuorokohtaisen +20 link(YIELD_TRAINING,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_PROFESSIONAL_ARMY)} ja {lowercase:link(LAW_VOLUNTEERS)} välillä on valinta kaikkien yksiköiden taistelussa saaman +50 % {lowercase:link(CONCEPT_XP,1)} ja jokaisen aarrekammiollisen kaupungin +2 {lowercase:link(YIELD_TRAINING,1)} TAI {lowercase:link(CONCEPT_POPULATION,6)} tehtävän {lowercase:link(CONCEPT_HURRY,1)} ja sodasta riippuvan vuorokohtaisen +20 {lowercase:link(YIELD_TRAINING,1)} välillä.
 
-Vaikka ammattiarmeija antaa suoraviivaisemman edun, vapaaehtoisten kyky lisätä sotilasyksiköitä nopeasti voi joissakin tilanteissa kääntää sodan kulun. link(CONCEPT_POPULATION,6) kiirehtimisessä on kuitenkin oltava varovainen. Kansakuntasi link(CONCEPT_POPULATION) on rajallinen, ja jokainen yksiköiden kiirehtimiseen käytetty väestöyksikkö voisi sen sijaan olla tuottava link(CONCEPT_SPECIALIST).</fi>
+Vaikka ammattiarmeija antaa suoraviivaisemman edun, vapaaehtoisten kyky lisätä sotilasyksiköitä nopeasti voi joissakin tilanteissa kääntää sodan kulun. link(CONCEPT_POPULATION,6) kiirehtimisessä on kuitenkin oltava varovainen. Kansakuntasi {lowercase:link(CONCEPT_POPULATION)} on rajallinen, ja jokainen yksiköiden kiirehtimiseen käytetty väestöyksikkö voisi sen sijaan olla tuottava {lowercase:link(CONCEPT_SPECIALIST)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PHILOSOPHY_ENGINEERING_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_PHILOSOPHY) ja link(LAW_ENGINEERING) välillä on valinta kaupunkien ammattilaisten 20 % nopeamman tuotannon ja foorumillisten kaupunkien +1 link(YIELD_SCIENCE,1) TAI ihmeiden 25 % pienempien kustannusten ja jokien ylittävien tiesiltojen välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_PHILOSOPHY)} ja {lowercase:link(LAW_ENGINEERING)} välillä on valinta kaupunkien ammattilaisten 20 % nopeamman tuotannon ja foorumillisten kaupunkien +1 {lowercase:link(YIELD_SCIENCE,1)} TAI ihmeiden 25 % pienempien kustannusten ja jokien ylittävien tiesiltojen välillä.
        
-Filosofian nopeammat kaupunkien ammattilaiset ja lisääntynyt tiede sopivat moniin pelityyleihin. Sillat puolestaan tehostavat liikkumista kansakunnassasi huomattavasti, ja jos tavoittelet voittoa ihmeitä rakentamalla, insinööritaito voi olla luonteva valinta. Huomaa myös, että filosofian vuorokohtainen ylläpito maksetaan käyttämällä link(YIELD_CIVICS,2), insinööritaidon taas käyttämällä link(YIELD_MONEY,2).</fi>
+Filosofian nopeammat kaupunkien ammattilaiset ja lisääntynyt tiede sopivat moniin pelityyleihin. Sillat puolestaan tehostavat liikkumista kansakunnassasi huomattavasti, ja jos tavoittelet voittoa ihmeitä rakentamalla, insinööritaito voi olla luonteva valinta. Huomaa myös, että filosofian vuorokohtainen ylläpito maksetaan käyttämällä {lowercase:link(YIELD_CIVICS,2)}, insinööritaidon taas käyttämällä {lowercase:link(YIELD_MONEY,2)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_ICNOGRAPHY_CALLIGRAPHY_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_ICONOGRAPHY) ja link(LAW_CALLIGRAPHY) välillä on valinta luostarien (+2 link(YIELD_TRAINING,2) vuorossa), katedraalien (+2 link(YIELD_HAPPINESS,2) vuorossa) ja temppelien (+20 link(YIELD_MONEY,2) vuorossa) bonusten TAI kaikkien kaupunkien suoran +10 link(YIELD_CULTURE,1) vuorotuoton ja vanhempien ammattilaisten tuottaman +1 link(YIELD_HAPPINESS,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_ICONOGRAPHY)} ja {lowercase:link(LAW_CALLIGRAPHY)} välillä on valinta luostarien (+2 {lowercase:link(YIELD_TRAINING,2)} vuorossa), katedraalien (+2 {lowercase:link(YIELD_HAPPINESS,2)} vuorossa) ja temppelien (+20 {lowercase:link(YIELD_MONEY,2)} vuorossa) bonusten TAI kaikkien kaupunkien suoran +10 {lowercase:link(YIELD_CULTURE,1)} vuorotuoton ja vanhempien ammattilaisten tuottaman +1 {lowercase:link(YIELD_HAPPINESS,1)} välillä.
 
-Valinta on usein helppo aiempien sijoitustesi perusteella. Jos olet panostanut uskonnollisiin rakennuksiin, ikonografia voi palkita sinut; jos sinulla taas on monia vähän link(YIELD_CULTURE,2) tuottavia kaupunkeja, kalligrafia voi viedä sinut edelle. Huomaa myös, että ikonografian vuorokohtainen ylläpito maksetaan käyttämällä link(YIELD_CIVICS,2), kalligrafian taas käyttämällä link(YIELD_MONEY,2). </fi>
+Valinta on usein helppo aiempien sijoitustesi perusteella. Jos olet panostanut uskonnollisiin rakennuksiin, ikonografia voi palkita sinut; jos sinulla taas on monia vähän {lowercase:link(YIELD_CULTURE,2)} tuottavia kaupunkeja, kalligrafia voi viedä sinut edelle. Huomaa myös, että ikonografian vuorokohtainen ylläpito maksetaan käyttämällä {lowercase:link(YIELD_CIVICS,2)}, kalligrafian taas käyttämällä {lowercase:link(YIELD_MONEY,2)}. </fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PILGRIMAGE_HOLYWAR_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_PILGRIMAGE) ja link(LAW_HOLY_WAR) välillä on valinta link(CONCEPT_STATE_RELIGION,1) nopeamman leviämisen ja link(CONCEPT_HOLY_CITY,14) saatavan link(YIELD_MONEY,1) TAI yksiköiden ilmaisten link(CONCEPT_PROMOTION,12) ja link(YIELD_MONEY,6) tehtävän yksiköiden link(CONCEPT_HURRY,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_PILGRIMAGE)} ja {lowercase:link(LAW_HOLY_WAR)} välillä on valinta {lowercase:link(CONCEPT_STATE_RELIGION,1)} nopeamman leviämisen ja {lowercase:link(CONCEPT_HOLY_CITY,14)} saatavan {lowercase:link(YIELD_MONEY,1)} TAI yksiköiden ilmaisten {lowercase:link(CONCEPT_PROMOTION,12)} ja {lowercase:link(YIELD_MONEY,6)} tehtävän yksiköiden {lowercase:link(CONCEPT_HURRY,1)} välillä.
         
-link(LAW_PILGRIMAGE) voi auttaa levittämään link(CONCEPT_STATE_RELIGION,2) ja lisätä link(CONCEPT_HOLY_CITY,14) saatavan link(YIELD_MONEY,1) link(CONCEPT_RELIGION,1) muihin etuihin. Toisaalta ilmaiset link(CONCEPT_PROMOTION,11) ja mahdollisuus kiirehtiä yksiköitä voivat olla suuri apu sotaisammassa pelissä, jossa uskonto on jo vakiintunut.</fi>
+link(LAW_PILGRIMAGE) voi auttaa levittämään {lowercase:link(CONCEPT_STATE_RELIGION,2)} ja lisätä {lowercase:link(CONCEPT_HOLY_CITY,14)} saatavan {lowercase:link(YIELD_MONEY,1)} {lowercase:link(CONCEPT_RELIGION,1)} muihin etuihin. Toisaalta ilmaiset {lowercase:link(CONCEPT_PROMOTION,11)} ja mahdollisuus kiirehtiä yksiköitä voivat olla suuri apu sotaisammassa pelissä, jossa uskonto on jo vakiintunut.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUILDS_ELITES_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_GUILDS) ja link(LAW_ELITES) välillä on valinta vanhempien ammattilaisten suoran kouluttamisen ja kustakin link(CONCEPT_SPECIALIST)-tyypistä saatavan 10 link(YIELD_MONEY,1) TAI enintään 100 link(YIELD_ORDERS,1) vuorojen välillä varastoinnin ja kunkin legendaarisen kulttuurin kaupungin +2 link(YIELD_ORDERS,1) välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_GUILDS)} ja {lowercase:link(LAW_ELITES)} välillä on valinta vanhempien ammattilaisten suoran kouluttamisen ja kustakin {lowercase:link(CONCEPT_SPECIALIST)}-tyypistä saatavan 10 {lowercase:link(YIELD_MONEY,1)} TAI enintään 100 {lowercase:link(YIELD_ORDERS,1)} vuorojen välillä varastoinnin ja kunkin legendaarisen kulttuurin kaupungin +2 {lowercase:link(YIELD_ORDERS,1)} välillä.
 
-Rauhanomaisessa pelissä killat tarjoavat vahvan työkalun kaupunkien kehittämiseen pelin loppupuolella. Eliitin mahdollisuus varastoida link(YIELD_ORDERS,13) tarjoaa kuitenkin vertaansa vailla olevan edun loppupelin sodassa, etenkin yhdistettynä käskyjä tuottaviin kykyihin kuten link(NATION_ASSYRIA,1) kykyihin.</fi>
+Rauhanomaisessa pelissä killat tarjoavat vahvan työkalun kaupunkien kehittämiseen pelin loppupuolella. Eliitin mahdollisuus varastoida {lowercase:link(YIELD_ORDERS,13)} tarjoaa kuitenkin vertaansa vailla olevan edun loppupelin sodassa, etenkin yhdistettynä käskyjä tuottaviin kykyihin kuten link(NATION_ASSYRIA,1) kykyihin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_AUTARKY_TRADELEAGUE_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_AUTARKY) ja link(LAW_TRADE_LEAGUE) välillä on valinta link(IMPROVEMENT_MINE,12), link(IMPROVEMENT_QUARRY,12) ja link(IMPROVEMENT_LUMBERMILL,12) 20 % suuremman tuoton ja hevosia, kameleita tai norsuja vaativien yksiköiden kaikissa kaupungeissa tuottamisen TAI vaikutuksen link(EFFECTPLAYER_LAW_TRADE_LEAGUE_CONVOY,1) avaamisen ja resurssien samalla hinnalla ostamisen ja myymisen välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_AUTARKY)} ja {lowercase:link(LAW_TRADE_LEAGUE)} välillä on valinta {lowercase:link(IMPROVEMENT_MINE,12)}, {lowercase:link(IMPROVEMENT_QUARRY,12)} ja {lowercase:link(IMPROVEMENT_LUMBERMILL,12)} 20 % suuremman tuoton ja hevosia, kameleita tai norsuja vaativien yksiköiden kaikissa kaupungeissa tuottamisen TAI vaikutuksen link(EFFECTPLAYER_LAW_TRADE_LEAGUE_CONVOY,1) avaamisen ja resurssien samalla hinnalla ostamisen ja myymisen välillä.
        
-Kuten orjuudessa, omavaraisuuden +20 % tuotto vastaa noin yhtä lisätuottoa kutakin kyseistä rakennelmaa kohti. Omavaraisuuden todellinen voima on kuitenkin mahdollisuus kouluttaa mahtava link(UNIT_CATAPHRACT) kaikkialla. Kauppaliiton arvo taas riippuu pitkälti valtakuntasi omavaraisuudesta: mitä enemmän käyt kauppaa, sitä voimakkaampi kyky on.</fi>
+Kuten orjuudessa, omavaraisuuden +20 % tuotto vastaa noin yhtä lisätuottoa kutakin kyseistä rakennelmaa kohti. Omavaraisuuden todellinen voima on kuitenkin mahdollisuus kouluttaa mahtava {lowercase:link(UNIT_CATAPHRACT)} kaikkialla. Kauppaliiton arvo taas riippuu pitkälti valtakuntasi omavaraisuudesta: mitä enemmän käyt kauppaa, sitä voimakkaampi kyky on.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_COINDEBASEMENT_MONETARYREFORM_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien link(LAW_COIN_DEBASEMENT) ja link(LAW_MONETARY_REFORM) välillä on valinta mahdollisuuden ostaa ja myydä link(YIELD_ORDERS,13) TAI kaikkien kaupunkien vuorokohtaisen +2 link(YIELD_HAPPINESS,1) ja link(CONCEPT_HURRY,14) aiheutuvan link(YIELD_DISCONTENT,1) poistumisen välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_COIN_DEBASEMENT)} ja {lowercase:link(LAW_MONETARY_REFORM)} välillä on valinta mahdollisuuden ostaa ja myydä {lowercase:link(YIELD_ORDERS,13)} TAI kaikkien kaupunkien vuorokohtaisen +2 {lowercase:link(YIELD_HAPPINESS,1)} ja {lowercase:link(CONCEPT_HURRY,14)} aiheutuvan {lowercase:link(YIELD_DISCONTENT,1)} poistumisen välillä.
        
-Rahanhuononnus mahdollisimman monien link(YIELD_ORDERS,12) saamiseksi on luultavasti joustavampi vaihtoehto, mutta jos haluat käytännössä poistaa link(YIELD_DISCONTENT,1) ongelmana loppupelin ajaksi, rahauudistus on siihen lopullinen ratkaisu. Rahanhuononnuksen vuorokohtainen ylläpito maksetaan käyttämällä link(YIELD_MONEY,2), rahauudistuksen taas käyttämällä link(YIELD_CIVICS,2).</fi>
+Rahanhuononnus mahdollisimman monien {lowercase:link(YIELD_ORDERS,12)} saamiseksi on luultavasti joustavampi vaihtoehto, mutta jos haluat käytännössä poistaa {lowercase:link(YIELD_DISCONTENT,1)} ongelmana loppupelin ajaksi, rahauudistus on siihen lopullinen ratkaisu. Rahanhuononnuksen vuorokohtainen ylläpito maksetaan käyttämällä {lowercase:link(YIELD_MONEY,2)}, rahauudistuksen taas käyttämällä {lowercase:link(YIELD_CIVICS,2)}.</fi>
 	</Entry>
 </Root>

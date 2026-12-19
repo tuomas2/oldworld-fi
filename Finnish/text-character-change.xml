@@ -27,19 +27,19 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_CHARACTER_TITLE_CONSORT</zType>
-		<fi>{0,1_title} puoliso~{0,1_title} puolison~{0,1_title} puolisoa~{0,1_title} puolisossa~{0,1_title} puolisosta~{0,1_title} puolisoon~{0,1_title} puolisolla~{0,1_title} puolisolta~{0,1_title} puolisolle~{0,1_title} puolisona~{0,1_title} puolisoksi~{0,1_title} puolisot~{0,1_title} puolisojen~{0,1_title} puolisoja~{0,1_title} puolisoissa~{0,1_title} puolisoista~{0,1_title} puolisoihin~{0,1_title} puolisoilla~{0,1_title} puolisoilta~{0,1_title} puolisoille~{0,1_title} puolisoina~{0,1_title} puolisoiksi</fi>
+		<fi>{1,1_title} puoliso~{1,1_title} puolison~{1,1_title} puolisoa~{1,1_title} puolisossa~{1,1_title} puolisosta~{1,1_title} puolisoon~{1,1_title} puolisolla~{1,1_title} puolisolta~{1,1_title} puolisolle~{1,1_title} puolisona~{1,1_title} puolisoksi~{1,1_title} puolisot~{1,1_title} puolisojen~{1,1_title} puolisoja~{1,1_title} puolisoissa~{1,1_title} puolisoista~{1,1_title} puolisoihin~{1,1_title} puolisoilla~{1,1_title} puolisoilta~{1,1_title} puolisoille~{1,1_title} puolisoina~{1,1_title} puolisoiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_CHARACTER_TITLE_CONSORT_F</zType>
-		<fi>{0,1_title} puoliso~{0,1_title} puolison~{0,1_title} puolisoa~{0,1_title} puolisossa~{0,1_title} puolisosta~{0,1_title} puolisoon~{0,1_title} puolisolla~{0,1_title} puolisolta~{0,1_title} puolisolle~{0,1_title} puolisona~{0,1_title} puolisoksi~{0,1_title} puolisot~{0,1_title} puolisojen~{0,1_title} puolisoja~{0,1_title} puolisoissa~{0,1_title} puolisoista~{0,1_title} puolisoihin~{0,1_title} puolisoilla~{0,1_title} puolisoilta~{0,1_title} puolisoille~{0,1_title} puolisoina~{0,1_title} puolisoiksi</fi>
+		<fi>{1,1_title} puoliso~{1,1_title} puolison~{1,1_title} puolisoa~{1,1_title} puolisossa~{1,1_title} puolisosta~{1,1_title} puolisoon~{1,1_title} puolisolla~{1,1_title} puolisolta~{1,1_title} puolisolle~{1,1_title} puolisona~{1,1_title} puolisoksi~{1,1_title} puolisot~{1,1_title} puolisojen~{1,1_title} puolisoja~{1,1_title} puolisoissa~{1,1_title} puolisoista~{1,1_title} puolisoihin~{1,1_title} puolisoilla~{1,1_title} puolisoilta~{1,1_title} puolisoille~{1,1_title} puolisoina~{1,1_title} puolisoiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_CHARACTER_TITLE_LEADER_DOWAGER</zType>
-		<fi>{0,1_title} leski~{0,1_title} lesken~{0,1_title} leskeä~{0,1_title} leskessä~{0,1_title} leskestä~{0,1_title} leskeen~{0,1_title} leskellä~{0,1_title} leskeltä~{0,1_title} leskelle~{0,1_title} leskenä~{0,1_title} leskeksi~{0,1_title} lesket~{0,1_title} leskien~{0,1_title} leskiä~{0,1_title} leskissä~{0,1_title} leskistä~{0,1_title} leskiin~{0,1_title} leskillä~{0,1_title} leskiltä~{0,1_title} leskille~{0,1_title} leskinä~{0,1_title} leskiksi</fi>
+		<fi>Leski{lowercase:{0,0_title}}~Leski{lowercase:{0,1_title}}~Leski{lowercase:{0,2_title}}~Leski{lowercase:{0,3_title}}~Leski{lowercase:{0,4_title}}~Leski{lowercase:{0,5_title}}~Leski{lowercase:{0,6_title}}~Leski{lowercase:{0,7_title}}~Leski{lowercase:{0,8_title}}~Leski{lowercase:{0,9_title}}~Leski{lowercase:{0,10_title}}~Leski{lowercase:{0,11_title}}~Leski{lowercase:{0,12_title}}~Leski{lowercase:{0,13_title}}~Leski{lowercase:{0,14_title}}~Leski{lowercase:{0,15_title}}~Leski{lowercase:{0,16_title}}~Leski{lowercase:{0,17_title}}~Leski{lowercase:{0,18_title}}~Leski{lowercase:{0,19_title}}~Leski{lowercase:{0,20_title}}~Leski{lowercase:{0,21_title}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_CHARACTER_TITLE_LEADER_DOWAGER_F</zType>
-		<fi>{0,1_title} leski~{0,1_title} lesken~{0,1_title} leskeä~{0,1_title} leskessä~{0,1_title} leskestä~{0,1_title} leskeen~{0,1_title} leskellä~{0,1_title} leskeltä~{0,1_title} leskelle~{0,1_title} leskenä~{0,1_title} leskeksi~{0,1_title} lesket~{0,1_title} leskien~{0,1_title} leskiä~{0,1_title} leskissä~{0,1_title} leskistä~{0,1_title} leskiin~{0,1_title} leskillä~{0,1_title} leskiltä~{0,1_title} leskille~{0,1_title} leskinä~{0,1_title} leskiksi</fi>
+		<fi>Leski{lowercase:{0,0_title}}~Leski{lowercase:{0,1_title}}~Leski{lowercase:{0,2_title}}~Leski{lowercase:{0,3_title}}~Leski{lowercase:{0,4_title}}~Leski{lowercase:{0,5_title}}~Leski{lowercase:{0,6_title}}~Leski{lowercase:{0,7_title}}~Leski{lowercase:{0,8_title}}~Leski{lowercase:{0,9_title}}~Leski{lowercase:{0,10_title}}~Leski{lowercase:{0,11_title}}~Leski{lowercase:{0,12_title}}~Leski{lowercase:{0,13_title}}~Leski{lowercase:{0,14_title}}~Leski{lowercase:{0,15_title}}~Leski{lowercase:{0,16_title}}~Leski{lowercase:{0,17_title}}~Leski{lowercase:{0,18_title}}~Leski{lowercase:{0,19_title}}~Leski{lowercase:{0,20_title}}~Leski{lowercase:{0,21_title}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_CHARACTER_TITLE_LEADER_REGENT</zType>

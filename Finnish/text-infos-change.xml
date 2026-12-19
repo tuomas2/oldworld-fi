@@ -2164,7 +2164,7 @@
 		<zType>TEXT_NATION_BABYLONIA_STORY</zType>
 		<fi>    Olen Nebukadnessar, mesopotamialaisen kuninkaan poika, meedialaisen Amytiin puoliso ja ikuisesti Marduk-jumalan palvelija. Isäni nimissä kohotin kaupunkini Babylonin alueen jalokiveksi. Olen opiskellut sotataktiikkaa, valloittanut kuningaskuntia ja kukistanut kapinoita.
 
-    Rakensin vaimolleni link(IMPROVEMENT_HANGING_GARDENS), jotta hän tuntisi olevansa lähempänä Persian kukkuloita, ja link(IMPROVEMENT_ISHTAR_GATE,1) Mardukin kunniaksi. Yhdistin ne kulkuetiellä, ja kaikki vierailijat hämmästelevät valtakuntani kauneutta.
+    Rakensin vaimolleni {lowercase:link(IMPROVEMENT_HANGING_GARDENS)}, jotta hän tuntisi olevansa lähempänä Persian kukkuloita, ja link(IMPROVEMENT_ISHTAR_GATE,1) Mardukin kunniaksi. Yhdistin ne kulkuetiellä, ja kaikki vierailijat hämmästelevät valtakuntani kauneutta.
 
     Hallintoni aikana naisilla on yhtäläiset oikeudet miesten kanssa. Perustamme oppilaitoksia ja temppeleitä, ja keskityn taiteeseen, kulttuuriin, tieteeseen, matematiikkaan ja käsityötaitoon. Vuosikymmenessä muutin Babylonin valon kaupungiksi.</fi>
 	</Entry>
@@ -3744,7 +3744,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_VICTORY_DOUBLE_HELP</zType>
-		<fi>Voitto saavutetaan keräämällä kaksi kertaa enemmän link(CONCEPT_VICTORY_POINT,13) kuin mikään muu kansakunta.
+		<fi>Voitto saavutetaan keräämällä kaksi kertaa enemmän {lowercase:link(CONCEPT_VICTORY_POINT,13)} kuin mikään muu kansakunta.
 (Vähintään puolet tavoitemäärästä on myös saavutettava. Mahdollista vain ihmispelaajille.)</fi>
 	</Entry>
 	<Entry>
@@ -3753,7 +3753,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_VICTORY_AMBITION_HELP</zType>
-		<fi>Voitto saavutetaan täyttämällä int(MAX_AMBITIONS) tavoitetta, mukaan lukien yksi link(CONCEPT_NATIONAL_AMBITION).
+		<fi>Voitto saavutetaan täyttämällä int(MAX_AMBITIONS) tavoitetta, mukaan lukien yksi {lowercase:link(CONCEPT_NATIONAL_AMBITION)}.
 (Mahdollista vain ihmispelaajille.)</fi>
 	</Entry>
 	<Entry>
@@ -6947,7 +6947,7 @@ Suositellaan pelaajille, jotka haluavat nopeuttaa peliä ja vähentää onnen va
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_WISDOM_HELP</zType>
-		<fi>Johtajien ja muiden roolien kohdalla viisaus lisää link(YIELD_SCIENCE,2).
+		<fi>Johtajien ja muiden roolien kohdalla viisaus lisää {lowercase:link(YIELD_SCIENCE,2)}.
 Sotapäälliköiden kohdalla viisaus kasvattaa yksikön täysosuman mahdollisuutta.</fi>
 	</Entry>
 	<Entry>
@@ -6956,7 +6956,7 @@ Sotapäälliköiden kohdalla viisaus kasvattaa yksikön täysosuman mahdollisuut
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_CHARISMA_HELP</zType>
-		<fi>Johtajien ja muiden roolien kohdalla karisma lisää link(YIELD_CIVICS,2).
+		<fi>Johtajien ja muiden roolien kohdalla karisma lisää {lowercase:link(YIELD_CIVICS,2)}.
 Sotapäälliköiden kohdalla karisma lisää yksikön puolustusta.</fi>
 	</Entry>
 	<Entry>
@@ -6965,7 +6965,7 @@ Sotapäälliköiden kohdalla karisma lisää yksikön puolustusta.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_COURAGE_HELP</zType>
-		<fi>Johtajien ja muiden roolien kohdalla rohkeus lisää link(YIELD_TRAINING,2).
+		<fi>Johtajien ja muiden roolien kohdalla rohkeus lisää {lowercase:link(YIELD_TRAINING,2)}.
 Sotapäälliköiden kohdalla rohkeus lisää yksikön hyökkäystä.</fi>
 	</Entry>
 	<Entry>
@@ -6974,7 +6974,7 @@ Sotapäälliköiden kohdalla rohkeus lisää yksikön hyökkäystä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_DISCIPLINE_HELP</zType>
-		<fi>Johtajien ja muiden roolien kohdalla kuri lisää link(YIELD_MONEY,2).
+		<fi>Johtajien ja muiden roolien kohdalla kuri lisää {lowercase:link(YIELD_MONEY,2)}.
 Sotapäälliköiden kohdalla kuri lisää yksikön kokemusta joka vuoro.</fi>
 	</Entry>
 	<Entry>
@@ -7700,17 +7700,17 @@ Sotapäälliköiden kohdalla kuri lisää yksikön kokemusta joka vuoro.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIOCLASS_LEARNTOPLAY_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä link(CONCEPT_NATION,14). Aloitat yhdellä link(UNIT_SETTLER,6), ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä link(CONCEPT_NATION,13).
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
-Tämä opastussarja auttaa sinua oppimaan Old Worldin perusteet. Se ei kata pelin kaikkia puolia, mutta opastaa link(CONCEPT_NATION,1) hallitsemisen perusteisiin. Ponnahdusikkunat antavat aloittamiseen tarvittavat tiedot. Matkan varrella saat suoritettavia tavoitteita, joiden avulla saat käytännön kokemusta link(CONCEPT_NATION,1) johtamisesta.
+Tämä opastussarja auttaa sinua oppimaan Old Worldin perusteet. Se ei kata pelin kaikkia puolia, mutta opastaa {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Ponnahdusikkunat antavat aloittamiseen tarvittavat tiedot. Matkan varrella saat suoritettavia tavoitteita, joiden avulla saat käytännön kokemusta {lowercase:link(CONCEPT_NATION,1)} johtamisesta.
 
 icon(bullet) Ensimmäinen opastus opettaa yksiköiden liikkumisen ja kartan tiedustelun perusteet.
 
-icon(bullet) Toinen opastus käsittelee pääkaupungin perustamista, link(CONCEPT_NATION,1) kasvattamista kolmen kaupungin kokoiseksi ja maaseutuun perustuvan talouden aloittamista.
+icon(bullet) Toinen opastus käsittelee pääkaupungin perustamista, {lowercase:link(CONCEPT_NATION,1)} kasvattamista kolmen kaupungin kokoiseksi ja maaseutuun perustuvan talouden aloittamista.
 
 icon(bullet) Kolmas opastus käsittelee henkilöitä, mielipidettä ja vaikutusvaltaa, uskontoa sekä armeijan rakentamista.
 
-icon(bullet) Neljäs opastus esittelee link(CONCEPT_NATION,1) hallitsemista helpottavia käsitteitä ja huipentuu sotaan heimoa vastaan.
+icon(bullet) Neljäs opastus esittelee {lowercase:link(CONCEPT_NATION,1)} hallitsemista helpottavia käsitteitä ja huipentuu sotaan heimoa vastaan.
 
 icon(bullet) Viimeisessä eli viidennessä opastuksessa kohtaat link(NATION_ROME,1), jonka alueita tiedustelet, kaupunkeja valtaat ja armeijan tuhoat.</fi>
 	</Entry>
@@ -7819,9 +7819,9 @@ icon(bullet) kilpailijoille ja kokeneemmille pelaajille vertailla pelisuorituksi
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_1_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä link(CONCEPT_NATION,14). Aloitat yhdellä link(UNIT_SETTLER,6), ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä link(CONCEPT_NATION,13).
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
-Tämä on ensimmäinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat link(CONCEPT_NATION,1) hallitsemisen perusteisiin. Ponnahdusikkunat antavat aloittamiseen tarvittavat tiedot. Matkan varrella saat suoritettavia tavoitteita, joiden avulla saat käytännön kokemusta link(CONCEPT_NATION,1) johtamisesta.</fi>
+Tämä on ensimmäinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Ponnahdusikkunat antavat aloittamiseen tarvittavat tiedot. Matkan varrella saat suoritettavia tavoitteita, joiden avulla saat käytännön kokemusta {lowercase:link(CONCEPT_NATION,1)} johtamisesta.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_2</zType>
@@ -7833,9 +7833,9 @@ Tämä on ensimmäinen Old Worldin perusteita opettavasta opastussarjasta. Opast
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_2_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä link(CONCEPT_NATION,14). Aloitat yhdellä link(UNIT_SETTLER,6), ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä link(CONCEPT_NATION,13).
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
-Tämä on toinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat link(CONCEPT_NATION,1) hallitsemisen perusteisiin. Aloitat paikasta, jossa voitit link(TRIBE_BARBARIANS,2) ensimmäisessä opastuksessa. Perustat link(CONCEPT_CAPITAL,1) link(CONCEPT_CITY_SITE,8) ja rakennat talouden perustan.</fi>
+Tämä on toinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Aloitat paikasta, jossa voitit link(TRIBE_BARBARIANS,2) ensimmäisessä opastuksessa. Perustat {lowercase:link(CONCEPT_CAPITAL,1)} {lowercase:link(CONCEPT_CITY_SITE,8)} ja rakennat talouden perustan.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_3</zType>
@@ -7847,9 +7847,9 @@ Tämä on toinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset 
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_3_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä link(CONCEPT_NATION,14). Aloitat yhdellä link(UNIT_SETTLER,6), ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä link(CONCEPT_NATION,13).
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
-Tämä on kolmas Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat link(CONCEPT_NATION,1) hallitsemisen perusteisiin. Palaat samaan alkutilanteeseen kuin toisessa opastuksessa, mutta keskityt tällä kertaa kansakunnan rakentamisen sijaan henkilöihin.</fi>
+Tämä on kolmas Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Palaat samaan alkutilanteeseen kuin toisessa opastuksessa, mutta keskityt tällä kertaa kansakunnan rakentamisen sijaan henkilöihin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_4</zType>
@@ -7861,9 +7861,9 @@ Tämä on kolmas Old Worldin perusteita opettavasta opastussarjasta. Opastukset 
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_4_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä link(CONCEPT_NATION,14). Aloitat yhdellä link(UNIT_SETTLER,6), ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä link(CONCEPT_NATION,13).
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
-Tämä on neljäs Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat link(CONCEPT_NATION,1) hallitsemisen perusteisiin. Aloitat edellisen skenaarion kolmella kaupungilla. Otat yhteyttä kehittyneisiin heimoihin ja toiseen kansakuntaan ja opit neuvoston jäsenistä, diplomatiasta ja tehtävistä.</fi>
+Tämä on neljäs Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Aloitat edellisen skenaarion kolmella kaupungilla. Otat yhteyttä kehittyneisiin heimoihin ja toiseen kansakuntaan ja opit neuvoston jäsenistä, diplomatiasta ja tehtävistä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_5</zType>
@@ -7875,9 +7875,9 @@ Tämä on neljäs Old Worldin perusteita opettavasta opastussarjasta. Opastukset
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_5_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä link(CONCEPT_NATION,14). Aloitat yhdellä link(UNIT_SETTLER,6), ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä link(CONCEPT_NATION,13).
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
-Tämä on viides Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat link(CONCEPT_NATION,1) hallitsemisen perusteisiin. Tiedät alussa, että link(NATION_ROME) maksoi link(TRIBE_THRACIANS,8) link(CHARACTER_PHILIP,1) murhaamisesta. Olet paikantanut link(NATION_ROME,1) link(NATION_GREECE,1) länsipuolelle. link(CHARACTER_ALEXANDER) on kouluttanut armeijaa. Nyt on aika lähettää se matkaan ja murskata link(NATION_ROME)!</fi>
+Tämä on viides Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Tiedät alussa, että link(NATION_ROME) maksoi link(TRIBE_THRACIANS,8) link(CHARACTER_PHILIP,1) murhaamisesta. Olet paikantanut link(NATION_ROME,1) link(NATION_GREECE,1) länsipuolelle. link(CHARACTER_ALEXANDER) on kouluttanut armeijaa. Nyt on aika lähettää se matkaan ja murskata link(NATION_ROME)!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_BARBARIAN</zType>
@@ -7902,15 +7902,15 @@ icon(bullet) Lauman saapuessa näytetään yksiköiden määrä.
 icon(bullet) Lauma koostuu link(TRIBE_RAIDERS,1) yksiköistä.
 icon(bullet) Kapinan alkaessa kaikki paikalla olevat link(TRIBE_RAIDERS) liittyvät laumaan.
 icon(bullet) Muiden heimojen kuin link(TRIBE_RAIDERS,1) yksiköt -eivät- liity laumaan.
-icon(bullet) Kapinan aikana link(TRIBE_RAIDERS) saavat yhden lisätason link(CONCEPT_FATIGUE,2).
+icon(bullet) Kapinan aikana link(TRIBE_RAIDERS) saavat yhden lisätason {lowercase:link(CONCEPT_FATIGUE,2)}.
 
 MUUTOKSET TAVALLISEEN PELIIN
 icon(bullet) link(CONCEPT_TRIBE,11) muuttuvat pelin edetessä yhä vihamielisemmiksi.
 icon(bullet) Heimoyksiköt voivat hyökätä kohteensa viereisistä vesiruuduista.
-icon(bullet) Rooli link(COUNCIL_AMBASSADOR) on poistettu, eikä link(CONCEPT_TRIBE,12) kanssa voi neuvotella link(DIPLOMACY_TRUCE,2), link(DIPLOMACY_PEACE,2) tai link(CONCEPT_ALLIANCE_TRIBE,2). Aiheeseen liittyvät tapahtumat on poistettu käytöstä.
+icon(bullet) Rooli {lowercase:link(COUNCIL_AMBASSADOR)} on poistettu, eikä {lowercase:link(CONCEPT_TRIBE,12)} kanssa voi neuvotella {lowercase:link(DIPLOMACY_TRUCE,2)}, {lowercase:link(DIPLOMACY_PEACE,2)} tai {lowercase:link(CONCEPT_ALLIANCE_TRIBE,2)}. Aiheeseen liittyvät tapahtumat on poistettu käytöstä.
 icon(bullet) Joitakin sukubonuksia on muutettu:
-   icon(bullet) link(UNIT_CARAVAN,12) sijaan link(FAMILYCLASS_TRADERS,1) kotikaupunki saa ylimääräisiä link(YIELD_ORDERS,13). Samoin link(FAMILYCLASS_TRADERS) saavat lisää link(YIELD_ORDERS,13) link(IMPROVEMENTCLASS_HAMLET,14).
-   icon(bullet) link(EFFECTUNIT_STEADFAST)-kyvyn sijaan link(FAMILYCLASS_CHAMPIONS,1) link(UNITTRAIT_INFANTRY)-yksiköt saavat kyvyn link(EFFECTUNIT_GUARD1).
+   icon(bullet) link(UNIT_CARAVAN,12) sijaan {lowercase:link(FAMILYCLASS_TRADERS,1)} kotikaupunki saa ylimääräisiä {lowercase:link(YIELD_ORDERS,13)}. Samoin {lowercase:link(FAMILYCLASS_TRADERS)} saavat lisää {lowercase:link(YIELD_ORDERS,13)} {lowercase:link(IMPROVEMENTCLASS_HAMLET,14)}.
+   icon(bullet) link(EFFECTUNIT_STEADFAST)-kyvyn sijaan {lowercase:link(FAMILYCLASS_CHAMPIONS,1)} {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköt saavat kyvyn link(EFFECTUNIT_GUARD1).
 
 VOITTO
 icon(bullet) Voittaaksesi tuhoa barbaarilauma.</fi>
@@ -8000,12 +8000,12 @@ Kuningatar Dido rantautuu seuraajineen Pohjois-Afrikkaan paettuaan foinikialaise
 		<zType>TEXT_SCENARIO_CARTHAGE_1_RULES</zType>
 		<fi>Ensimmäisen pelin – Häränvuodan – säännöt:
 		
-icon(bullet) Aloita vain teknologialla link(TECH_DIVINATION).
+icon(bullet) Aloita vain teknologialla {lowercase:link(TECH_DIVINATION)}.
 icon(bullet) Alussa ei ole sotilasyksikköä.
 icon(bullet) Koulutusta maksavien sotilasyksiköiden tuottaminen kestää kauemmin.
 icon(bullet) Et voi rakentaa ihmeitä.
 icon(bullet) link(UNIT_SETTLER,12) kustannukset nousevat nopeasti niiden määrän kasvaessa – valitse kaupunkipaikat huolella!
-icon(bullet) Et voi solmia link(CONCEPT_ALLIANCE_TRIBE,2).</fi>
+icon(bullet) Et voi solmia {lowercase:link(CONCEPT_ALLIANCE_TRIBE,2)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_CARTHAGE_2</zType>
@@ -8235,7 +8235,7 @@ Olen Ezana. Ne, jotka seuraavat minua, seuraavat Jumalaa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_DYNASTY_GUDIT_STORY</zType>
-		<fi>    Olen Gudit link(TRAIT_RUTHLESS), Aksumin tuhoaja ja jälleenrakentaja.
+		<fi>    Olen Gudit {lowercase:link(TRAIT_RUTHLESS)}, Aksumin tuhoaja ja jälleenrakentaja.
 
     Oma kansani ja sen kristillinen usko pettivät minut: minut karkotettiin ja myytiin orjaksi. Vuosia myöhemmin palasin ja poltin Aksumin kirkkoineen maan tasalle, niin ettei vanhasta valtakunnasta jäänyt juuri mitään.
 

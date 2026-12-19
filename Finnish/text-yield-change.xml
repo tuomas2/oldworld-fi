@@ -19,11 +19,11 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_CIVICS_ENCYCLOPEDIA</zType>
-		<fi>link(RESOURCE_MARBLE,1) päälle rakennettu link(IMPROVEMENT_QUARRY) tuottaa myös {YIELD_CIVICS}hallintoa. Pelin keskivaiheilla link(IMPROVEMENT_COURTHOUSE_1,11) ja niiden link(SPECIALISTCLASS_SCRIBE,11) tuottavat lisää {YIELD_CIVICS}hallintoa.
+		<fi>link(RESOURCE_MARBLE,1) päälle rakennettu {lowercase:link(IMPROVEMENT_QUARRY)} tuottaa myös {YIELD_CIVICS}hallintoa. Pelin keskivaiheilla {lowercase:link(IMPROVEMENT_COURTHOUSE_1,11)} ja niiden {lowercase:link(SPECIALISTCLASS_SCRIBE,11)} tuottavat lisää {YIELD_CIVICS}hallintoa.
 
-Suvut, jotka ovat link(FAMILYCLASS_STATESMEN), link(FAMILYCLASS_PATRONS) tai link(FAMILYCLASS_SAGES), tuottavat kaupungeissaan {YIELD_CIVICS}hallintoa tavallista paremmin.
+Suvut, jotka ovat {lowercase:link(FAMILYCLASS_STATESMEN)}, {lowercase:link(FAMILYCLASS_PATRONS)} tai {lowercase:link(FAMILYCLASS_SAGES)}, tuottavat kaupungeissaan {YIELD_CIVICS}hallintoa tavallista paremmin.
 
-Myös ihmeet, kuten link(IMPROVEMENT_COLOSSUS) tai link(IMPROVEMENT_ACROPOLIS), sekä link(THEOLOGY_GNOSTICISM)-link(CONCEPT_THEOLOGY) lisäävät {YIELD_CIVICS}hallintoa.</fi>
+Myös ihmeet, kuten {lowercase:link(IMPROVEMENT_COLOSSUS)} tai {lowercase:link(IMPROVEMENT_ACROPOLIS)}, sekä {lowercase:link(THEOLOGY_GNOSTICISM)}-link(CONCEPT_THEOLOGY) lisäävät {YIELD_CIVICS}hallintoa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_TRAINING</zType>
@@ -35,9 +35,9 @@ Myös ihmeet, kuten link(IMPROVEMENT_COLOSSUS) tai link(IMPROVEMENT_ACROPOLIS), 
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_TRAINING_ENCYCLOPEDIA</zType>
-		<fi>link(IMPROVEMENT_MINE,11) tuottavat {YIELD_TRAINING}koulutusta, jos ne rakennetaan luonnonvaran link(RESOURCE_ORE) päälle. Kun link(IMPROVEMENT_BARRACKS,11) ja link(IMPROVEMENT_RANGE,11) tulevat saataville, niissä voi kouluttaa link(SPECIALISTCLASS_OFFICER)-ammattilaisia, jotka voivat tuottaa paljon {YIELD_TRAINING}koulutusta. Myös tehtävä link(MISSION_RALLY_TROOPS) tuottaa {YIELD_TRAINING}koulutusta.
+		<fi>link(IMPROVEMENT_MINE,11) tuottavat {YIELD_TRAINING}koulutusta, jos ne rakennetaan luonnonvaran {lowercase:link(RESOURCE_ORE)} päälle. Kun {lowercase:link(IMPROVEMENT_BARRACKS,11)} ja {lowercase:link(IMPROVEMENT_RANGE,11)} tulevat saataville, niissä voi kouluttaa {lowercase:link(SPECIALISTCLASS_OFFICER)}-ammattilaisia, jotka voivat tuottaa paljon {YIELD_TRAINING}koulutusta. Myös tehtävä link(MISSION_RALLY_TROOPS) tuottaa {YIELD_TRAINING}koulutusta.
 
-Suvut, jotka ovat link(FAMILYCLASS_CHAMPIONS), link(FAMILYCLASS_RIDERS) tai link(FAMILYCLASS_HUNTERS), tuottavat kaupungeissaan {YIELD_TRAINING}koulutusta tavallista paremmin.</fi>
+Suvut, jotka ovat {lowercase:link(FAMILYCLASS_CHAMPIONS)}, {lowercase:link(FAMILYCLASS_RIDERS)} tai {lowercase:link(FAMILYCLASS_HUNTERS)}, tuottavat kaupungeissaan {YIELD_TRAINING}koulutusta tavallista paremmin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_CULTURE</zType>

@@ -487,18 +487,18 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_IMPROVEMENT_FARM_HINT</zType>
-		<fi>Lisää link(YIELD_FOOD,1) tuotantoa. Yksiköt kuluttavat ruokaa joka vuoro. Jos rakennelma pystytetään luonnonvaran, kuten link(RESOURCE_WHEAT,1) tai link(RESOURCE_BARLEY,1), päälle tai link(IMPROVEMENT_GRANARY,1) viereen, se lisää myös link(YIELD_GROWTH,2), jolloin kaupungit tuottavat link(UNIT_SETTLER,13) tai link(UNIT_WORKER,13) nopeammin.
-Sitä voi parantaa edelleen kouluttamalla link(SPECIALISTCLASS_FARMER,1).</fi>
+		<fi>Lisää {lowercase:link(YIELD_FOOD,1)} tuotantoa. Yksiköt kuluttavat ruokaa joka vuoro. Jos rakennelma pystytetään luonnonvaran, kuten {lowercase:link(RESOURCE_WHEAT,1)} tai {lowercase:link(RESOURCE_BARLEY,1)}, päälle tai {lowercase:link(IMPROVEMENT_GRANARY,1)} viereen, se lisää myös {lowercase:link(YIELD_GROWTH,2)}, jolloin kaupungit tuottavat {lowercase:link(UNIT_SETTLER,13)} tai {lowercase:link(UNIT_WORKER,13)} nopeammin.
+Sitä voi parantaa edelleen kouluttamalla {lowercase:link(SPECIALISTCLASS_FARMER,1)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_IMPROVEMENT_MINE_HINT</zType>
-		<fi>Lisää link(YIELD_IRON,1) tuotantoa. Rautaa tarvitaan moniin sotilasyksiköihin. Tuotto on suurempi kukkuloilla. Tuottaa sen sijaan link(YIELD_MONEY,2), jos se rakennetaan luonnonvaran link(RESOURCE_SILVER), link(RESOURCE_GOLD), link(RESOURCE_SALT) tai link(RESOURCE_GEM) päälle.
-Sitä voi kehittää kouluttamalla link(SPECIALISTCLASS_MINER,1), mikä lisää link(YIELD_TRAINING,2).</fi>
+		<fi>Lisää {lowercase:link(YIELD_IRON,1)} tuotantoa. Rautaa tarvitaan moniin sotilasyksiköihin. Tuotto on suurempi kukkuloilla. Tuottaa sen sijaan {lowercase:link(YIELD_MONEY,2)}, jos se rakennetaan luonnonvaran {lowercase:link(RESOURCE_SILVER)}, {lowercase:link(RESOURCE_GOLD)}, {lowercase:link(RESOURCE_SALT)} tai {lowercase:link(RESOURCE_GEM)} päälle.
+Sitä voi kehittää kouluttamalla {lowercase:link(SPECIALISTCLASS_MINER,1)}, mikä lisää {lowercase:link(YIELD_TRAINING,2)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_IMPROVEMENT_QUARRY_HINT</zType>
-		<fi>Lisää link(YIELD_STONE,1) tuotantoa. Kiveä tarvitaan useimpien rakennusten ja joidenkin yksiköiden rakentamiseen.
-		Sitä voi kehittää edelleen kouluttamalla link(SPECIALISTCLASS_STONECUTTER,1), jolloin se tuottaa lisää kiveä ja link(YIELD_CIVICS,2).</fi>
+		<fi>Lisää {lowercase:link(YIELD_STONE,1)} tuotantoa. Kiveä tarvitaan useimpien rakennusten ja joidenkin yksiköiden rakentamiseen.
+		Sitä voi kehittää edelleen kouluttamalla {lowercase:link(SPECIALISTCLASS_STONECUTTER,1)}, jolloin se tuottaa lisää kiveä ja {lowercase:link(YIELD_CIVICS,2)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_IMPROVEMENT_LUMBERMILL_HINT</zType>
@@ -518,8 +518,8 @@ Sitä voi kehittää kouluttamalla link(SPECIALISTCLASS_MINER,1), mikä lisää 
 	</Entry>
 	<Entry>
 		<zType>TEXT_IMPROVEMENT_GRANARY_HINT</zType>
-		<fi>Tuottaa link(YIELD_GROWTH,2) ja tehostaa viereisiä link(IMPROVEMENT_FARM,13). Tehokkaimmillaan link(IMPROVEMENT_FARM,12) ympäröimänä.
-Vilja-aittoihin ei liity link(CONCEPT_SPECIALIST,13).</fi>
+		<fi>Tuottaa {lowercase:link(YIELD_GROWTH,2)} ja tehostaa viereisiä {lowercase:link(IMPROVEMENT_FARM,13)}. Tehokkaimmillaan {lowercase:link(IMPROVEMENT_FARM,12)} ympäröimänä.
+Vilja-aittoihin ei liity {lowercase:link(CONCEPT_SPECIALIST,13)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_IMPROVEMENT_SHRINE_APEDEMEK</zType>
