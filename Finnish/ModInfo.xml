@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<ModInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <displayName>Suomi (Finnish Translation)</displayName>
+  <description>Suomenkielinen käännös / Finnish translation (test build)</description>
+  <author>oldworld-fi</author>
+  <modversion>0.0.1</modversion>
+  <tags />
+  <singlePlayer>true</singlePlayer>
+  <multiplayer>true</multiplayer>
+  <scenario>false</scenario>
+  <scenarioToggle>false</scenarioToggle>
+  <modDependencies />
+  <modIncompatibilities />
+  <gameContentRequired>NONE</gameContentRequired>
+</ModInfo>

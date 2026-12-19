@@ -1,0 +1,6 @@
+source/
+translations/
+dist/
+work/
+.venv/
+__pycache__/
