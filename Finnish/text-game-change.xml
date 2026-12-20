@@ -223,7 +223,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_FINISH_LEGACY</zType>
-		<fi>Saavutettu {true_1:henkilön {1_character} {lowercase:link(CONCEPT_LEGACY)}:link(CONCEPT_LEGACY)}: {0_legacy}</fi>
+		<fi>Saavutettu {true_1:{1,1_character} {lowercase:link(CONCEPT_LEGACY)}:link(CONCEPT_LEGACY)}: {0_legacy}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_FINISH_GOAL</zType>
@@ -287,7 +287,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CHARACTER_MARRIAGE</zType>
-		<fi>{0_character} on mennyt naimisiin henkilön {1_character} kanssa</fi>
+		<fi>{0_character} on mennyt naimisiin {1,1_character} kanssa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CHARACTER_LEAVES_RELIGION</zType>
@@ -347,7 +347,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CHARACTER_RATING_CHANGE</zType>
-		<fi>{0_character}: {1_value} {lowercase:{2_rating}}</fi>
+		<fi>{0_character}: {1_value} {lowercase:{2,2_rating}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_LANDMARK_DISCOVERED</zType>
@@ -611,7 +611,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_DO_BONUS_YIELD_LEVELS</zType>
-		<fi>{0_value} {lowercase:{1_yield}}: {singular_0:taso:tasoa}</fi>
+		<fi>{0_value} {lowercase:{1,1_yield}} {singular_0:taso:tasoa}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_DO_BONUS_REBEL_UNITS</zType>
@@ -1043,7 +1043,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CITY_YIELD_LEVEL_CHANGE_LOG_DATA</zType>
-		<fi>{0_level} {lowercase:{1_yield}}: {singular_0:taso:tasoa} kaupungissa {2_city}</fi>
+		<fi>{0_level} {lowercase:{1,1_yield}} {singular_0:taso:tasoa} kaupungissa {2_city}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CITY_CANCEL_BUILD_LOG_DATA</zType>
@@ -1235,7 +1235,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_UNIT_FINISHED_CARAVAN_MISSION_MEMORY</zType>
-		<fi>{1_memory}, {0_player}: +{2_value} suhtautumiseen ajaksi {3_value}</fi>
+		<fi>{1_memory}, {0_player}: +{2_value} suhtautumiseen ({3_value})</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_UNIT_RECEIVED_CARAVAN_MISSION</zType>
@@ -1255,7 +1255,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CITY_REBEL_UNITS_NEAR_CITY</zType>
-		<fi>link(TRIBE_REBELS) on muodostanut yksikön {lowercase:{0_unit}} lähellä kaupunkia {1_city}!</fi>
+		<fi>link(TRIBE_REBELS) ovat muodostaneet yksikön {lowercase:{0_unit}} lähellä kaupunkia {1_city}!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CITY_REBEL_UNITS_NEAR_CITY_LOG_DATA</zType>
@@ -1263,7 +1263,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CITY_FAMILY_REBEL_UNITS_NEAR_CITY</zType>
-		<fi>Suvun {0_family} link(TRIBE_REBELS), joiden suhtautuminen hallintoosi kaupungissa {2_city} on {lowercase:{1_opinion}}, on muodostanut yksikön {lowercase:{3_unit}} kaupungin lähellä!</fi>
+		<fi>Suvun {0_family} link(TRIBE_REBELS), joiden suhtautuminen hallintoosi kaupungissa {2_city} on {lowercase:{1_opinion}}, ovat muodostaneet yksikön {lowercase:{3_unit}} kaupungin lähellä!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_CITY_CURRY_POPULATION_CITIZENS_COST</zType>
@@ -1283,7 +1283,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_PLAYER_MISSION_CANCELLED</zType>
-		<fi>Henkilön {0_character} tehtävä peruttu: {1_mission}</fi>
+		<fi>{0,1_character} tehtävä peruttu: {1_mission}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_PLAYER_YIELD_ORDERS_SOLD_FOR_YIELD</zType>
@@ -1307,7 +1307,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_PLAYER_YIELD_GIFT_RECIEVED</zType>
-		<fi>{0_amount} {lowercase:{1_resource}} saatu osapuolelta {2_player}</fi>
+		<fi>{0_amount} {lowercase:{1,2_resource}} saatu osapuolelta {2_player}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_PLAYER_UNIT_GIFT_RECIEVED</zType>
@@ -1347,67 +1347,67 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_WISDOM_GAIN_1</zType>
-		<fi>{0_character} on äskettäin osoittanut hyvää harkintaa ja oivalluskykyä. Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} on äskettäin osoittanut hyvää harkintaa ja oivalluskykyä. Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_WISDOM_GAIN_2</zType>
-		<fi>{0_character} on pohtinut viimeaikaisia kokemuksiaan ja oppinut niistä paljon tärkeää. Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} on pohtinut viimeaikaisia kokemuksiaan ja oppinut niistä paljon tärkeää. Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_WISDOM_LOSS_1</zType>
-		<fi>Henkilön {0_character} viimeaikaiset teot ovat herättäneet epäilyksiä hänen arvostelukyvystään. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0,1_character} viimeaikaiset teot ovat herättäneet epäilyksiä hänen arvostelukyvystään. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_WISDOM_LOSS_2</zType>
-		<fi>{0_character} on viime aikoina tehnyt virheen toisensa jälkeen, ja monet epäilevät hänen arvostelukykyään. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} on viime aikoina tehnyt virheen toisensa jälkeen, ja monet epäilevät hänen arvostelukykyään. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_CHARISMA_GAIN_1</zType>
-		<fi>{0_character} on tullut itsevarmemmaksi ja hurmaavammaksi. Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} on tullut itsevarmemmaksi ja hurmaavammaksi. Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_CHARISMA_GAIN_2</zType>
-		<fi>Itsevarma ja määrätietoinen {0_character} huokuu luottamusta. Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>Itsevarma ja määrätietoinen {0_character} huokuu luottamusta. Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_CHARISMA_LOSS_1</zType>
-		<fi>{0_character} on menettänyt osan itsevarmuudestaan ja viehätysvoimastaan. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} on menettänyt osan itsevarmuudestaan ja viehätysvoimastaan. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_CHARISMA_LOSS_2</zType>
-		<fi>Viimeaikaiset tapahtumat ovat horjuttaneet {0,1_character} itsevarmuutta. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>Viimeaikaiset tapahtumat ovat horjuttaneet {0,1_character} itsevarmuutta. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_COURAGE_GAIN_1</zType>
-		<fi>{0_character} tuntee pelkoa kuten kuka tahansa järkevä ihminen, mutta ei anna sen pysäyttää itseään. Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} tuntee pelkoa kuten kuka tahansa järkevä ihminen, mutta ei anna sen pysäyttää itseään. Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_COURAGE_GAIN_2</zType>
-		<fi>{0_character} kohtaa vaarat itsevarmempana kuin koskaan ja sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} kohtaa vaarat itsevarmempana kuin koskaan ja sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_COURAGE_LOSS_1</zType>
-		<fi>Pelko on saanut {0,1_character} valtaansa. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>Pelko on saanut {0,1_character} valtaansa. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_COURAGE_LOSS_2</zType>
-		<fi>Viimeaikaiset vaaratilanteet ovat aiheuttaneet {0,8_character} uusia pelkoja. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>Viimeaikaiset vaaratilanteet ovat aiheuttaneet {0,8_character} uusia pelkoja. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_DISCIPLINE_GAIN_1</zType>
-		<fi>{0_character} noudattaa ankaraa järjestystä eikä valitse helppoa tietä, ellei se ole paras. Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} noudattaa ankaraa järjestystä eikä valitse helppoa tietä, ellei se ole paras. Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_DISCIPLINE_GAIN_2</zType>
-		<fi>{0,1_character} elämässä ei ole helppoja päiviä! Hän sai {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0,1_character} elämässä ei ole helppoja päiviä! Hän sai {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_DISCIPLINE_LOSS_1</zType>
-		<fi>{0_character} antaa viime aikoina yhä useammin periksi mielihaluilleen. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>{0_character} antaa viime aikoina yhä useammin periksi mielihaluilleen. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RATING_DISCIPLINE_LOSS_2</zType>
-		<fi>Yhä laiskemmaksi muuttunut {0_character} on luopunut ankarasta ruokavaliostaan ja harjoitusohjelmastaan. Hän menetti {1_ratingInt} {2_ratingName}.</fi>
+		<fi>Yhä laiskemmaksi muuttunut {0_character} on luopunut ankarasta ruokavaliostaan ja harjoitusohjelmastaan. Hän menetti {1_ratingInt} {2,2_ratingName}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RICHPRESENCE_PLAYINGMP_1</zType>

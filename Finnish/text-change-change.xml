@@ -35,6 +35,6 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_FAMILYCLASS_TRADERS_ADVICE_FOUND</zType>
-		<fi>link(FAMILYCLASS_TRADERS,12) kaupungeissa jokainen {lowercase:link(CONCEPT_SPECIALIST)} tuottaa {lowercase:link(YIELD_MONEY,2)}. link(FAMILYCLASS_TRADERS,12) {lowercase:link(CONCEPT_FAMILY_SEAT)} voi tuottaa {lowercase:link(UNIT_CARAVAN,13)} ja antaa myös {lowercase:link(IMPROVEMENT_MARKET_3,12)}, jotka lisäävät huomattavasti {lowercase:link(YIELD_MONEY,1)} tuotantoa. link(FAMILYCLASS_TRADERS,12) {lowercase:link(UNIT_WORKER,11)} voivat rakentaa useita teitä vuorossa, joten ne sopivat erityisen hyvin {lowercase:link(CONCEPT_TRADE_NETWORK,1)} laajentamiseen.</fi>
+		<fi>link(FAMILYCLASS_TRADERS,12) kaupungeissa jokainen {lowercase:link(CONCEPT_SPECIALIST)} tuottaa {lowercase:link(YIELD_MONEY,2)}. link(FAMILYCLASS_TRADERS,12) {lowercase:link(CONCEPT_FAMILY_SEAT)} voi tuottaa {lowercase:link(UNIT_CARAVAN,13)} ja antaa myös {lowercase:link(IMPROVEMENT_MARKET_3,13)}, jotka lisäävät huomattavasti {lowercase:link(YIELD_MONEY,1)} tuotantoa. link(FAMILYCLASS_TRADERS,12) {lowercase:link(UNIT_WORKER,11)} voivat rakentaa useita teitä vuorossa, joten ne sopivat erityisen hyvin {lowercase:link(CONCEPT_TRADE_NETWORK,1)} laajentamiseen.</fi>
 	</Entry>
 </Root>

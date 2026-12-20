@@ -539,7 +539,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_IMPROVEMENT_ACTION_MAKE_URBAN_TITLE</zType>
-		<fi>Tee {lowercase:link(CONCEPT_URBAN,2)}</fi>
+		<fi>Tee {lowercase:link(CONCEPT_URBAN)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_TECH_TOOLTIP_PROGRESS</zType>
@@ -1923,7 +1923,7 @@ Kokeile palata edelliseen pelaajaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_CHARACTER_TUTOR_AVAILABLE</zType>
-		<fi>Henkilöä {0_character} voidaan opettaa</fi>
+		<fi>{0,2_character} voidaan opettaa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_DISMISS_REMINDER</zType>
@@ -2956,7 +2956,7 @@ Sallitut mitat: {2_min}x{2_min}–{3_max}x{3_max}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MP_SETUP_SHOW_HIDDEN_SCRIPTS</zType>
-		<fi>Näytä piilotetut karttakomentosarjat</fi>
+		<fi>Näytä piilotetut karttatyypit</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MP_SETUP_GAMEOPTIONS_LABEL_USE_OTHER_MODS</zType>
@@ -3380,7 +3380,7 @@ Sallitut mitat: {2_min}x{2_min}–{3_max}x{3_max}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SP_SETUP_SHOW_HIDDEN_SCRIPTS</zType>
-		<fi>Näytä piilotetut karttakomentosarjat</fi>
+		<fi>Näytä piilotetut karttatyypit</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SP_SETUP_DYNASTY</zType>
@@ -4472,7 +4472,7 @@ Sallitut mitat: {2_min}x{2_min}–{3_max}x{3_max}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_FILTER_MAP_SCRIPTS</zType>
-		<fi>Karttakomentosarjat</fi>
+		<fi>Karttatyypit</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_FILTER_NATIONS</zType>
@@ -4528,7 +4528,7 @@ Sallitut mitat: {2_min}x{2_min}–{3_max}x{3_max}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_MOD_MAPSCRIPT_TOGGLE_LABEL</zType>
-		<fi>Karttakomentosarja:</fi>
+		<fi>Karttatyyppi:</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_SCRIPT_DEPRECATION_LABEL</zType>
@@ -4542,13 +4542,13 @@ Sallitut mitat: {2_min}x{2_min}–{3_max}x{3_max}</fi>
 		<zType>TEXT_UI_MODS_SCRIPT_DEPRECATION_POPUP_TEXT</zType>
 		<fi>Huomio!
 
-Old Worldin tuki komentosarjamodeille poistuu. Tähän asti karttakomentosarjoja on voitu jakaa komentosarjamodeina, jotka eroavat muista modityypeistä. Jatkossa karttakomentosarjat jaetaan tavallisina DLL-modeina.
+Old Worldin tuki komentosarjamodeille poistuu. Tähän asti karttatyyppejä on voitu jakaa komentosarjamodeina, jotka eroavat muista modityypeistä. Jatkossa karttatyypit jaetaan tavallisina DLL-modeina.
 
-Modiluettelossasi on karttakomentosarja ({0_modName}). Se on merkitty myös tekstillä [TUKI PÄÄTTYY PIAN]. Karttakomentosarja toimii toistaiseksi normaalisti, mutta lähitulevaisuudessa peli ei enää tue komentosarjamodeja eikä tätä karttakomentosarjaa voi enää pelata.
+Modiluettelossasi on karttatyyppi ({0_modName}). Se on merkitty myös tekstillä [TUKI PÄÄTTYY PIAN]. Karttatyyppi toimii toistaiseksi normaalisti, mutta lähitulevaisuudessa peli ei enää tue komentosarjamodeja eikä tätä karttatyyppiä voi enää pelata.
 
-Pelaajat: Jos olet ladannut karttakomentosarjan Modiosta tai Steam Workshopista, se toimii edelleen normaalisti. Modin tekijän on päivitettävä karttakomentosarja pian, tai et voi käyttää sitä tulevaisuudessa.
+Pelaajat: Jos olet ladannut karttatyypin Modiosta tai Steam Workshopista, se toimii edelleen normaalisti. Modin tekijän on päivitettävä karttatyyppi pian, tai et voi käyttää sitä tulevaisuudessa.
 
-Modien tekijät: Muunna karttakomentosarja toimimaan tavallisena DLL-modina ”Mods”-kansion kautta. Päivitä sen jälkeen modisi Modiossa tai Steam Workshopissa. Peli ilmoittaa päivityksestä kaikille karttakomentosarjan tilaajille.
+Modien tekijät: Muunna karttatyyppi toimimaan tavallisena DLL-modina ”Mods”-kansion kautta. Päivitä sen jälkeen modisi Modiossa tai Steam Workshopissa. Peli ilmoittaa päivityksestä kaikille karttatyypin tilaajille.
 
 Jos tarvitset apua, ota yhteyttä Mohawk Gamesiin Discord-palvelimellamme (linkki päävalikossa) tai sähköpostitse support@mohawkgames.com</fi>
 	</Entry>
@@ -4698,7 +4698,7 @@ Jos tarvitset apua, ota yhteyttä Mohawk Gamesiin Discord-palvelimellamme (linkk
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_MAP_SCRIPT_TAG</zType>
-		<fi>[Karttakomentosarja]</fi>
+		<fi>[Karttatyyppi]</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_NATION_TAG</zType>
@@ -5102,7 +5102,7 @@ Jos tarvitset apua, ota yhteyttä Mohawk Gamesiin Discord-palvelimellamme (linkk
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_PANEL_SAVE_LOCAL_CHANGES_NOT_AVAILABLE_TOOLTIP</zType>
-		<fi>Kartta- ja karttakomentosarjamodien paikallisia moditietoja ei voi tallentaa; verkkoprofiili on päivitettävä tai luotava</fi>
+		<fi>Kartta- ja karttatyyppimodien paikallisia moditietoja ei voi tallentaa; verkkoprofiili on päivitettävä tai luotava</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_UI_MODS_PANEL_CREATE_NEW_MOD_PROFILE_TOOLTIP</zType>
@@ -5148,7 +5148,7 @@ Jos tarvitset apua, ota yhteyttä Mohawk Gamesiin Discord-palvelimellamme (linkk
 		<zType>TEXT_UI_MODS_PANEL_HELP_POPUP_TEXT</zType>
 		<fi>Modiselaimella voit asentaa ja hallita Old World -yhteisön luomia modeja sekä pelata niitä käyttäen. Old Worldin modeja isännöi mod.io, joka on käytettävissä pelin kaikissa versioissa. Modiselaimen osiot esitellään seuraavassa.
 
-HALLITSE – Asennetut ja käyttövalmiit modit. Ota modi käyttöön vaihtamalla vasemmanpuoleinen kytkin päälle. Voit nyt pelata nämä modit käytössä. Poista modin asennus valitsemalla modi ja napsauttamalla POISTA ASENNUS. Huomaa: Kartat ja karttakomentosarjat ovat aina käytössä, joten niitä ei tarvitse kytkeä päälle.
+HALLITSE – Asennetut ja käyttövalmiit modit. Ota modi käyttöön vaihtamalla vasemmanpuoleinen kytkin päälle. Voit nyt pelata nämä modit käytössä. Poista modin asennus valitsemalla modi ja napsauttamalla POISTA ASENNUS. Huomaa: Kartat ja karttatyypit ovat aina käytössä, joten niitä ei tarvitse kytkeä päälle.
 
 LÄHETÄ – Jaa luomuksesi muiden Old Worldin pelaajien kanssa. Modien tekijät voivat määrittää modiensa tiedot ja lähettää ne mod.io-palveluun muiden pelattaviksi. Old Worldin Steam-versiossa voi lähettää modit myös Workshopiin.
 
@@ -5271,7 +5271,7 @@ Lisätietoja ja korjausehdotuksia on &lt;color="lightblue"&gt;&lt;link="https://
 	</Entry>
 	<Entry>
 		<zType>TEXT_SP_SETUP_SIMPLE_MAPSCRIPT</zType>
-		<fi>Karttakomentosarja</fi>
+		<fi>Karttatyyppi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SP_SETUP_SIMPLE_MAPFILE</zType>

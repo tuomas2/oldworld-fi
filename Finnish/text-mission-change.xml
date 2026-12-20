@@ -483,23 +483,23 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MISSION_TUTOR</zType>
-		<fi>Ryhdytä lapsen {lowercase:link(CONCEPT_TUTOR,10)}</fi>
+		<fi>Ryhdy lapsen {lowercase:link(CONCEPT_TUTOR,10)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MISSION_TUTOR_LEADER</zType>
-		<fi>Ryhdytä lapsen {lowercase:link(CONCEPT_TUTOR,10)} (johtajana)</fi>
+		<fi>Ryhdy lapsen {lowercase:link(CONCEPT_TUTOR,10)} (johtajana)</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MISSION_TUTOR_COURTIER</zType>
-		<fi>Ryhdytä lapsen {lowercase:link(CONCEPT_TUTOR,10)}</fi>
+		<fi>Ryhdy lapsen {lowercase:link(CONCEPT_TUTOR,10)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MISSION_TUTOR_TARGET</zType>
-		<fi>Ryhdytä henkilön {0_character} {lowercase:link(CONCEPT_TUTOR,10)}</fi>
+		<fi>Ryhdy {0,1_character} {lowercase:link(CONCEPT_TUTOR,10)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MISSION_TUTOR_CHARACTER</zType>
-		<fi>Ryhdytä {lowercase:link(CONCEPT_TUTOR,10)} henkilön {0_character} välityksellä</fi>
+		<fi>Ryhdy {lowercase:link(CONCEPT_TUTOR,10)} {0,1_character} välityksellä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MISSION_TRIBE_PLAYER_WAR</zType>

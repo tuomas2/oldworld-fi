@@ -3,306 +3,306 @@
 <Root>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_CONSPIRING_WITH</zType>
-		<fi>Juonii henkilön {0_character} kanssa</fi>
+		<fi>Juonii {0,1_character} kanssa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_CONSPIRING_WITH_F</zType>
-		<fi>Juonii henkilön {0_character} kanssa</fi>
+		<fi>Juonii {0,1_character} kanssa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_CONSPIRING_WITH_VERB</zType>
-		<fi>Alkaa juonia henkilön {0_character} kanssa</fi>
+		<fi>Alkaa juonia {0,1_character} kanssa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_CONSPIRING_WITH_VERB_F</zType>
-		<fi>Alkaa juonia henkilön {0_character} kanssa</fi>
+		<fi>Alkaa juonia {0,1_character} kanssa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_IN_LOVE_WITH</zType>
-		<fi>Rakastunut henkilöön {0_character}</fi>
+		<fi>Rakastunut {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_IN_LOVE_WITH_F</zType>
-		<fi>Rakastunut henkilöön {0_character}</fi>
+		<fi>Rakastunut {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_IN_LOVE_WITH_VERB</zType>
-		<fi>Rakastuu henkilöön {0_character}</fi>
+		<fi>Rakastuu {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_IN_LOVE_WITH_VERB_F</zType>
-		<fi>Rakastuu henkilöön {0_character}</fi>
+		<fi>Rakastuu {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_LOVER_OF</zType>
-		<fi>Henkilön {0_character} rakastaja</fi>
+		<fi>{0,1_character} rakastaja</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_LOVER_OF_F</zType>
-		<fi>Henkilön {0_character} rakastaja</fi>
+		<fi>{0,1_character} rakastaja</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_LOVER_OF_VERB</zType>
-		<fi>Ryhtyy henkilön {0_character} rakastajaksi</fi>
+		<fi>Ryhtyy {0,1_character} rakastajaksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_LOVER_OF_VERB_F</zType>
-		<fi>Ryhtyy henkilön {0_character} rakastajaksi</fi>
+		<fi>Ryhtyy {0,1_character} rakastajaksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ENDEARED_TO</zType>
-		<fi>Kiintynyt henkilöön {0_character}</fi>
+		<fi>Kiintynyt {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ENDEARED_TO_F</zType>
-		<fi>Kiintynyt henkilöön {0_character}</fi>
+		<fi>Kiintynyt {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ENDEARED_TO_VERB</zType>
-		<fi>Kiintyy henkilöön {0_character}</fi>
+		<fi>Kiintyy {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ENDEARED_TO_VERB_F</zType>
-		<fi>Kiintyy henkilöön {0_character}</fi>
+		<fi>Kiintyy {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_TERRIFIED_OF</zType>
-		<fi>Kauhuissaan henkilöstä {0_character}</fi>
+		<fi>Kauhuissaan {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_TERRIFIED_OF_F</zType>
-		<fi>Kauhuissaan henkilöstä {0_character}</fi>
+		<fi>Kauhuissaan {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_TERRIFIED_OF_VERB</zType>
-		<fi>Alkaa pelätä henkilöä {0_character}</fi>
+		<fi>Alkaa pelätä {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_TERRIFIED_OF_VERB_F</zType>
-		<fi>Alkaa pelätä henkilöä {0_character}</fi>
+		<fi>Alkaa pelätä {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_OWES_FAVOR_TO</zType>
-		<fi>Palveluksen velkaa henkilölle {0_character}</fi>
+		<fi>Palveluksen velkaa {0,8_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_OWES_FAVOR_TO_F</zType>
-		<fi>Palveluksen velkaa henkilölle {0_character}</fi>
+		<fi>Palveluksen velkaa {0,8_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_OWES_FAVOR_TO_VERB</zType>
-		<fi>On nyt palveluksen velkaa henkilölle {0_character}</fi>
+		<fi>On nyt palveluksen velkaa {0,8_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_OWES_FAVOR_TO_VERB_F</zType>
-		<fi>On nyt palveluksen velkaa henkilölle {0_character}</fi>
+		<fi>On nyt palveluksen velkaa {0,8_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_HOLDS_FAVOR_FROM</zType>
-		<fi>Palvelus saatavana henkilöltä {0_character}</fi>
+		<fi>Palvelus saatavana {0,7_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_HOLDS_FAVOR_FROM_F</zType>
-		<fi>Palvelus saatavana henkilöltä {0_character}</fi>
+		<fi>Palvelus saatavana {0,7_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_HOLDS_FAVOR_FROM_VERB</zType>
-		<fi>Saa palveluksen saatavaksi henkilöltä {0_character}</fi>
+		<fi>Saa palveluksen saatavaksi {0,7_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_HOLDS_FAVOR_FROM_VERB_F</zType>
-		<fi>Saa palveluksen saatavaksi henkilöltä {0_character}</fi>
+		<fi>Saa palveluksen saatavaksi {0,7_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_JEALOUS_ABOUT</zType>
-		<fi>Mustasukkainen henkilöstä {0_character}</fi>
+		<fi>Mustasukkainen {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_JEALOUS_ABOUT_F</zType>
-		<fi>Mustasukkainen henkilöstä {0_character}</fi>
+		<fi>Mustasukkainen {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_JEALOUS_ABOUT_VERB</zType>
-		<fi>Tulee mustasukkaiseksi henkilöstä {0_character}</fi>
+		<fi>Tulee mustasukkaiseksi {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_JEALOUS_ABOUT_VERB_F</zType>
-		<fi>Tulee mustasukkaiseksi henkilöstä {0_character}</fi>
+		<fi>Tulee mustasukkaiseksi {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_SUSPICIOUS_OF</zType>
-		<fi>Epäluuloinen henkilöä {0_character} kohtaan</fi>
+		<fi>Epäluuloinen {0,2_character} kohtaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_SUSPICIOUS_OF_F</zType>
-		<fi>Epäluuloinen henkilöä {0_character} kohtaan</fi>
+		<fi>Epäluuloinen {0,2_character} kohtaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_SUSPICIOUS_OF_VERB</zType>
-		<fi>Alkaa epäillä henkilöä {0_character}</fi>
+		<fi>Alkaa epäillä {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_SUSPICIOUS_OF_VERB_F</zType>
-		<fi>Alkaa epäillä henkilöä {0_character}</fi>
+		<fi>Alkaa epäillä {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DISAPPOINTED_WITH</zType>
-		<fi>Pettynyt henkilöön {0_character}</fi>
+		<fi>Pettynyt {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DISAPPOINTED_WITH_F</zType>
-		<fi>Pettynyt henkilöön {0_character}</fi>
+		<fi>Pettynyt {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DISAPPOINTED_WITH_VERB</zType>
-		<fi>Pettyy henkilöön {0_character}</fi>
+		<fi>Pettyy {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DISAPPOINTED_WITH_VERB_F</zType>
-		<fi>Pettyy henkilöön {0_character}</fi>
+		<fi>Pettyy {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ESTRANGED_FROM</zType>
-		<fi>Välit poikki henkilöön {0_character}</fi>
+		<fi>Välit poikki {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ESTRANGED_FROM_F</zType>
-		<fi>Välit poikki henkilöön {0_character}</fi>
+		<fi>Välit poikki {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ESTRANGED_FROM_VERB</zType>
-		<fi>Välit katkeavat henkilöön {0_character}</fi>
+		<fi>Välit katkeavat {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ESTRANGED_FROM_VERB_F</zType>
-		<fi>Välit katkeavat henkilöön {0_character}</fi>
+		<fi>Välit katkeavat {0,5_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_VENGEFUL_AGAINST</zType>
-		<fi>Kostonhaluinen henkilöä {0_character} kohtaan</fi>
+		<fi>Kostonhaluinen {0,2_character} kohtaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_VENGEFUL_AGAINST_F</zType>
-		<fi>Kostonhaluinen henkilöä {0_character} kohtaan</fi>
+		<fi>Kostonhaluinen {0,2_character} kohtaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_VENGEFUL_AGAINST_VERB</zType>
-		<fi>Haluaa kostaa henkilölle {0_character}</fi>
+		<fi>Haluaa kostaa {0,8_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_VENGEFUL_AGAINST_VERB_F</zType>
-		<fi>Haluaa kostaa henkilölle {0_character}</fi>
+		<fi>Haluaa kostaa {0,8_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_PLOTTING_AGAINST</zType>
-		<fi>Juonii henkilöä {0_character} vastaan</fi>
+		<fi>Juonii {0,2_character} vastaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_PLOTTING_AGAINST_F</zType>
-		<fi>Juonii henkilöä {0_character} vastaan</fi>
+		<fi>Juonii {0,2_character} vastaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_PLOTTING_AGAINST_VERB</zType>
-		<fi>Alkaa juonia henkilöä {0_character} vastaan</fi>
+		<fi>Alkaa juonia {0,2_character} vastaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_PLOTTING_AGAINST_VERB_F</zType>
-		<fi>Alkaa juonia henkilöä {0_character} vastaan</fi>
+		<fi>Alkaa juonia {0,2_character} vastaan</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INTERCEDED_FOR</zType>
-		<fi>Puolusti henkilöä {0_character}</fi>
+		<fi>Puolusti {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INTERCEDED_FOR_F</zType>
-		<fi>Puolusti henkilöä {0_character}</fi>
+		<fi>Puolusti {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INTERCEDED_FOR_VERB</zType>
-		<fi>Puolustaa henkilöä {0_character}</fi>
+		<fi>Puolustaa {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INTERCEDED_FOR_VERB_F</zType>
-		<fi>Puolustaa henkilöä {0_character}</fi>
+		<fi>Puolustaa {0,2_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INFLUENCED_BY</zType>
-		<fi>Henkilön {0_character} vaikutuksen alainen</fi>
+		<fi>{0,1_character} vaikutuksen alainen</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INFLUENCED_BY_F</zType>
-		<fi>Henkilön {0_character} vaikutuksen alainen</fi>
+		<fi>{0,1_character} vaikutuksen alainen</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INFLUENCED_BY_VERB</zType>
-		<fi>Joutuu henkilön {0_character} vaikutuksen alaiseksi</fi>
+		<fi>Joutuu {0,1_character} vaikutuksen alaiseksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_INFLUENCED_BY_VERB_F</zType>
-		<fi>Joutuu henkilön {0_character} vaikutuksen alaiseksi</fi>
+		<fi>Joutuu {0,1_character} vaikutuksen alaiseksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ASSASSINATED_BY</zType>
-		<fi>Henkilön {0_character} murhaama</fi>
+		<fi>{0,1_character} murhaama</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ASSASSINATED_BY_F</zType>
-		<fi>Henkilön {0_character} murhaama</fi>
+		<fi>{0,1_character} murhaama</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ASSASSINATED_BY_VERB</zType>
-		<fi>Henkilö {0_character} murhasi hänet</fi>
+		<fi>{0,0_character} murhasi hänet</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_ASSASSINATED_BY_VERB_F</zType>
-		<fi>Henkilö {0_character} murhasi hänet</fi>
+		<fi>{0,0_character} murhasi hänet</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_MADE_HEIR_BY</zType>
-		<fi>Henkilön {0_character} nimeämä perijä</fi>
+		<fi>{0,1_character} nimeämä perijä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_MADE_HEIR_BY_F</zType>
-		<fi>Henkilön {0_character} nimeämä perijä</fi>
+		<fi>{0,1_character} nimeämä perijä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_MADE_HEIR_BY_VERB</zType>
-		<fi>Henkilö {0_character} nimeää hänet perijäksi</fi>
+		<fi>{0,0_character} nimeää hänet perijäksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_MADE_HEIR_BY_VERB_F</zType>
-		<fi>Henkilö {0_character} nimeää hänet perijäksi</fi>
+		<fi>{0,0_character} nimeää hänet perijäksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_BYPASSED_BY</zType>
-		<fi>Henkilön {0_character} syrjäyttämä~Syrjäytti henkilön {0_character}</fi>
+		<fi>{0,1_character} syrjäyttämä~Syrjäytti {0,1_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_BYPASSED_BY_F</zType>
-		<fi>Henkilön {0_character} syrjäyttämä~Syrjäytti henkilön {0_character}</fi>
+		<fi>{0,1_character} syrjäyttämä~Syrjäytti {0,1_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_BYPASSED_BY_VERB</zType>
-		<fi>Henkilö {0_character} syrjäyttää hänet</fi>
+		<fi>{0,0_character} syrjäyttää hänet</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_BYPASSED_BY_VERB_F</zType>
-		<fi>Henkilö {0_character} syrjäyttää hänet</fi>
+		<fi>{0,0_character} syrjäyttää hänet</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DIVORCED_BY</zType>
-		<fi>Eronnut henkilöstä {0_character}</fi>
+		<fi>Eronnut {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DIVORCED_BY_F</zType>
-		<fi>Eronnut henkilöstä {0_character}</fi>
+		<fi>Eronnut {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DIVORCED_BY_VERB</zType>
-		<fi>Eroaa henkilöstä {0_character}</fi>
+		<fi>Eroaa {0,4_character}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELATIONSHIP_DIVORCED_BY_VERB_F</zType>
-		<fi>Eroaa henkilöstä {0_character}</fi>
+		<fi>Eroaa {0,4_character}</fi>
 	</Entry>
 </Root>

@@ -199,7 +199,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MAPCLASS_RANDOM_HELP</zType>
-		<fi>Satunnainen karttakomentosarja</fi>
+		<fi>Satunnainen karttatyyppi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_RUINS_CITY</zType>
@@ -363,11 +363,11 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_ERROR_MAP_SCRIPT_FAILED_TO_LOAD</zType>
-		<fi>Mukautettu karttakomentosarja {0} ei latautunut kokonaan. Sinun on ehkä asennettava lisäosia modiin, joka sisältää komentosarjan {0}, tai päivitettävä modi pelin nykyiseen versioon. Jos ongelma jatkuu, poista modi ja asenna se uudelleen.</fi>
+		<fi>Mukautettu karttatyyppi {0} ei latautunut kokonaan. Sinun on ehkä asennettava lisäosia modiin, joka sisältää komentosarjan {0}, tai päivitettävä modi pelin nykyiseen versioon. Jos ongelma jatkuu, poista modi ja asenna se uudelleen.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_ERROR_MAP_SCRIPT_FAILED_TO_COMPILE</zType>
-		<fi>Mukautettu karttakomentosarja {0} ei vaikuta kelvolliselta käännösvirheiden vuoksi. Modia ei ole ladattu. Pyydä lisäapua modin tekijältä.</fi>
+		<fi>Mukautettu karttatyyppi {0} ei vaikuta kelvolliselta käännösvirheiden vuoksi. Modia ei ole ladattu. Pyydä lisäapua modin tekijältä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EMAIL_SUBJECT_YOUR_TURN</zType>

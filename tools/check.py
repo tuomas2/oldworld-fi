@@ -81,7 +81,7 @@ _SENTENCE_START = re.compile(
     r"(?:,\d+)?|(?:PLAYER|NATION)(?:_F)?-\d+,(?:1[1-9]|2\d|3[0-2]))\}")
 _APPOSITION = re.compile(
     r"\b(kaupun\w*|suku\w*|suvu\w*|heimo\w*|uskon\w*|laki\w*|lain|lakia|lais\w*|"
-    r"valtakun\w*|kansakun\w*|hahmo\w*) \{((?:CITY|FAMILY|TRIBE|RELIGION|LAW|PLAYER|NATION)-\d+)\}",
+    r"valtakun\w*|kansakun\w*|hahmo\w*|henkilö\w*) \{((?:CITY|FAMILY|TRIBE|RELIGION|LAW|PLAYER|NATION|CHARACTER(?:-SHORT)?)-\d+)\}",
     re.I)
 
 

@@ -335,11 +335,11 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_REQUIRES_X</zType>
-		<fi>Vaatii {0_num} {singular_0:{1_citizenSpecialistOrImprovement}:{1,2_citizenSpecialistOrImprovement}}</fi>
+		<fi>Vaatii {0_num} {singular_0:{1,1_citizenSpecialistOrImprovement}:{1,2_citizenSpecialistOrImprovement}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_REQUIRES_SPECIALISTCLASS</zType>
-		<fi>Vaatii {0_num} {singular_0:{1_specialistClass}:{1,2_specialistClass}}</fi>
+		<fi>Vaatii {0_num} {singular_0:{1,1_specialistClass}:{1,2_specialistClass}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_DISABLED_BY</zType>
@@ -1029,7 +1029,7 @@ Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavo
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_CAN_ACT_CONSUMES</zType>
-		<fi>Kuluttaa {lowercase:{0_yield}}</fi>
+		<fi>Kuluttaa {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_CAN_ACT_ROUT</zType>
@@ -1561,7 +1561,7 @@ Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavo
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_BUY_YIELD</zType>
-		<fi>Osta {0_amount} {lowercase:{1_yield}}, hinta {2_money}</fi>
+		<fi>Osta {0_amount} {lowercase:{1,2_yield}}, hinta {2_money}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_BUY_YIELD_KEY</zType>
@@ -1569,7 +1569,7 @@ Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavo
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_SELL_YIELD</zType>
-		<fi>Myy {0_amount} {lowercase:{1_yield}}, hinta {2_money}</fi>
+		<fi>Myy {0_amount} {lowercase:{1,2_yield}}, hinta {2_money}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_SELL_YIELD_KEY</zType>
@@ -1885,11 +1885,11 @@ Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavo
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_START_MISSION_CHARACTER_REQUIRES</zType>
-		<fi>Vaatii henkilön {0_character}: {1_subject}</fi>
+		<fi>Vaatii {0,1_character}: {1_subject}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_START_MISSION_CHARACTER_REQUIRES_NOT</zType>
-		<fi>Vaatii henkilön {0_character}: ei {1_subject}</fi>
+		<fi>Vaatii {0,1_character}: ei {1_subject}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_START_MISSION_IS_TARGET</zType>
@@ -2009,7 +2009,7 @@ Jos saavutat yhdeksän muuta tavoitetta, sinulle tarjotaan aina kansallista tavo
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_HEAL_AUTO_HEAL</zType>
-		<fi>Pidä hotkey(HOTKEY_CTRL) painettuna kytkeäksesi automaattisen parantumisen {true_0:pois:pälle}</fi>
+		<fi>Pidä hotkey(HOTKEY_CTRL) painettuna kytkeäksesi automaattisen parantumisen {true_0:pois:päälle}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_FORTIFY</zType>
@@ -2347,7 +2347,7 @@ Saa {0_amount} aikayksikössä {1_turnScale}, enintään {2_max} %. Enimmäistas
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_HARVEST_RESOURCE_AUTO_HARVEST_HOTKEY</zType>
-		<fi>Pidä hotkey(HOTKEY_CTRL) painettuna kytkeäksesi automaattisen sadonkorjuun {true_0:pois:pälle}</fi>
+		<fi>Pidä hotkey(HOTKEY_CTRL) painettuna kytkeäksesi automaattisen sadonkorjuun {true_0:pois:päälle}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_COLONIZE_TILE</zType>
@@ -2411,7 +2411,7 @@ Saa {0_amount} aikayksikössä {1_turnScale}, enintään {2_max} %. Enimmäistas
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_PROMOTE_ALREADY_HAS_GENERAL</zType>
-		<fi>(Saatu jo henkilöltä {0_character})</fi>
+		<fi>(Saatu jo {0,7_character})</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_PROMOTE_LEVEL</zType>
@@ -2487,7 +2487,7 @@ Saa {0_amount} aikayksikössä {1_turnScale}, enintään {2_max} %. Enimmäistas
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_LAUNCH_OFFENSIVE</zType>
-		<fi>Poistaa viereisten yksiköiden icon(COOLDOWN_ATTACK)hyökkäyksen odotusajan ja antaa kustakin {lowercase:{0_yield}}</fi>
+		<fi>Poistaa viereisten yksiköiden icon(COOLDOWN_ATTACK)hyökkäyksen odotusajan ja antaa kustakin {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_WIDGET_LAUNCH_OFFENSIVE_CONCEPT</zType>
@@ -2835,7 +2835,7 @@ Kun olet tutkinut teknologian {lowercase:link(TECH_ARISTOCRACY)} ja hovissasi on
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_GRAND_VIZIER</zType>
 		<fi>link(COUNCIL_GRAND_VIZIER) on erityisvirka, jolla on valtavasti valtaa kaupunkiesi hallinnossa. link(TRAIT_RISING_STAR) omaa virkaan tarvittavan poliittisen vallan, samoin jokainen riittävän link(TRAIT_POWER_HUNGRY) henkilö. Kun virassa on link(COUNCIL_GRAND_VIZIER), et voi itse hallita tuotantoa kaupungeissa, joissa ei ole {lowercase:link(CONCEPT_GOVERNOR,2)}. Virkaan kelpaavat henkilöt eivät myöskään luovu tällaisesta vallasta helposti. 
 		
-Toisaalta link(COUNCIL_GRAND_VIZIER) voi tuoda merkittäviä etuja hallinnoimilleen kaupungeille. Kuten käskynhaltijoillakin, edut perustuvat suurvisiirin {lowercase:link(CONCEPT_RATING,8)} ja ominaisuuksiin.
+Toisaalta link(COUNCIL_GRAND_VIZIER) voi tuoda merkittäviä etuja hallinnoimilleen kaupungeille. Kuten käskynhaltijoillakin, edut perustuvat suurvisiirin {lowercase:link(CONCEPT_RATING,16)} ja ominaisuuksiin.
 	 </fi>
 	</Entry>
 	<Entry>
@@ -2872,7 +2872,7 @@ Kaupungin {lowercase:link(CONCEPT_SPECIALIST,13)}, kuten {lowercase:link(SPECIAL
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_TRIBES</zType>
-		<fi>Kun olet ajanut paikalliset {lowercase:link(CONCEPT_TRIBE,13)} pois {lowercase:link(IMPROVEMENT_CITY_SITE,6)}, voit ottaa paikan haltuun sijoittamalla siihen yksikön. Tämä estää {lowercase:link(CONCEPT_TRIBE,1)} paluun ja muita kansakuntia perustamasta sinne kaupunkia.
+		<fi>Kun olet ajanut paikalliset {lowercase:link(CONCEPT_TRIBE,13)} pois {lowercase:link(IMPROVEMENT_CITY_SITE,7)}, voit ottaa paikan haltuun sijoittamalla siihen yksikön. Tämä estää {lowercase:link(CONCEPT_TRIBE,1)} paluun ja muita kansakuntia perustamasta sinne kaupunkia.
 
 link(CONCEPT_TRIBE,11) voivat harjoittaa rajoitettua diplomatiaa, mutta eivät yleensä toimi yhtä koordinoidusti kuin vastustavat kansakunnat. Heikon {lowercase:link(CONCEPT_TRIBE,1)} löytäminen ja sen {lowercase:link(IMPROVEMENT_CITY_SITE,12)} valtaaminen itsellesi on tärkeä askel kansakuntasi laajentamisessa.
 			
@@ -2900,7 +2900,7 @@ Voit ottaa kansakunnallesi {lowercase:link(CONCEPT_STATE_RELIGION,1)} ja ohjata 
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_LUXURIES</zType>
 		<fi>link(CONCEPT_LUXURY,11) ovat erityisresursseja, kuten {lowercase:link(RESOURCE_GEM)} tai {lowercase:link(RESOURCE_DYE)}, joita voi vaihtaa muiden {lowercase:link(CONCEPT_NATION,12)}, {lowercase:link(CONCEPT_TRIBE,12)} ja {lowercase:link(CONCEPT_FAMILY,12)} kanssa niiden suhtautumisen parantamiseksi. Tietyillä {lowercase:link(CONCEPT_FAMILY_CLASS,6)} on jopa omia suosittuja {lowercase:link(CONCEPT_LUXURY,13)}, joita ne erityisesti haluavat! Saadaksesi {lowercase:link(CONCEPT_LUXURY,1)} sinun on rakennettava resurssin kohdalle oikea {lowercase:link(CONCEPT_IMPROVEMENT)} ja lisättävä siihen {lowercase:link(CONCEPT_SPECIALIST)}.
 
-Voit lähettää {lowercase:link(CONCEPT_LUXURY,12)} haluamallesi kohteelle toimintopaneelin ylellisyystuotteiden hallintapainikkeella icon(LuxuryUp), kun kansakunta, {lowercase:link(CONCEPT_TRIBE)} tai {lowercase:link(CONCEPT_FAMILY)} on valittuna. Kaupungeille lähettäminen onnistuu kaupunkinäkymän vasemmasta alakulmasta. Lähettääksesi samaa {lowercase:link(CONCEPT_LUXURY,2)} usealle kohteelle tarvitset sille useita lähteitä.</fi>
+Voit lähettää {lowercase:link(CONCEPT_LUXURY,13)} haluamallesi kohteelle toimintopaneelin ylellisyystuotteiden hallintapainikkeella icon(LuxuryUp), kun kansakunta, {lowercase:link(CONCEPT_TRIBE)} tai {lowercase:link(CONCEPT_FAMILY)} on valittuna. Kaupungeille lähettäminen onnistuu kaupunkinäkymän vasemmasta alakulmasta. Lähettääksesi samaa {lowercase:link(CONCEPT_LUXURY,2)} usealle kohteelle tarvitset sille useita lähteitä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_TOOLTIPS</zType>
@@ -2938,7 +2938,7 @@ link(UNITTRAIT_SHIP,1) {lowercase:link(CONCEPT_ANCHORED)} kestää, kunnes sitä
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_SECOND_CITY</zType>
 		<fi>link(UNIT_SETTLER,11) ovat avain {lowercase:link(CONCEPT_NATION,1)} laajentamiseen, sillä vain ne voivat perustaa uusia kaupunkeja. Siirrä {lowercase:link(UNIT_SETTLER)} {lowercase:link(CONCEPT_CITY_SITE,8)} perustaaksesi uuden kaupungin.
 
-Voit ottaa {lowercase:link(CONCEPT_CITY_SITE,12)} haltuun ennen kuin lähetät {lowercase:link(UNIT_SETTLER,1)} asuttamaan ne. Sijoita mikä tahansa yksikkö {lowercase:link(CONCEPT_CITY_SITE,1)} ruutuun ottaaksesi paikan omaksesi ja estääksesi vieraita {lowercase:link(UNIT_SETTLER,13)} perustamasta sinne kaupunkia.
+Voit ottaa {lowercase:link(CONCEPT_CITY_SITE,11)} haltuun ennen kuin lähetät {lowercase:link(UNIT_SETTLER,1)} asuttamaan ne. Sijoita mikä tahansa yksikkö {lowercase:link(CONCEPT_CITY_SITE,1)} ruutuun ottaaksesi paikan omaksesi ja estääksesi vieraita {lowercase:link(UNIT_SETTLER,13)} perustamasta sinne kaupunkia.
 
 Kun perustat kaupungin, sinun on valittava, mille {lowercase:link(CONCEPT_FAMILY,8)} annat sen. Tämä {lowercase:link(CONCEPT_FAMILY)} antaa kaupungille huomattavia bonuksia. Kun olet antanut kaupungin kolmannelle eri {lowercase:link(CONCEPT_FAMILY,8)}, et voi enää käyttää kansakuntasi neljättä {lowercase:link(CONCEPT_FAMILY,2)}. Harkitse siis tarkkaan, mitä bonuksia haluat ja mistä {lowercase:link(CONCEPT_FAMILY,4)} voit luopua.</fi>
 	</Entry>
@@ -3048,7 +3048,7 @@ Laivat eivät voi pysähtyä kanavaan. Niiden on aloitettava ja päätettävä l
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTOR</zType>
-		<fi>link(CONCEPT_COURTIER,11) voivat opettaa vähintään int(TUTORS_AGE) vuoden ikäisiä {lowercase:link(CONCEPT_ROYAL,14)} lapsia.</fi>
+		<fi>link(CONCEPT_COURTIER,11) voivat opettaa vähintään int(TUTORS_AGE) vuoden ikäisiä {lowercase:link(CONCEPT_ROYAL,13)} lapsia.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_UNDO</zType>
@@ -3139,7 +3139,7 @@ Suoraan kaupunkipaikkaan sijoitettu yksikkö estää muita {lowercase:link(CONCE
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CITY</zType>
-		<fi>link(UNIT_SETTLER,11) perustavat kaupunkeja {lowercase:link(CONCEPT_CITY_SITE,16)}. link(CONCEPT_NATION) koostuu kaupungeistaan, joista kukin saa tuotoksia ja muita etuja {lowercase:link(CONCEPT_PROJECT,14)} sekä {lowercase:link(CONCEPT_IMPROVEMENT,14)}, joita {lowercase:link(UNIT_WORKER,11)} rakentavat. Perustettu tai vallattu kaupunki osoitetaan {lowercase:link(CONCEPT_FAMILY,8)}, mikä vaikuttaa kaupungin saamiin bonuksiin. Kaupunkeihin vaikuttavat myös esimerkiksi niitä hallitsevan {lowercase:link(CONCEPT_NATION,1)} voimassa olevat lait, kaupungissa harjoitetut {lowercase:link(CONCEPT_RELIGION,11)}, kaupungin {lowercase:link(YIELD_HAPPINESS,1)} taso sekä sen mahdollisen {lowercase:link(CONCEPT_GOVERNOR,1)} piirteet ja ominaisuudet.</fi>
+		<fi>link(UNIT_SETTLER,11) perustavat kaupunkeja {lowercase:link(CONCEPT_CITY_SITE,16)}. link(CONCEPT_NATION) koostuu kaupungeistaan, joista kukin saa tuotoksia ja muita etuja {lowercase:link(CONCEPT_PROJECT,15)} sekä {lowercase:link(CONCEPT_IMPROVEMENT,15)}, joita {lowercase:link(UNIT_WORKER,11)} rakentavat. Perustettu tai vallattu kaupunki osoitetaan {lowercase:link(CONCEPT_FAMILY,8)}, mikä vaikuttaa kaupungin saamiin bonuksiin. Kaupunkeihin vaikuttavat myös esimerkiksi niitä hallitsevan {lowercase:link(CONCEPT_NATION,1)} voimassa olevat lait, kaupungissa harjoitetut {lowercase:link(CONCEPT_RELIGION,11)}, kaupungin {lowercase:link(YIELD_HAPPINESS,1)} taso sekä sen mahdollisen {lowercase:link(CONCEPT_GOVERNOR,1)} piirteet ja ominaisuudet.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CLEAR</zType>
@@ -3174,7 +3174,7 @@ Kun pelin lisäasetuksista valitaan ”Näytä tulevat täysosumat”, tulevan t
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_HURRY</zType>
-		<fi>Voit kiirehtiä tuotantoa kaupungissa, jonka {YIELD_CULTURE}{lowercase:link(YIELD_CULTURE)} on vähintään tasolla {lowercase:link(CULTURE_DEVELOPING)}. Tämä kuluttaa tuotoksia ja lisää kaupungin {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,2)}. Kaikki kaupungit voivat kiirehtiä tuotantoa {YIELD_CIVICS}{lowercase:link(YIELD_CIVICS,6)}, ja muita kiirehtimistapoja voi avata laeilla tai {lowercase:link(CONCEPT_ARCHETYPE,14)}. Tuotettava kohde valmistuu seuraavalla vuorolla.</fi>
+		<fi>Voit kiirehtiä tuotantoa kaupungissa, jonka {YIELD_CULTURE}{lowercase:link(YIELD_CULTURE)} on vähintään tasolla {lowercase:link(CULTURE_DEVELOPING)}. Tämä kuluttaa tuotoksia ja lisää kaupungin {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,2)}. Kaikki kaupungit voivat kiirehtiä tuotantoa {YIELD_CIVICS}{lowercase:link(YIELD_CIVICS,6)}, ja muita kiirehtimistapoja voi avata laeilla tai {lowercase:link(CONCEPT_ARCHETYPE,17)}. Tuotettava kohde valmistuu seuraavalla vuorolla.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_DISTANCE_MODIFIER</zType>
@@ -3356,7 +3356,7 @@ Hyökkääjä ei kärsi vastahyökkäyksen aiheuttamaa vahinkoa sivustahyökkäy
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_HELP_TRIBE</zType>
-		<fi>Heimot hallitsevat useimpia kartan {lowercase:link(CONCEPT_CITY_SITE,14)}, joille voi perustaa uusia kaupunkeja. Nämä heimot link(TRIBE_BARBARIANS,2) lukuun ottamatta voivat solmia avioliittoja hahmojesi kanssa, kääntyä toiseen {lowercase:link(CONCEPT_RELIGION,5)} ja harjoittaa diplomatiaa {lowercase:link(CONCEPT_NATION,12)} kanssa. Tämä voi johtaa {lowercase:link(CONCEPT_PEACE_TRIBE,5)} tai {lowercase:link(CONCEPT_ALLIANCE_TRIBE,5)}.</fi>
+		<fi>Heimot hallitsevat useimpia kartan {lowercase:link(CONCEPT_CITY_SITE,13)}, joille voi perustaa uusia kaupunkeja. Nämä heimot link(TRIBE_BARBARIANS,2) lukuun ottamatta voivat solmia avioliittoja hahmojesi kanssa, kääntyä toiseen {lowercase:link(CONCEPT_RELIGION,5)} ja harjoittaa diplomatiaa {lowercase:link(CONCEPT_NATION,12)} kanssa. Tämä voi johtaa {lowercase:link(CONCEPT_PEACE_TRIBE,5)} tai {lowercase:link(CONCEPT_ALLIANCE_TRIBE,5)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_GENERAL</zType>
@@ -3416,7 +3416,7 @@ Hyökkääjä ei kärsi vastahyökkäyksen aiheuttamaa vahinkoa sivustahyökkäy
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_SPREAD_RELIGION</zType>
-		<fi>Jokaisella {lowercase:link(CONCEPT_WORLD_RELIGION,6)} on kullakin vuorolla tietty prosentuaalinen mahdollisuus levitä satunnaiseen kaupunkiin tai heimon asuinpaikkaan. link(CONCEPT_THEOLOGY,11) voivat muuttaa tätä mahdollisuutta. link(CONCEPT_RELIGION) leviää todennäköisemmin lähellä {lowercase:link(CONCEPT_HOLY_CITY,2)} oleviin kaupunkeihin ja heimojen asuinpaikkoihin ja epätodennäköisemmin, jos niissä on jo {lowercase:link(CONCEPT_RELIGION,13)}. link(CONCEPT_WORLD_RELIGION,13) voi levittää myös {lowercase:link(CONCEPT_DISCIPLE,14)}, ja {lowercase:link(CONCEPT_PAGAN_RELIGION,13)} levitetään {lowercase:link(CONCEPT_SHRINE,14)}.</fi>
+		<fi>Jokaisella {lowercase:link(CONCEPT_WORLD_RELIGION,6)} on kullakin vuorolla tietty prosentuaalinen mahdollisuus levitä satunnaiseen kaupunkiin tai heimon asuinpaikkaan. link(CONCEPT_THEOLOGY,11) voivat muuttaa tätä mahdollisuutta. link(CONCEPT_RELIGION) leviää todennäköisemmin lähellä {lowercase:link(CONCEPT_HOLY_CITY,2)} oleviin kaupunkeihin ja heimojen asuinpaikkoihin ja epätodennäköisemmin, jos niissä on jo {lowercase:link(CONCEPT_RELIGION,13)}. link(CONCEPT_WORLD_RELIGION,13) voi levittää myös {lowercase:link(CONCEPT_DISCIPLE,17)}, ja {lowercase:link(CONCEPT_PAGAN_RELIGION,13)} levitetään {lowercase:link(CONCEPT_SHRINE,17)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_SPOUSE</zType>
@@ -3497,7 +3497,7 @@ Hyökkääjä ei kärsi vastahyökkäyksen aiheuttamaa vahinkoa sivustahyökkäy
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_LEGITIMACY</zType>
-		<fi>Legitimiteettiä saa saavuttamalla {lowercase:link(CONCEPT_AMBITION,13)} ja hankkimalla parempia {lowercase:link(CONCEPT_COGNOMEN,13)}, kuten link(COGNOMEN_GREAT). Aiemmista johtajien {lowercase:link(CONCEPT_COGNOMEN,14)} saatu legitimiteetti vähenee aina uuden johtajan noustessa valtaan.
+		<fi>Legitimiteettiä saa saavuttamalla {lowercase:link(CONCEPT_AMBITION,13)} ja hankkimalla parempia {lowercase:link(CONCEPT_COGNOMEN,13)}, kuten link(COGNOMEN_GREAT). Aiemmista johtajien {lowercase:link(CONCEPT_COGNOMEN,15)} saatu legitimiteetti vähenee aina uuden johtajan noustessa valtaan.
 		
 Korkeampi legitimiteetti parantaa {lowercase:link(CONCEPT_OPINION_FAMILY,2)} ja tuottaa enemmän {lowercase:link(YIELD_ORDERS,13)} vuoroa kohti.</fi>
 	</Entry>
@@ -3539,7 +3539,7 @@ Korkeampi legitimiteetti parantaa {lowercase:link(CONCEPT_OPINION_FAMILY,2)} ja 
 
 {bullet}Haty – Tarkoittaa hahmoa link(CHARACTER_HATSHEPSUT), joka on link(NATION_EGYPT,1) ensimmäinen johtaja.
 
-{bullet}ICS – Infinite City Sleaze: kaupunkien rakentaminen mahdollisimman tiheään, jotta resursseja saadaan mahdollisimman paljon mahdollisimman vähällä kehityksellä. Ongelma toistuu strategiapeleissä; Old World ratkaisee sen ennalta määrätyillä {lowercase:link(CONCEPT_CITY_SITE,14)}.
+{bullet}ICS – Infinite City Sleaze: kaupunkien rakentaminen mahdollisimman tiheään, jotta resursseja saadaan mahdollisimman paljon mahdollisimman vähällä kehityksellä. Ongelma toistuu strategiapeleissä; Old World ratkaisee sen ennalta määrätyillä {lowercase:link(CONCEPT_CITY_SITE,17)}.
 
 {bullet}Main – Main Branch: pelin julkinen julkaisuversio. Mohawk päivittää päähaaran vasta sen jälkeen, kun päivitykset on testattu testihaarassa.
 
@@ -3592,7 +3592,7 @@ Ylellisyystuotteita saadaan seuraavista resursseista:</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_MERCENARY</zType>
-		<fi>link(NATION_CARTHAGE) ja kansakunnat, joiden johtaja on {lowercase:link(TRAIT_ORATOR_ARCHETYPE)}, voivat palkata heimojen palkkasoturiyksiköitä {lowercase:link(CONCEPT_TRIBE,14)}. Hinta riippuu yksikön icon(ATTACKDEFENSE)voimasta, sen heimon {lowercase:link(CONCEPT_OPINION_TRIBE,4)} sinusta ja tähän mennessä värvättyjen palkkasoturien määrästä. Muita palkkasotureita voi palkata tapahtumista.
+		<fi>link(NATION_CARTHAGE) ja kansakunnat, joiden johtaja on {lowercase:link(TRAIT_ORATOR_ARCHETYPE)}, voivat palkata heimojen palkkasoturiyksiköitä {lowercase:link(CONCEPT_TRIBE,18)}. Hinta riippuu yksikön icon(ATTACKDEFENSE)voimasta, sen heimon {lowercase:link(CONCEPT_OPINION_TRIBE,4)} sinusta ja tähän mennessä värvättyjen palkkasoturien määrästä. Muita palkkasotureita voi palkata tapahtumista.
 		
 Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % suuremmat, eivätkä he kuulu mihinkään {lowercase:link(CONCEPT_FAMILY,5)}.</fi>
 	</Entry>
@@ -3646,7 +3646,7 @@ Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % su
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_NEXT_DEVELOP</zType>
-		<fi>Kehittyy rakennelmaksi {lowercase:{0,1_improvement}} {1_turns} {2_turnScale} kuluttua</fi>
+		<fi>Kehittyy rakennelmaksi {lowercase:{0_improvement}} {1_turns} {2_turnScale} kuluttua</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_NEXT_UNIT</zType>
@@ -3658,7 +3658,7 @@ Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % su
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_ONE_CITY_CHALLENGE</zType>
-		<fi>Yhden kaupungin haasteessa (OCC) ihmispelaajilla voi olla vain yksi kaupunki, heidän {lowercase:link(CONCEPT_CAPITAL)}. He eivät voi rakentaa {lowercase:link(UNIT_SETTLER,13)}, perustaa useampia kaupunkeja tai vallata kaupunkeja muilta {lowercase:link(CONCEPT_NATION,14)}. Ihmispelaajien valtaamat kaupungit tuhotaan automaattisesti. Voit pelata haastetta valitsemalla ”Yhden kaupungin haaste” uuden pelin lisäasetuksista.</fi>
+		<fi>Yhden kaupungin haasteessa (OCC) ihmispelaajilla voi olla vain yksi kaupunki, heidän {lowercase:link(CONCEPT_CAPITAL)}. He eivät voi rakentaa {lowercase:link(UNIT_SETTLER,13)}, perustaa useampia kaupunkeja tai vallata kaupunkeja muilta {lowercase:link(CONCEPT_NATION,18)}. Ihmispelaajien valtaamat kaupungit tuhotaan automaattisesti. Voit pelata haastetta valitsemalla ”Yhden kaupungin haaste” uuden pelin lisäasetuksista.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OPINION_FAMILY</zType>
@@ -3666,7 +3666,7 @@ Palkkasoturien kulutuskustannukset ovat int(CONSUMPTION_MERCENARY_MODIFIER) % su
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OPINION_CHARACTER</zType>
-		<fi>Henkilön mielipide vaikuttaa perillisiltä, puolisoilta, {lowercase:link(CONCEPT_AGENT,14)} ja {lowercase:link(CONCEPT_COURTIER,14)} saataviin suoriin tuotoksiin, tehtävien hintaan, taistelutehokkuuteen {lowercase:link(CONCEPT_GENERAL,9)} sekä kaupunkien {lowercase:link(YIELD_DISCONTENT,5)}, kun henkilö toimii {lowercase:link(CONCEPT_GOVERNOR,9)}. Myös {lowercase:link(CONCEPT_FAMILY,12)}, {lowercase:link(CONCEPT_RELIGION,12)}, {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} johtajien mielipiteet vaikuttavat näiden tahojen yleiseen mielipiteeseen sinusta. Puolison mielipide vaikuttaa myös suhteellisesti mahdollisuuteen saada hänen kanssaan lapsi.</fi>
+		<fi>Henkilön mielipide vaikuttaa perillisiltä, puolisoilta, {lowercase:link(CONCEPT_AGENT,18)} ja {lowercase:link(CONCEPT_COURTIER,18)} saataviin suoriin tuotoksiin, tehtävien hintaan, taistelutehokkuuteen {lowercase:link(CONCEPT_GENERAL,9)} sekä kaupunkien {lowercase:link(YIELD_DISCONTENT,5)}, kun henkilö toimii {lowercase:link(CONCEPT_GOVERNOR,9)}. Myös {lowercase:link(CONCEPT_FAMILY,12)}, {lowercase:link(CONCEPT_RELIGION,12)}, {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} johtajien mielipiteet vaikuttavat näiden tahojen yleiseen mielipiteeseen sinusta. Puolison mielipide vaikuttaa myös suhteellisesti mahdollisuuteen saada hänen kanssaan lapsi.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OPINION_PLAYER</zType>
@@ -3680,7 +3680,7 @@ Lisäksi uskonnon mielipide vaikuttaa {YIELD_DISCONTENT}{lowercase:link(YIELD_DI
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OPINION_TRIBE</zType>
-		<fi>link(CONCEPT_TRIBE,1) mielipide vaikuttaa diplomaattisten tehtävien, kuten {lowercase:link(CONCEPT_ALLIANCE_TRIBE,1)}, {lowercase:link(DIPLOMACY_PEACE,1)} ja {lowercase:link(DIPLOMACY_TRUCE,1)}, onnistumismahdollisuuksiin sekä siihen, kuinka todennäköisesti {lowercase:link(CONCEPT_TRIBE)} julistaa sinulle {lowercase:link(DIPLOMACY_WAR,1)} tai lähettää link(TRIBE_RAIDERS,2) maillesi. link(CONCEPT_TRIBE,1) mielipide vaikuttaa myös siihen, kuinka paljon maksaa palkata heimon jäseniä {lowercase:link(CONCEPT_MERCENARY,15)} ja perustaa kaupunkeja sen asuinpaikoille.</fi>
+		<fi>link(CONCEPT_TRIBE,1) mielipide vaikuttaa diplomaattisten tehtävien, kuten {lowercase:link(CONCEPT_ALLIANCE_TRIBE,1)}, {lowercase:link(DIPLOMACY_PEACE,1)} ja {lowercase:link(DIPLOMACY_TRUCE,1)}, onnistumismahdollisuuksiin sekä siihen, kuinka todennäköisesti {lowercase:link(CONCEPT_TRIBE)} julistaa sinulle {lowercase:link(DIPLOMACY_WAR,1)} tai lähettää link(TRIBE_RAIDERS,2) maillesi. link(CONCEPT_TRIBE,1) mielipide vaikuttaa myös siihen, kuinka paljon maksaa palkata heimon jäseniä {lowercase:link(CONCEPT_MERCENARY,21)} ja perustaa kaupunkeja sen asuinpaikoille.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_OVERFLOW</zType>
@@ -3735,11 +3735,11 @@ Yksiköt voivat myös tilapäisesti periä ylennyksiä {lowercase:link(CONCEPT_G
 		<zType>TEXT_HELPTEXT_LINK_HELP_RANGE</zType>
 		<fi>Kaukotaisteluyksiköt voivat hyökätä kauempana oleviin yksiköihin kantamansa rajoissa. link(HEIGHT_HILL,6) oleminen lisää kantamaa yhdellä, ellei kohdekin ole {lowercase:link(HEIGHT_HILL,6)}. Myös {lowercase:link(PROMOTION_MARKSMAN)}-ylennys lisää kantamaa, samoin {lowercase:link(PROJECT_TOWERS)} kaupungissa oleville kaukotaisteluyksiköille.
 			
-Joillakin kaukotaisteluyksiköillä, kuten {lowercase:link(UNIT_ONAGER,19)}, on myös vähimmäiskantama. Toisilla, kuten {lowercase:link(UNIT_CROSSBOWMAN,19)}, on kiinteä yhden ruudun kantama, jota ei voi kasvattaa.</fi>
+Joillakin kaukotaisteluyksiköillä, kuten {lowercase:link(UNIT_ONAGER,17)}, on myös vähimmäiskantama. Toisilla, kuten {lowercase:link(UNIT_CROSSBOWMAN,17)}, on kiinteä yhden ruudun kantama, jota ei voi kasvattaa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RATING</zType>
-		<fi>Hahmoilla on neljä ominaisuutta, joiden arvot perustuvat usein {lowercase:link(CONCEPT_ARCHETYPE,5)} ja {lowercase:link(CONCEPT_TRAIT,15)}: link(RATING_WISDOM), {lowercase:link(RATING_CHARISMA)}, {lowercase:link(RATING_COURAGE)} ja {lowercase:link(RATING_DISCIPLINE)}.
+		<fi>Hahmoilla on neljä ominaisuutta, joiden arvot perustuvat usein {lowercase:link(CONCEPT_ARCHETYPE,5)} ja {lowercase:link(CONCEPT_TRAIT,16)}: link(RATING_WISDOM), {lowercase:link(RATING_CHARISMA)}, {lowercase:link(RATING_COURAGE)} ja {lowercase:link(RATING_DISCIPLINE)}.
 
 Johtajasi, jokaisen hänen {lowercase:link(CONCEPT_SPOUSE,1)}, läheisten perillisten ja {lowercase:link(CONCEPT_COURTIER,12)} ominaisuudet lisäävät kaikki kansakunnan tuotoksia. Esimerkiksi kaikkien näiden hahmojen {lowercase:link(RATING_WISDOM)} vaikuttaa suoraan kansakuntasi {lowercase:link(YIELD_SCIENCE,5)}. 
 
@@ -3753,7 +3753,7 @@ Hahmon ominaisuudet voivat lisäksi vaikuttaa kansakunnan tuotoksiin ja suhteisi
 		<zType>TEXT_HELPTEXT_LINK_HELP_RELIGION</zType>
 		<fi>Uskontoja on kahdenlaisia: maailmanuskontoja ja pakanauskontoja. link(CONCEPT_WORLD_RELIGION,11), kuten link(RELIGION_JUDAISM), perustaa ensimmäinen {lowercase:link(CONCEPT_NATION)}, joka täyttää niiden erityisvaatimukset. link(CONCEPT_PAGAN_RELIGION,11) perustetaan rakentamalla kansakunnan ensimmäinen {lowercase:link(CONCEPT_SHRINE)}.
 		
-Kaikki uskonnot tuottavat {YIELD_CULTURE}{lowercase:link(YIELD_CULTURE,2)} ja vaikuttavat {YIELD_HAPPINESS}{lowercase:link(YIELD_HAPPINESS,5)} {lowercase:link(CONCEPT_OPINION_RELIGION,1)} mukaan. Uskonnoista voi myös tehdä {lowercase:link(CONCEPT_STATE_RELIGION,12)} lisäetujen saamiseksi; {lowercase:link(CONCEPT_PAGAN_RELIGION)} vaatii lain {lowercase:link(LAW_DIVINE_RULE)} tullakseen {lowercase:link(CONCEPT_STATE_RELIGION,10)}. link(CONCEPT_WORLD_RELIGION,13) voi kehittää edelleen {lowercase:link(CONCEPT_THEOLOGY,14)}.</fi>
+Kaikki uskonnot tuottavat {YIELD_CULTURE}{lowercase:link(YIELD_CULTURE,2)} ja vaikuttavat {YIELD_HAPPINESS}{lowercase:link(YIELD_HAPPINESS,5)} {lowercase:link(CONCEPT_OPINION_RELIGION,1)} mukaan. Uskonnoista voi myös tehdä {lowercase:link(CONCEPT_STATE_RELIGION,13)} lisäetujen saamiseksi; {lowercase:link(CONCEPT_PAGAN_RELIGION)} vaatii lain {lowercase:link(LAW_DIVINE_RULE)} tullakseen {lowercase:link(CONCEPT_STATE_RELIGION,10)}. link(CONCEPT_WORLD_RELIGION,13) voi kehittää edelleen {lowercase:link(CONCEPT_THEOLOGY,17)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_RETREAT</zType>
@@ -3835,7 +3835,7 @@ link(CONCEPT_IDLE,11) opetuslapset tuottavat hieman tuotoksia ollessaan {lowerca
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_STRENGTH</zType>
-		<fi>Myönteinen hahmon piirre, joita hahmolla voi tavallisesti olla enintään int(MAX_STRENGTHS).</fi>
+		<fi>Myönteinen hahmon piirre, jota hahmolla voi tavallisesti olla enintään int(MAX_STRENGTHS).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_SUCCESSION</zType>
@@ -3883,7 +3883,7 @@ link(CONCEPT_IDLE,11) opetuslapset tuottavat hieman tuotoksia ollessaan {lowerca
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_THEOLOGY</zType>
-		<fi>Teologian perustaminen antaa {lowercase:link(CONCEPT_WORLD_RELIGION,8)} lisäbonuksia. link(CONCEPT_PAGAN_RELIGION,19) ei voi olla teologioita. Teologiat perustetaan {lowercase:link(CONCEPT_DISCIPLE,14)}, ja {lowercase:link(CONCEPT_RELIGION,1)} on oltava kansakuntasi {lowercase:link(CONCEPT_STATE_RELIGION)}. Teologian vaikutukset ovat maailmanlaajuisia ja voimassa kaikille kyseistä uskontoa tunnustaville {lowercase:link(CONCEPT_NATION,19)}.</fi>
+		<fi>Teologian perustaminen antaa {lowercase:link(CONCEPT_WORLD_RELIGION,8)} lisäbonuksia. link(CONCEPT_PAGAN_RELIGION,17) ei voi olla teologioita. Teologiat perustetaan {lowercase:link(CONCEPT_DISCIPLE,17)}, ja {lowercase:link(CONCEPT_RELIGION,1)} on oltava kansakuntasi {lowercase:link(CONCEPT_STATE_RELIGION)}. Teologian vaikutukset ovat maailmanlaajuisia ja voimassa kaikille kyseistä uskontoa tunnustaville {lowercase:link(CONCEPT_NATION,19)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TRADE_OUTPOST</zType>
@@ -4001,7 +4001,7 @@ Kauppaverkostosi vieraat kaupungit, mikä edellyttää {lowercase:link(CONCEPT_P
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_VEGETATION_CLEARED</zType>
-		<fi>Syntyy raivaamalla kasvillisuus {lowercase:{0_vegetation}}</fi>
+		<fi>Syntyy raivaamalla kasvillisuuden {lowercase:{0_vegetation}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_VEGETATION_GROWS</zType>
@@ -4055,7 +4055,7 @@ Jotkin rakennelmat, kuten {lowercase:link(IMPROVEMENT_HAMLET,11)} ja pyhäköt, 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_WEAKNESS</zType>
-		<fi>Kielteinen hahmon piirre, joita hahmolla voi tavallisesti olla enintään int(MAX_WEAKNESSES).</fi>
+		<fi>Kielteinen hahmon piirre, jota hahmolla voi tavallisesti olla enintään int(MAX_WEAKNESSES).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_WONDER</zType>
@@ -4065,11 +4065,11 @@ Kaikki ihmeet eivät ole saatavilla jokaisessa pelissä, vaan saatavilla olevat 
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_WORLD_RELIGION</zType>
-		<fi>Maailmanuskonnot (link(RELIGION_JUDAISM), link(RELIGION_ZOROASTRIANISM), link(RELIGION_CHRISTIANITY), link(RELIGION_MANICHAEISM) ja link(RELIGION_BUDDHISM)) perustetaan, kun {lowercase:link(CONCEPT_NATION)} täyttää kunkin uskonnon erityiset edellytykset. Kyseisen uskonnon kaupungit voivat sitten tuottaa {lowercase:link(CONCEPT_DISCIPLE,13)}, jotka voivat levittää uskontoa muihin {lowercase:link(CONCEPT_SETTLEMENT,15)}. Nämä {lowercase:link(CONCEPT_DISCIPLE,11)} voivat myös rakentaa oman {lowercase:link(CONCEPT_RELIGION,1)} {lowercase:link(IMPROVEMENTCLASS_MONASTERY,13)}, {lowercase:link(IMPROVEMENTCLASS_TEMPLE,13)}, {lowercase:link(IMPROVEMENTCLASS_CATHEDRAL,13)} ja {lowercase:link(IMPROVEMENTCLASS_HOLY_SITE,13)}. Lopuksi {lowercase:link(CONCEPT_DISCIPLE,11)} voivat perustaa maailmanuskonnoille {lowercase:link(CONCEPT_THEOLOGY,1)}.</fi>
+		<fi>Maailmanuskonnot (link(RELIGION_JUDAISM), link(RELIGION_ZOROASTRIANISM), link(RELIGION_CHRISTIANITY), link(RELIGION_MANICHAEISM) ja link(RELIGION_BUDDHISM)) perustetaan, kun {lowercase:link(CONCEPT_NATION)} täyttää kunkin uskonnon erityiset edellytykset. Kyseisen uskonnon kaupungit voivat sitten tuottaa {lowercase:link(CONCEPT_DISCIPLE,13)}, jotka voivat levittää uskontoa muihin {lowercase:link(CONCEPT_SETTLEMENT,16)}. Nämä {lowercase:link(CONCEPT_DISCIPLE,11)} voivat myös rakentaa oman {lowercase:link(CONCEPT_RELIGION,1)} {lowercase:link(IMPROVEMENTCLASS_MONASTERY,13)}, {lowercase:link(IMPROVEMENTCLASS_TEMPLE,13)}, {lowercase:link(IMPROVEMENTCLASS_CATHEDRAL,13)} ja {lowercase:link(IMPROVEMENTCLASS_HOLY_SITE,13)}. Lopuksi {lowercase:link(CONCEPT_DISCIPLE,11)} voivat perustaa maailmanuskonnoille {lowercase:link(CONCEPT_THEOLOGY,1)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_XP</zType>
-		<fi>Yksiköt ja hahmot voivat ansaita kokemusta (XP), joka johtaa yksiköiden {lowercase:link(CONCEPT_PROMOTION,15)} sekä hahmojen parempiin {lowercase:link(CONCEPT_TRAIT,15)} ja {lowercase:link(CONCEPT_RATING,15)}.
+		<fi>Yksiköt ja hahmot voivat ansaita kokemusta (XP), joka johtaa yksiköiden {lowercase:link(CONCEPT_PROMOTION,16)} sekä hahmojen parempiin {lowercase:link(CONCEPT_TRAIT,16)} ja {lowercase:link(CONCEPT_RATING,16)}.
 		
 Yksiköt ansaitsevat kokemusta taistelussa tai ollessaan tietyissä {lowercase:link(CONCEPT_IMPROVEMENT,14)}. link(UNITTRAIT_MELEE)-yksiköt ansaitsevat kokemusta {lowercase:link(IMPROVEMENT_BARRACKS,3)} ja {lowercase:link(UNITTRAIT_RANGED)}-yksiköt {lowercase:link(IMPROVEMENT_RANGE,6)}.
 
@@ -4353,7 +4353,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_CAPITAL</zType>
-		<fi>Pelaajan ensimmäisenä perustama kaupunki on hänen pääkaupunkinsa. Pääkaupunki on kansakunnan {lowercase:link(CONCEPT_TRADE_NETWORK,1)} keskus, ja tietyt bonukset, kuten lain {lowercase:link(LAW_CENTRALIZATION)} antama {lowercase:link(YIELD_SCIENCE,1)} lisä ja Aksumin rahanlyöntiprojektit, koskevat vain pääkaupunkia. Myös {lowercase:link(CONCEPT_BONUS_CARD,14)} saadut yksiköt ilmestyvät pääkaupunkiin.</fi>
+		<fi>Pelaajan ensimmäisenä perustama kaupunki on hänen pääkaupunkinsa. Pääkaupunki on kansakunnan {lowercase:link(CONCEPT_TRADE_NETWORK,1)} keskus, ja tietyt bonukset, kuten lain {lowercase:link(LAW_CENTRALIZATION)} antama {lowercase:link(YIELD_SCIENCE,1)} lisä ja Aksumin rahanlyöntiprojektit, koskevat vain pääkaupunkia. Myös {lowercase:link(CONCEPT_BONUS_CARD,15)} saadut yksiköt ilmestyvät pääkaupunkiin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_CITY_CAPITAL_EFFECT</zType>
@@ -4461,7 +4461,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENTCLASS_CONTIGUOUS</zType>
-		<fi>Kaikkien luokan {lowercase:{0,2_improvementClass}} rakennelmien on oltava yhtenäinen alue</fi>
+		<fi>Kaikkien luokan {lowercase:{0_improvementClass}} rakennelmien on oltava yhtenäinen alue</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENTCLASS_ADJACENCY_VALID</zType>
@@ -4605,7 +4605,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_YIELD_FROM_ADJACENT_WONDER</zType>
-		<fi>{0_yield}: tuotos viereisistä {lowercase:link(CONCEPT_WONDER,14)}</fi>
+		<fi>{0_yield}: tuotos viereisistä {lowercase:link(CONCEPT_WONDER,15)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_YIELD_FROM_ADJACENT_RESOURCE</zType>
@@ -4797,7 +4797,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_UNIT_TYPE_POPULATION_COST</zType>
-		<fi>Maksaa {0_value} {singular_0:{1_citizenLink}:{1,2_citizenLink}}</fi>
+		<fi>Maksaa {0_value} {singular_0:{1,1_citizenLink}:{1,2_citizenLink}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_UNIT_TYPE_PRODUCTION</zType>
@@ -5153,7 +5153,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_UNIT_HELP_PILLAGE</zType>
-		<fi>Voi suorittaa toiminnon {lowercase:link(CONCEPT_PILLAGE)} kohteisiin {lowercase:link(CONCEPT_IMPROVEMENT,11)}</fi>
+		<fi>Voi suorittaa toiminnon {lowercase:link(CONCEPT_PILLAGE)} kohteisiin {lowercase:link(CONCEPT_IMPROVEMENT,16)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_UNIT_HELP_HEAL_PILLAGE</zType>
@@ -5369,7 +5369,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_CLASS_COST</zType>
-		<fi>{0_value} % tavarakustannus rakennelmaluokalle {lowercase:{1,2_improvementClass}}</fi>
+		<fi>{0_value} % tavarakustannus rakennelmaluokalle {lowercase:{1_improvementClass}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_ADJACENT_COST</zType>
@@ -5473,11 +5473,11 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_UNIT_COST_MODIFIER</zType>
-		<fi>{0_value} yksikön {lowercase:{1,2_unit}} tavarakustannus</fi>
+		<fi>{0_value} yksikön {lowercase:{1_unit}} tavarakustannus</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_UNIT_TRAIN_MODIFIER</zType>
-		<fi>{0_value} yksikön {lowercase:{1,2_unit}} tuotantoaika</fi>
+		<fi>{0_value} yksikön {lowercase:{1_unit}} tuotantoaika</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_UNIT_TRAIT_XP</zType>
@@ -5513,7 +5513,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_VOID_TECH_PREREQ_IMPROVEMENTCLASS</zType>
-		<fi>Voi rakentaa luokan {0,2_improvementclass} rakennelmia ilman teknologiaa {lowercase:{1_tech}}</fi>
+		<fi>Voi rakentaa luokan {0_improvementclass} rakennelmia ilman teknologiaa {lowercase:{1_tech}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_URBAN_TERRAIN_VALID</zType>
@@ -5565,15 +5565,15 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_TERRAIN_IMPROVEMENT_VALID</zType>
-		<fi>Voi rakentaa rakennelman {lowercase:{1,2_improvement}} maastoon {lowercase:{0_terrain}}</fi>
+		<fi>Voi rakentaa rakennelman {lowercase:{1_improvement}} maastoon {lowercase:{0_terrain}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_HEIGHT_IMPROVEMENT_VALID</zType>
-		<fi>Voi rakentaa rakennelman {lowercase:{1,2_improvement}} korkeuteen {0_height}</fi>
+		<fi>Voi rakentaa rakennelman {lowercase:{1_improvement}} korkeuteen {0_height}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_DISABLED_IMPROVEMENTS</zType>
-		<fi>{0,2_list} poistettu käytöstä</fi>
+		<fi>{0,11_list} poistettu käytöstä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_CITY_HELP_NO_YIELDS_UNLOCKS_PROJECT</zType>
@@ -5709,7 +5709,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_PRODUCES_TRIBE_UNITS</zType>
-		<fi>Tuottaa yksiköitä {0,2_barbarianAdjective}</fi>
+		<fi>Tuottaa {0,1_barbarianAdjective} yksiköitä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_PRODUCES_GENERIC_TRIBE_UNITS</zType>
@@ -5721,7 +5721,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_FOR_ADJACENT_IMPROVEMENT_MODIFIER</zType>
-		<fi>{0_value} viereisestä kohteesta {LIST,2}</fi>
+		<fi>{0_value} viereisestä kohteesta {LIST}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_FOR_ADJACENT_IMPROVEMENT_CLASS_MODIFIER</zType>
@@ -5745,11 +5745,11 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_HEALS_UNIT</zType>
-		<fi>Parantaa {0_value} HP {lowercase:link(CONCEPT_IDLE,19)} yksiköiltä</fi>
+		<fi>Parantaa {0_value} HP {lowercase:link(CONCEPT_IDLE,18)} yksiköiltä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_UNIT_TRAIT_HEALS_UNIT</zType>
-		<fi>Parantaa {0_value} HP {lowercase:link(CONCEPT_IDLE,19)} yksiköiltä {LIST}</fi>
+		<fi>Parantaa {0_value} HP {lowercase:link(CONCEPT_IDLE,18)} yksiköiltä {LIST}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_IMPROVEMENT_HELP_ADJACENT_UNIT_XP</zType>
@@ -6001,7 +6001,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_HELP_CONNECTED_FOREIGN</zType>
-		<fi>Yhdistetyt vieraat kaupungit antavat {lowercase:{0_yield}}</fi>
+		<fi>Yhdistetyt vieraat kaupungit antavat {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_HELP_CONNECTED_FOREIGN_WILL_GAIN</zType>
@@ -6297,15 +6297,15 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_HELP_WATER_UNIT</zType>
-		<fi>{0,2_unit} liikkuu vedessä</fi>
+		<fi>{0,11_unit} liikkuvat vedessä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_HELP_INVISIBLE_UNIT</zType>
-		<fi>{0,2_unit} on {lowercase:link(CONCEPT_INVISIBLE)}</fi>
+		<fi>{0,11_unit} ovat {lowercase:link(CONCEPT_INVISIBLE,13)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_IMPROVEMENT_SPREAD_BORDER</zType>
-		<fi>{0,2_improvement} laajentaa rajoja rakennettaessa</fi>
+		<fi>{0,11_improvement} laajentavat rajoja rakennettaessa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_HELP_IMPROVEMENT_LAWS_REQUIRED_CHANGE</zType>
@@ -6313,7 +6313,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_NO_FAMILY_RESTRICTION_JOB</zType>
-		<fi>Voi nimittää muiden sukujen jäseniä tehtävään {0,2_job}</fi>
+		<fi>Voi nimittää muiden sukujen jäseniä tehtävään {0_job}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_EFFECT_PLAYER_HELP_FORCE_FAMILY</zType>
@@ -6649,7 +6649,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_BONUS_STARTS_OCCURRENCE_PENDING</zType>
-		<fi>Lisää tapahtuman {lowercase:{0,1_occurrence}} odottamaan*</fi>
+		<fi>Lisää tapahtuman {lowercase:{0_occurrence}} odottamaan*</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_BONUS_ENDS_OCCURRENCE</zType>
@@ -6753,7 +6753,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_BONUS_FREE_IMPROVEMENT_SPECIALIST_ADJACENT</zType>
-		<fi>Ilmainen {lowercase:{0_specialist}} viereisessä rakennelmassa {lowercase:{1,2_improvement}}</fi>
+		<fi>Ilmainen {lowercase:{0_specialist}} viereisessä rakennelmassa {lowercase:{1_improvement}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_BONUS_REMOVE_PROJECT</zType>
@@ -7793,7 +7793,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_FAMILY_EFFECT_CITY</zType>
-		<fi>{0_value}: lähteenä {lowercase:{1,1_effect}}</fi>
+		<fi>{0_value}: lähteenä {lowercase:{1_effect}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_FAMILY_OPINION_CHARACTER_TRAITS</zType>
@@ -8225,23 +8225,23 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_YIELD_GLOBAL_LEADER</zType>
-		<fi>Johtaja: saa {lowercase:{0_yield}}</fi>
+		<fi>Johtaja: saa {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_YIELD_GLOBAL_SPOUSE</zType>
-		<fi>link(CONCEPT_SPOUSE): saa {lowercase:{0_yield}}</fi>
+		<fi>link(CONCEPT_SPOUSE): saa {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_YIELD_GLOBAL_SUCCESSOR</zType>
-		<fi>Perillinen: saa {lowercase:{0_yield}}</fi>
+		<fi>Perillinen: saa {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_YIELD_GLOBAL_COURTIER</zType>
-		<fi>link(CONCEPT_COURTIER): saa {lowercase:{0_yield}}</fi>
+		<fi>link(CONCEPT_COURTIER): saa {lowercase:{0,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_YIELD_GLOBAL_COUNCIL</zType>
-		<fi>{0_council}: saa {lowercase:{1_yield}}</fi>
+		<fi>{0_council}: saa {lowercase:{1,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_COUNCIL_PLAYER_OPINION</zType>
@@ -8261,7 +8261,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_COUNCIL_ALL_CITIES</zType>
-		<fi>{0_council}: saa {lowercase:{1_yield}} kaikille kaupungeille</fi>
+		<fi>{0_council}: saa {lowercase:{1,2_yield}} kaikille kaupungeille</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_GOVERNOR_YIELD</zType>
@@ -8269,7 +8269,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_AGENT_YIELD</zType>
-		<fi>link(CONCEPT_AGENT): saa {lowercase:{1_yield}}</fi>
+		<fi>link(CONCEPT_AGENT): saa {lowercase:{1,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_RATING_JOB_ATTACK</zType>
@@ -9513,7 +9513,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_MIN_OPINION_FAMILY</zType>
-		<fi>Vaatii vähintään mielipiteen {lowercase:{0_opinion}} kaikilta {lowercase:link(CONCEPT_FAMILY,14)}</fi>
+		<fi>Vaatii vähintään mielipiteen {lowercase:{0_opinion}} kaikilta {lowercase:link(CONCEPT_FAMILY,18)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_LEGITIMACY</zType>
@@ -9533,7 +9533,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_CITIZENS</zType>
-		<fi>Vaatii {0_num} {singular_0:{1_citizenLink}:{1,2_citizensLink}}</fi>
+		<fi>Vaatii {0_num} {singular_0:{1,1_citizenLink}:{1,2_citizensLink}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_SPECIALISTS</zType>
@@ -9553,19 +9553,19 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_PLAYER_LUXURIES</zType>
-		<fi>Vaatii {0_num} vieraille kansakunnille lähetettyä {singular_0:link(CONCEPT_LUXURY,1):link(CONCEPT_LUXURY,2)}</fi>
+		<fi>Vaatii {0_num} vieraille kansakunnille {singular_0:lähetetyn:lähetettyä} {singular_0:link(CONCEPT_LUXURY,1):link(CONCEPT_LUXURY,2)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_TRIBE_LUXURIES</zType>
-		<fi>Vaatii {0_num} heimoille lähetettyä {singular_0:link(CONCEPT_LUXURY,1):link(CONCEPT_LUXURY,2)}</fi>
+		<fi>Vaatii {0_num} heimoille {singular_0:lähetetyn:lähetettyä} {singular_0:link(CONCEPT_LUXURY,1):link(CONCEPT_LUXURY,2)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_FAMILY_LUXURIES</zType>
-		<fi>Vaatii {0_num} suvuille lähetettyä {singular_0:link(CONCEPT_LUXURY,1):link(CONCEPT_LUXURY,2)}</fi>
+		<fi>Vaatii {0_num} suvuille {singular_0:lähetetyn:lähetettyä} {singular_0:link(CONCEPT_LUXURY,1):link(CONCEPT_LUXURY,2)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_CITY_LUXURIES</zType>
-		<fi>Vaatii {0_num} kaupunkeihin lähetettyä {singular_0:{1,1_luxuryLink}:{1_luxuriesLink}}</fi>
+		<fi>Vaatii {0_num} kaupunkeihin {singular_0:lähetetyn:lähetettyä} {singular_0:{1,1_luxuryLink}:{1,2_luxuriesLink}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_URBAN_TILES</zType>
@@ -9677,19 +9677,19 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_PRODUCE_YIELD_PER_YEAR</zType>
-		<fi>Tuota {0_num} {lowercase:{1_yield}}/{2_turnScale}</fi>
+		<fi>Tuota {0_num} {lowercase:{1,2_yield}}/{2_turnScale}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_PRODUCE_YIELD_MASS</zType>
-		<fi>Tuota {0_num} {lowercase:{1_yield}}</fi>
+		<fi>Tuota {0_num} {lowercase:{1,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_SELL_YIELD_MASS</zType>
-		<fi>Myy {0_num} {lowercase:{1_yield}}</fi>
+		<fi>Myy {0_num} {lowercase:{1,2_yield}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_RESOURCE_REVEALED</zType>
-		<fi>Löydä {0_num} {lowercase:{1_resource}}</fi>
+		<fi>Löydä {0_num} {lowercase:{1,2_resource}}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_GOAL_HELP_REQUIRES_X</zType>
@@ -9895,7 +9895,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_MEMORY_OPINION</zType>
-		<fi>{true_0:{0_memoryText}, }mielipide {1_opinionText}{true_2: ajaksi {2_turns} {3_turnScale}}</fi>
+		<fi>{true_0:{0_memoryText}, }mielipide {1_opinionText}{true_2: ({2_turns} {3_turnScale})}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_NATION_HELP_STARTING_TECHS</zType>
@@ -9923,7 +9923,7 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_COUNCIL_ETHNICITY</zType>
-		<fi>{0_opinion}: neuvoston jäsenet ovat {1,1_ethnicity}</fi>
+		<fi>{0_opinion}: neuvoston jäsenet ovat {1,24_ethnicity}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_OUR_ALLY</zType>
@@ -9935,27 +9935,27 @@ Näytä yksiköiden hallintavyöhykkeet pitämällä [{0_key}] painettuna.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_LEADER</zType>
-		<fi>{0_opinion}: johtaja on {1,1_ethnicity}</fi>
+		<fi>{0_opinion}: johtaja on {1,11_ethnicity}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_LEADER_SPOUSE</zType>
-		<fi>{0_opinion}: johtajan puoliso on {1,1_ethnicity}</fi>
+		<fi>{0_opinion}: johtajan puoliso on {1,11_ethnicity}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_HEIR</zType>
-		<fi>{0_opinion}: perillinen on {1,1_ethnicity}</fi>
+		<fi>{0_opinion}: perillinen on {1,11_ethnicity}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_HEIR_SPOUSE</zType>
-		<fi>{0_opinion}: perillisen puoliso on {1,1_ethnicity}</fi>
+		<fi>{0_opinion}: perillisen puoliso on {1,11_ethnicity}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_DESCENDANTS</zType>
-		<fi>{0_opinion}: johtajan jälkeläiset ovat {1,1_ethnicity}</fi>
+		<fi>{0_opinion}: johtajan jälkeläiset ovat {1,24_ethnicity}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_DESCENDANT_SPOUSE</zType>
-		<fi>{0_opinion}: {1,1_ethnicity}-avioliitot johtajan jälkeläisten kanssa</fi>
+		<fi>{0_opinion}: {1,23_ethnicity} avioliitot johtajan jälkeläisten kanssa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_OPINION_HELP_MERCENARY_COST_MODIFIER</zType>

@@ -87,7 +87,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_ACHIEVEMENT_DIFFICULTY_GLORIOUS</zType>
-		<fi>Voita mainehikas-vaikeustasolla.</fi>
+		<fi>Voita maineikas-vaikeustasolla.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_ACHIEVEMENT_DIFFICULTY_MAGNIFICENT</zType>
@@ -343,7 +343,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_ACHIEVEMENT_COGNOMEN_GLORIOUS</zType>
-		<fi>Ansaitse lisänimi Mainehikas.</fi>
+		<fi>Ansaitse lisänimi Maineikas.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_ACHIEVEMENT_COGNOMEN_MAGNIFICENT</zType>
@@ -575,7 +575,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_ACHIEVEMENT_STAT_TEN_LEADERS</zType>
-		<fi>Saat kymmenen johtajaa yhdessä pelissä.</fi>
+		<fi>Hanki kymmenen johtajaa yhdessä pelissä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_ACHIEVEMENT_STAT_SEVEN_WONDERS</zType>

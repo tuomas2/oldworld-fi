@@ -771,7 +771,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_FAMILYCLASS_CLERICS_ADVICE_FOUND</zType>
-		<fi>link(FAMILYCLASS_CLERICS) keskittyvät ennen kaikkea {lowercase:link(CONCEPT_RELIGION,5)}. Heidän {lowercase:link(CONCEPT_FAMILY_SEAT)} saa bonuksia {lowercase:link(UNITTRAIT_DISCIPLE)}-yksiköiden koulutukseen, ja {lowercase:link(FAMILYCLASS_CLERICS,1)} kaupungit saavat enemmän tuottoa uskonnollisista {lowercase:link(CONCEPT_IMPROVEMENT,14)}. Vain ne voivat rakentaa {lowercase:link(CONCEPT_URBAN)} {lowercase:link(CONCEPT_IMPROVEMENT,13)} maastoon {lowercase:link(TERRAIN_SAND)}.</fi>
+		<fi>link(FAMILYCLASS_CLERICS) keskittyvät ennen kaikkea {lowercase:link(CONCEPT_RELIGION,5)}. Heidän {lowercase:link(CONCEPT_FAMILY_SEAT)} saa bonuksia {lowercase:link(UNITTRAIT_DISCIPLE)}-yksiköiden koulutukseen, ja {lowercase:link(FAMILYCLASS_CLERICS,1)} kaupungit saavat enemmän tuottoa uskonnollisista {lowercase:link(CONCEPT_IMPROVEMENT,15)}. Vain ne voivat rakentaa {lowercase:link(CONCEPT_URBAN)} {lowercase:link(CONCEPT_IMPROVEMENT,13)} maastoon {lowercase:link(TERRAIN_SAND)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_FAMILYCLASS_SAGES</zType>
@@ -779,7 +779,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_FAMILYCLASS_SAGES_ADVICE_FOUND</zType>
-		<fi>link(FAMILYCLASS_SAGES,1) kaupungit keskittyvät {lowercase:link(YIELD_SCIENCE,5)} ja {lowercase:link(CONCEPT_SPECIALIST,5)}. Niiden ylimääräinen {lowercase:link(YIELD_CIVICS,1)} tuotto auttaa kouluttamaan {lowercase:link(CONCEPT_SPECIALIST,13)} nopeammin, ja jokainen {lowercase:link(CONCEPT_SPECIALIST)} puolestaan lisää {lowercase:link(FAMILYCLASS_SAGES,1)} kaupungin {lowercase:link(YIELD_SCIENCE,1)} tuottoa. link(FAMILYCLASS_SAGES,1) {lowercase:link(CONCEPT_FAMILY_SEAT)} saa perustettaessa satunnaisen teknologian, mikä antaa lisäetua tutkimukseen.</fi>
+		<fi>link(FAMILYCLASS_SAGES,1) kaupungit keskittyvät {lowercase:link(YIELD_SCIENCE,5)} ja {lowercase:link(CONCEPT_SPECIALIST,16)}. Niiden ylimääräinen {lowercase:link(YIELD_CIVICS,1)} tuotto auttaa kouluttamaan {lowercase:link(CONCEPT_SPECIALIST,13)} nopeammin, ja jokainen {lowercase:link(CONCEPT_SPECIALIST)} puolestaan lisää {lowercase:link(FAMILYCLASS_SAGES,1)} kaupungin {lowercase:link(YIELD_SCIENCE,1)} tuottoa. link(FAMILYCLASS_SAGES,1) {lowercase:link(CONCEPT_FAMILY_SEAT)} saa perustettaessa satunnaisen teknologian, mikä antaa lisäetua tutkimukseen.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_FAMILYCLASS_TRADERS</zType>
@@ -2372,7 +2372,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_RELIGION_HINDUISM_HELP</zType>
-		<fi>link(RELIGION_HINDUISM) toimii yhteisenä {lowercase:link(CONCEPT_PAGAN_RELIGION,9)} kansakunnille link(NATION_MAURYA), link(NATION_YUEZHI) ja link(NATION_TAMIL). Toisin kuin muilla {lowercase:link(CONCEPT_PAGAN_RELIGION,6)}, hindulaisuudella on kuitenkin link(UNIT_HINDUISM_DISCIPLE), joka voi perustaa {lowercase:link(CONCEPT_THEOLOGY,13)} ja rakentaa link(IMPROVEMENT_MONASTERY_HINDUISM,13), link(IMPROVEMENT_TEMPLE_HINDUISM,13) ja link(IMPROVEMENT_CATHEDRAL_HINDUISM,13).</fi>
+		<fi>link(RELIGION_HINDUISM) toimii yhteisenä {lowercase:link(CONCEPT_PAGAN_RELIGION,9)} kansakunnille link(NATION_MAURYA), link(NATION_YUEZHI) ja link(NATION_TAMIL). Toisin kuin muilla {lowercase:link(CONCEPT_PAGAN_RELIGION,17)}, hindulaisuudella on kuitenkin link(UNIT_HINDUISM_DISCIPLE), joka voi perustaa {lowercase:link(CONCEPT_THEOLOGY,13)} ja rakentaa link(IMPROVEMENT_MONASTERY_HINDUISM,13), link(IMPROVEMENT_TEMPLE_HINDUISM,13) ja link(IMPROVEMENT_CATHEDRAL_HINDUISM,13).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SPECIALIST_FARMER</zType>
@@ -2976,7 +2976,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_TRAPPING</zType>
-		<fi>Tämä varhainen teknologia avaa {lowercase:link(UNIT_SLINGER,11)}, etäältä hyökkäävät {lowercase:link(UNITTRAIT_RANGED)}-yksiköt, sekä {lowercase:link(IMPROVEMENT_CAMP,12)}. Metsästysleiri on monipuolinen {lowercase:link(CONCEPT_IMPROVEMENT)}, joka tuottaa tärkeitä {lowercase:link(YIELD_ORDERS,13)}, kun se rakennetaan luonnonvaran {lowercase:link(RESOURCE_CAMEL)} tai {lowercase:link(RESOURCE_ELEPHANT)} päälle. Luonnonvaran {lowercase:link(RESOURCE_GAME)} päällä se puolestaan lisää kaupungin {lowercase:link(YIELD_GROWTH,2)} ja luonnonvaran {lowercase:link(RESOURCE_FUR)} päällä {lowercase:link(YIELD_CULTURE,2)}.</fi>
+		<fi>Tämä varhainen teknologia avaa {lowercase:link(UNIT_SLINGER,11)}, etäältä hyökkäävät {lowercase:link(UNITTRAIT_RANGED)}-yksiköt, sekä {lowercase:link(IMPROVEMENT_CAMP,11)}. Metsästysleiri on monipuolinen {lowercase:link(CONCEPT_IMPROVEMENT)}, joka tuottaa tärkeitä {lowercase:link(YIELD_ORDERS,13)}, kun se rakennetaan luonnonvaran {lowercase:link(RESOURCE_CAMEL)} tai {lowercase:link(RESOURCE_ELEPHANT)} päälle. Luonnonvaran {lowercase:link(RESOURCE_GAME)} päällä se puolestaan lisää kaupungin {lowercase:link(YIELD_GROWTH,2)} ja luonnonvaran {lowercase:link(RESOURCE_FUR)} päällä {lowercase:link(YIELD_CULTURE,2)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_DIVINATION</zType>
@@ -3016,11 +3016,11 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_POLIS</zType>
-		<fi>Polis auttaa sekä puolustamaan että laajentamaan kaupunkejasi. link(PROJECT_WALLS,12) rakentaminen lisää {lowercase:link(CONCEPT_CITY,1)} {lowercase:link(CONCEPT_HP,13)} ja voi lisätä {lowercase:link(YIELD_HAPPINESS,2)}, jos pidät muurein suojatussa kaupungissa samaan {lowercase:link(CONCEPT_FAMILY,5)} kuuluvan yksikön. link(IMPROVEMENT_HAMLET,11) ovat {lowercase:link(CONCEPT_URBAN)}-alueen {lowercase:link(CONCEPT_IMPROVEMENT,13)}, joita voi rakentaa kaikkialle {lowercase:link(CONCEPT_TERRITORY,8)}. Ajan myötä ne kehittyvät {lowercase:link(IMPROVEMENT_VILLAGE,15)} ja sitten {lowercase:link(IMPROVEMENT_TOWN,15)}. Ne kuluttavat {lowercase:link(YIELD_FOOD,2)} mutta lisäävät {lowercase:link(YIELD_MONEY,1)} tuottoa etenkin {lowercase:link(CONCEPT_TRADE_NETWORK,8)} rakennettuina.</fi>
+		<fi>Polis auttaa sekä puolustamaan että laajentamaan kaupunkejasi. link(PROJECT_WALLS,12) rakentaminen lisää {lowercase:link(CONCEPT_CITY,1)} {lowercase:link(CONCEPT_HP,13)} ja voi lisätä {lowercase:link(YIELD_HAPPINESS,2)}, jos pidät muurein suojatussa kaupungissa samaan {lowercase:link(CONCEPT_FAMILY,5)} kuuluvan yksikön. link(IMPROVEMENT_HAMLET,11) ovat {lowercase:link(CONCEPT_URBAN)}-alueen {lowercase:link(CONCEPT_IMPROVEMENT,13)}, joita voi rakentaa kaikkialle {lowercase:link(CONCEPT_TERRITORY,8)}. Ajan myötä ne kehittyvät {lowercase:link(IMPROVEMENT_VILLAGE,21)} ja sitten {lowercase:link(IMPROVEMENT_TOWN,21)}. Ne kuluttavat {lowercase:link(YIELD_FOOD,2)} mutta lisäävät {lowercase:link(YIELD_MONEY,1)} tuottoa etenkin {lowercase:link(CONCEPT_TRADE_NETWORK,8)} rakennettuina.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_MILITARY_DRILL</zType>
-		<fi>Sotaharjoitus on tärkeä askel yksiköiden {lowercase:link(CONCEPT_UPGRADE,14)} ja {lowercase:link(CONCEPT_PROMOTION,14)}. Se avaa tehtävän link(MISSION_RALLY_TROOPS), joka lisää kertaluonteisesti {lowercase:link(YIELD_TRAINING,1)} varastojasi. Sotaharjoitus mahdollistaa myös {lowercase:link(IMPROVEMENT_BARRACKS,12)} rakentamisen. Ne lisäävät kaupunkiesi {lowercase:link(YIELD_TRAINING,1)} tuottoa ja antavat {lowercase:link(CONCEPT_XP,2)} jokaiselle samalla ruudulla olevalle sotilasyksikölle. Näin armeijasi vahvistuu myös rauhan aikana.</fi>
+		<fi>Sotaharjoitus on tärkeä askel yksiköiden {lowercase:link(CONCEPT_UPGRADE,16)} ja {lowercase:link(CONCEPT_PROMOTION,16)}. Se avaa tehtävän link(MISSION_RALLY_TROOPS), joka lisää kertaluonteisesti {lowercase:link(YIELD_TRAINING,1)} varastojasi. Sotaharjoitus mahdollistaa myös {lowercase:link(IMPROVEMENT_BARRACKS,12)} rakentamisen. Ne lisäävät kaupunkiesi {lowercase:link(YIELD_TRAINING,1)} tuottoa ja antavat {lowercase:link(CONCEPT_XP,2)} jokaiselle samalla ruudulla olevalle sotilasyksikölle. Näin armeijasi vahvistuu myös rauhan aikana.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_ARISTOCRACY</zType>
@@ -3068,7 +3068,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_STEEL</zType>
-		<fi>Teräs avaa {lowercase:link(UNIT_AXEMAN,1)}, jonka voi tuottaa kaupungeissa tai parantaa {lowercase:link(UNIT_WARRIOR,14)}. Nämä keskitason lähitaistelijat hyökkäävät kaaressa useaan edessään olevaan ruutuun ja aiheuttavat lisävahinkoa {lowercase:link(UNIT_SPEARMAN,8)} ja muille {lowercase:link(UNITTRAIT_POLEARM)}-yksiköille. Ne ovat tehokkaita rintamataistelijoita tukemaan {lowercase:link(UNITTRAIT_MOUNTED)}-joukkojasi muita {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan.</fi>
+		<fi>Teräs avaa {lowercase:link(UNIT_AXEMAN,1)}, jonka voi tuottaa kaupungeissa tai parantaa {lowercase:link(UNIT_WARRIOR,15)}. Nämä keskitason lähitaistelijat hyökkäävät kaaressa useaan edessään olevaan ruutuun ja aiheuttavat lisävahinkoa {lowercase:link(UNIT_SPEARMAN,8)} ja muille {lowercase:link(UNITTRAIT_POLEARM)}-yksiköille. Ne ovat tehokkaita rintamataistelijoita tukemaan {lowercase:link(UNITTRAIT_MOUNTED)}-joukkojasi muita {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_STEEL_BONUS_TRAINING</zType>
@@ -3104,7 +3104,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_PORTCULLIS</zType>
-		<fi>Laskuportti on tärkeä teknologia, joka mahdollistaa {lowercase:link(COUNCIL_SPYMASTER,1)} nimittämisen. Hänet voi lähettää tehtäviin heikentämään vihollisiasi soluttautumisen tai salamurhan avulla. Teknologia mahdollistaa myös {lowercase:link(PROJECT_MOAT,14)} rakentamisen lisäsuojaksi kaupungeille, joissa on jo {lowercase:link(PROJECT_WALLS)}.</fi>
+		<fi>Laskuportti on tärkeä teknologia, joka mahdollistaa {lowercase:link(COUNCIL_SPYMASTER,1)} nimittämisen. Hänet voi lähettää tehtäviin heikentämään vihollisiasi soluttautumisen tai salamurhan avulla. Teknologia mahdollistaa myös {lowercase:link(PROJECT_MOAT,12)} rakentamisen lisäsuojaksi kaupungeille, joissa on jo {lowercase:link(PROJECT_WALLS)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_PORTCULLIS_BONUS_MACEMAN</zType>
@@ -3112,7 +3112,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_LAND_CONSOLIDATION</zType>
-		<fi>Isojako hyödyntää kaupunkisi {lowercase:link(CONCEPT_TERRITORY,6)} olevia luonnonvaroja. Kalliita mutta voimakkaita ja monipuolisia {lowercase:link(UNIT_CAMEL_ARCHER,13)} ja {lowercase:link(UNIT_WAR_ELEPHANT,13)} voi tuottaa kaupungeissa, joissa on käytettävissä vastaavasti {lowercase:link(RESOURCE_CAMEL)} ja {lowercase:link(RESOURCE_ELEPHANT)}. link(IMPROVEMENT_GROVE,11) voivat tuottaa lisää {lowercase:link(YIELD_CULTURE,2)} kaupungin kehittämiseen, ja niitä voi parantaa kouluttamalla {lowercase:link(SPECIALIST_GARDENER)}-link(CONCEPT_SPECIALIST,1), jolloin saat yhden {lowercase:link(CONCEPT_LUXURY,14)}. Niillä voi hankkia suosiota suvuilta, kaupungeilta tai muilta kansakunnilta.</fi>
+		<fi>Isojako hyödyntää kaupunkisi {lowercase:link(CONCEPT_TERRITORY,6)} olevia luonnonvaroja. Kalliita mutta voimakkaita ja monipuolisia {lowercase:link(UNIT_CAMEL_ARCHER,13)} ja {lowercase:link(UNIT_WAR_ELEPHANT,13)} voi tuottaa kaupungeissa, joissa on käytettävissä vastaavasti {lowercase:link(RESOURCE_CAMEL)} ja {lowercase:link(RESOURCE_ELEPHANT)}. link(IMPROVEMENT_GROVE,11) voivat tuottaa lisää {lowercase:link(YIELD_CULTURE,2)} kaupungin kehittämiseen, ja niitä voi parantaa kouluttamalla {lowercase:link(SPECIALIST_GARDENER)}-link(CONCEPT_SPECIALIST,1), jolloin saat yhden {lowercase:link(CONCEPT_LUXURY,1)}. Niillä voi hankkia suosiota suvuilta, kaupungeilta tai muilta kansakunnilta.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_LAND_CONSOLIDATION_BONUS_CAMEL_ARCHER</zType>
@@ -3124,7 +3124,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_COMPOSITE_BOW</zType>
-		<fi>Yhdistelmäjousi avaa {lowercase:link(UNIT_ARCHER,11)}, keskitason {lowercase:link(UNITTRAIT_RANGED)}-yksiköt, joilla on suurempi vahinko ja kantama kuin {lowercase:link(UNIT_SLINGER,6)}. Teknologian avauduttua voit myös parantaa nykyiset {lowercase:link(UNIT_SLINGER,11)} {lowercase:link(UNIT_ARCHER,15)}.</fi>
+		<fi>Yhdistelmäjousi avaa {lowercase:link(UNIT_ARCHER,11)}, keskitason {lowercase:link(UNITTRAIT_RANGED)}-yksiköt, joilla on suurempi vahinko ja kantama kuin {lowercase:link(UNIT_SLINGER,6)}. Teknologian avauduttua voit myös parantaa nykyiset {lowercase:link(UNIT_SLINGER,11)} {lowercase:link(UNIT_ARCHER,21)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_COMPOSITE_BOW_BONUS_ARCHER</zType>
@@ -3184,7 +3184,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_BATTLELINE</zType>
-		<fi>Taistelulinjan tutkiminen avaa {lowercase:link(UNIT_MACEMAN)}-yksikön. link(UNIT_AXEMAN,14) parannetut {lowercase:link(UNIT_MACEMAN,11)} menettävät kaarevan {lowercase:link(ATTACK_CLEAVE)}-hyökkäyksen, mutta saavat vahinkobonuksen kaikkia {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan eivätkä vain {lowercase:link(UNITTRAIT_POLEARM)}-yksiköitä vastaan.</fi>
+		<fi>Taistelulinjan tutkiminen avaa {lowercase:link(UNIT_MACEMAN)}-yksikön. link(UNIT_AXEMAN,15) parannetut {lowercase:link(UNIT_MACEMAN,11)} menettävät kaarevan {lowercase:link(ATTACK_CLEAVE)}-hyökkäyksen, mutta saavat vahinkobonuksen kaikkia {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan eivätkä vain {lowercase:link(UNITTRAIT_POLEARM)}-yksiköitä vastaan.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_BATTLELINE_BONUS_SOLDIER</zType>
@@ -3216,7 +3216,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_VAULTING</zType>
-		<fi>Holvaus voi tuoda suuria etuja kansakuntasi {lowercase:link(CONCEPT_WORLD_RELIGION,14)}: voit rakentaa {lowercase:link(IMPROVEMENTCLASS_CATHEDRAL,13)} ja saada bonusta {lowercase:link(YIELD_CULTURE,5)} ja {lowercase:link(CONCEPT_LEGITIMACY,5)}, valita lain {lowercase:link(LAW_ICONOGRAPHY)} saadaksesi bonuksia uskonnollisista rakennuksista tai lain {lowercase:link(LAW_CALLIGRAPHY)} saadaksesi bonuksia {lowercase:link(IMPROVEMENT_LIBRARY_1,14)} ja {lowercase:link(CONCEPT_SPECIALIST,14)}.</fi>
+		<fi>Holvaus voi tuoda suuria etuja kansakuntasi {lowercase:link(CONCEPT_WORLD_RELIGION,15)}: voit rakentaa {lowercase:link(IMPROVEMENTCLASS_CATHEDRAL,13)} ja saada bonusta {lowercase:link(YIELD_CULTURE,5)} ja {lowercase:link(CONCEPT_LEGITIMACY,5)}, valita lain {lowercase:link(LAW_ICONOGRAPHY)} saadaksesi bonuksia uskonnollisista rakennuksista tai lain {lowercase:link(LAW_CALLIGRAPHY)} saadaksesi bonuksia {lowercase:link(IMPROVEMENT_LIBRARY_1,15)} ja {lowercase:link(CONCEPT_SPECIALIST,15)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_VAULTING_BONUS_HAPPINESS</zType>
@@ -3260,7 +3260,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_COHORTS</zType>
-		<fi>Kohortit avaa {lowercase:link(UNIT_SWORDSMAN)}-yksikön, joka on {lowercase:link(UNITTRAIT_MELEE)}- ja {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköiden huippu. Kaaren muotoinen {lowercase:link(ATTACK_CLEAVE)}-hyökkäys ja {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan saatu bonus tekevät näistä kalliista sotilaista tuhoisan rintamajoukon muita {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan.</fi>
+		<fi>Kohortit avaavat {lowercase:link(UNIT_SWORDSMAN)}-yksikön, joka on {lowercase:link(UNITTRAIT_MELEE)}- ja {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköiden huippu. Kaaren muotoinen {lowercase:link(ATTACK_CLEAVE)}-hyökkäys ja {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan saatu bonus tekevät näistä kalliista sotilaista tuhoisan rintamajoukon muita {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköitä vastaan.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_CHAIN_DRIVE</zType>
@@ -3360,47 +3360,47 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_SILK_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_SILK,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_SILK,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_PORCELAIN_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_PORCELAIN,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_PORCELAIN,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_EXOTIC_FUR_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaisia {lowercase:link(RESOURCE_EXOTIC_FUR,2)}, jotka ovat yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaisia {lowercase:link(RESOURCE_EXOTIC_FUR,2)}, jotka ovat yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_EBONY_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_EBONY,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_EBONY,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_PERFUME_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_PERFUME,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_PERFUME,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_IVORY_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_IVORY,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_IVORY,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_TEA_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_TEA,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_TEA,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_SPICES_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaisia {lowercase:link(RESOURCE_SPICES,2)}, jotka ovat yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaisia {lowercase:link(RESOURCE_SPICES,2)}, jotka ovat yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_EXOTIC_ANIMALS_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaisia {lowercase:link(RESOURCE_EXOTIC_ANIMALS,2)}, jotka ovat yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaisia {lowercase:link(RESOURCE_EXOTIC_ANIMALS,2)}, jotka ovat yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_SILPHIUM_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_SILPHIUM,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_SILPHIUM,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GUIDE_TECH_RESOURCE_JADE_BONUS</zType>
-		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_JADE,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,14)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
+		<fi>Tämä bonuskortti antaa ilmaista {lowercase:link(RESOURCE_JADE,2)}, joka on yksi {lowercase:link(CONCEPT_LUXURY,15)}. {TEXT_GUIDE_TECH_BONUS_DISCARD}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HISTORY_TECH_IRONWORKING</zType>
@@ -5123,11 +5123,11 @@ Suositeltu asetus nopeaan peliin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_COGNOMEN_GLORIOUS</zType>
-		<fi>Mainehikas~Mainehikkaan~Mainehikasta~Mainehikkaassa~Mainehikkaasta~Mainehikkaaseen~Mainehikkaalla~Mainehikkaalta~Mainehikkaalle~Mainehikkaana~Mainehikkaaksi~Mainehikkaat~Mainehikkaiden~Mainehikkaita~Mainehikkaissa~Mainehikkaista~Mainehikkaisiin~Mainehikkailla~Mainehikkailta~Mainehikkaille~Mainehikkaina~Mainehikkaiksi</fi>
+		<fi>Maineikas~Maineikkaan~Maineikasta~Maineikkaassa~Maineikkaasta~Maineikkaaseen~Maineikkaalla~Maineikkaalta~Maineikkaalle~Maineikkaana~Maineikkaaksi~Maineikkaat~Maineikkaiden~Maineikkaita~Maineikkaissa~Maineikkaista~Maineikkaisiin~Maineikkailla~Maineikkailta~Maineikkaille~Maineikkaina~Maineikkaiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_COGNOMEN_GLORIOUS_F</zType>
-		<fi>Mainehikas~Mainehikkaan~Mainehikasta~Mainehikkaassa~Mainehikkaasta~Mainehikkaaseen~Mainehikkaalla~Mainehikkaalta~Mainehikkaalle~Mainehikkaana~Mainehikkaaksi~Mainehikkaat~Mainehikkaiden~Mainehikkaita~Mainehikkaissa~Mainehikkaista~Mainehikkaisiin~Mainehikkailla~Mainehikkailta~Mainehikkaille~Mainehikkaina~Mainehikkaiksi</fi>
+		<fi>Maineikas~Maineikkaan~Maineikasta~Maineikkaassa~Maineikkaasta~Maineikkaaseen~Maineikkaalla~Maineikkaalta~Maineikkaalle~Maineikkaana~Maineikkaaksi~Maineikkaat~Maineikkaiden~Maineikkaita~Maineikkaissa~Maineikkaista~Maineikkaisiin~Maineikkailla~Maineikkailta~Maineikkaille~Maineikkaina~Maineikkaiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_COGNOMEN_MAGNIFICENT</zType>
@@ -5615,7 +5615,7 @@ Suositeltu asetus nopeaan peliin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_DIFFICULTYMODE_GLORIOUS</zType>
-		<fi>Mainehikas~Mainehikkaan~Mainehikasta~Mainehikkaassa~Mainehikkaasta~Mainehikkaaseen~Mainehikkaalla~Mainehikkaalta~Mainehikkaalle~Mainehikkaana~Mainehikkaaksi~Mainehikkaat~Mainehikkaiden~Mainehikkaita~Mainehikkaissa~Mainehikkaista~Mainehikkaisiin~Mainehikkailla~Mainehikkailta~Mainehikkaille~Mainehikkaina~Mainehikkaiksi</fi>
+		<fi>Maineikas~Maineikkaan~Maineikasta~Maineikkaassa~Maineikkaasta~Maineikkaaseen~Maineikkaalla~Maineikkaalta~Maineikkaalle~Maineikkaana~Maineikkaaksi~Maineikkaat~Maineikkaiden~Maineikkaita~Maineikkaissa~Maineikkaista~Maineikkaisiin~Maineikkailla~Maineikkailta~Maineikkaille~Maineikkaina~Maineikkaiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_DIFFICULTYMODE_GLORIOUS_DESCRIPTION</zType>
@@ -5955,7 +5955,7 @@ Suositeltu asetus nopeaan peliin.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_OPTION_PRESET_RANDOM_EVERYTHING_HELP</zType>
-		<fi>Aloita satunnaistetuilla suvuilla ja {lowercase:link(CONCEPT_ROYAL,14)}, jotta peliin tulee lisää vaihtelua.</fi>
+		<fi>Aloita satunnaistetuilla suvuilla ja {lowercase:link(CONCEPT_ROYAL,17)}, jotta peliin tulee lisää vaihtelua.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GAME_OPTION_PRESET_ONE_CITY</zType>
@@ -7700,7 +7700,7 @@ Sotapäälliköiden kohdalla kuri lisää yksikön kokemusta joka vuoro.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIOCLASS_LEARNTOPLAY_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,15)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
 Tämä opastussarja auttaa sinua oppimaan Old Worldin perusteet. Se ei kata pelin kaikkia puolia, mutta opastaa {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Ponnahdusikkunat antavat aloittamiseen tarvittavat tiedot. Matkan varrella saat suoritettavia tavoitteita, joiden avulla saat käytännön kokemusta {lowercase:link(CONCEPT_NATION,1)} johtamisesta.
 
@@ -7819,7 +7819,7 @@ icon(bullet) kilpailijoille ja kokeneemmille pelaajille vertailla pelisuorituksi
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_1_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,15)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
 Tämä on ensimmäinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Ponnahdusikkunat antavat aloittamiseen tarvittavat tiedot. Matkan varrella saat suoritettavia tavoitteita, joiden avulla saat käytännön kokemusta {lowercase:link(CONCEPT_NATION,1)} johtamisesta.</fi>
 	</Entry>
@@ -7833,7 +7833,7 @@ Tämä on ensimmäinen Old Worldin perusteita opettavasta opastussarjasta. Opast
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_2_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,15)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
 Tämä on toinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Aloitat paikasta, jossa voitit link(TRIBE_BARBARIANS,2) ensimmäisessä opastuksessa. Perustat {lowercase:link(CONCEPT_CAPITAL,1)} {lowercase:link(CONCEPT_CITY_SITE,8)} ja rakennat talouden perustan.</fi>
 	</Entry>
@@ -7847,7 +7847,7 @@ Tämä on toinen Old Worldin perusteita opettavasta opastussarjasta. Opastukset 
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_3_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,15)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
 Tämä on kolmas Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Palaat samaan alkutilanteeseen kuin toisessa opastuksessa, mutta keskityt tällä kertaa kansakunnan rakentamisen sijaan henkilöihin.</fi>
 	</Entry>
@@ -7861,7 +7861,7 @@ Tämä on kolmas Old Worldin perusteita opettavasta opastussarjasta. Opastukset 
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_4_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,15)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
 Tämä on neljäs Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Aloitat edellisen skenaarion kolmella kaupungilla. Otat yhteyttä kehittyneisiin heimoihin ja toiseen kansakuntaan ja opit neuvoston jäsenistä, diplomatiasta ja tehtävistä.</fi>
 	</Entry>
@@ -7875,7 +7875,7 @@ Tämä on neljäs Old Worldin perusteita opettavasta opastussarjasta. Opastukset
 	</Entry>
 	<Entry>
 		<zType>TEXT_SCENARIO_LEARNTOPLAY_5_DESC</zType>
-		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,14)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
+		<fi>Old World sijoittuu klassiseen antiikkiin Välimeren ja Lähi-idän alueelle. Johdat yhtä monista historiaan jälkensä jättäneistä {lowercase:link(CONCEPT_NATION,15)}. Aloitat yhdellä {lowercase:link(UNIT_SETTLER,6)}, ja sinun on luotava valtakunta maailmassa, joka on täynnä jo kehittyneitä {lowercase:link(CONCEPT_NATION,13)}.
   
 Tämä on viides Old Worldin perusteita opettavasta opastussarjasta. Opastukset eivät kata pelin kaikkia puolia, mutta ne johdattavat {lowercase:link(CONCEPT_NATION,1)} hallitsemisen perusteisiin. Tiedät alussa, että link(NATION_ROME) maksoi link(TRIBE_THRACIANS,8) link(CHARACTER_PHILIP,1) murhaamisesta. Olet paikantanut link(NATION_ROME,1) link(NATION_GREECE,1) länsipuolelle. link(CHARACTER_ALEXANDER) on kouluttanut armeijaa. Nyt on aika lähettää se matkaan ja murskata link(NATION_ROME)!</fi>
 	</Entry>
@@ -7909,7 +7909,7 @@ icon(bullet) link(CONCEPT_TRIBE,11) muuttuvat pelin edetessä yhä vihamielisemm
 icon(bullet) Heimoyksiköt voivat hyökätä kohteensa viereisistä vesiruuduista.
 icon(bullet) Rooli {lowercase:link(COUNCIL_AMBASSADOR)} on poistettu, eikä {lowercase:link(CONCEPT_TRIBE,12)} kanssa voi neuvotella {lowercase:link(DIPLOMACY_TRUCE,2)}, {lowercase:link(DIPLOMACY_PEACE,2)} tai {lowercase:link(CONCEPT_ALLIANCE_TRIBE,2)}. Aiheeseen liittyvät tapahtumat on poistettu käytöstä.
 icon(bullet) Joitakin sukubonuksia on muutettu:
-   icon(bullet) link(UNIT_CARAVAN,12) sijaan {lowercase:link(FAMILYCLASS_TRADERS,1)} kotikaupunki saa ylimääräisiä {lowercase:link(YIELD_ORDERS,13)}. Samoin {lowercase:link(FAMILYCLASS_TRADERS)} saavat lisää {lowercase:link(YIELD_ORDERS,13)} {lowercase:link(IMPROVEMENTCLASS_HAMLET,14)}.
+   icon(bullet) link(UNIT_CARAVAN,12) sijaan {lowercase:link(FAMILYCLASS_TRADERS,1)} kotikaupunki saa ylimääräisiä {lowercase:link(YIELD_ORDERS,13)}. Samoin {lowercase:link(FAMILYCLASS_TRADERS)} saavat lisää {lowercase:link(YIELD_ORDERS,13)} {lowercase:link(IMPROVEMENTCLASS_HAMLET,15)}.
    icon(bullet) link(EFFECTUNIT_STEADFAST)-kyvyn sijaan {lowercase:link(FAMILYCLASS_CHAMPIONS,1)} {lowercase:link(UNITTRAIT_INFANTRY)}-yksiköt saavat kyvyn link(EFFECTUNIT_GUARD1).
 
 VOITTO

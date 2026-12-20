@@ -6947,7 +6947,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_DISPLEASURE_OF_ASTAR_TITLE</zType>
-		<fi>Astaren suuttumus</fi>
+		<fi>Astarin suuttumus</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_BLESSING_OF_MAHREM_TITLE</zType>
@@ -8123,7 +8123,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_ZOROASTRIANISM_FOUNDED_TIE_LOST</zType>
-		<fi>{sentencecase:{RELIGION-1,24}} ajatuksia</fi>
+		<fi>{sentencecase:{RELIGION-1,23}} ajatuksia</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_JUDAISM_FOUNDED_TITLE</zType>
@@ -10719,7 +10719,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_FAMILY_RELIGION_AMBITIONS_TITLE</zType>
-		<fi>Ylimysten {RELIGION-1,22} tavoitteet</fi>
+		<fi>{sentencecase:{RELIGION-1,23}} ylimysten tavoitteet</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_STATE_RELIGION_AMBITIONS_TITLE</zType>

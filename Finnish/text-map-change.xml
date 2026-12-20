@@ -954,7 +954,7 @@ Heimojen asutuksia ilmestyy edelleen paikkoihin, jotka muuten olisivat kaupunkip
 	</Entry>
 	<Entry>
 		<zType>TEXT_MAP_OPTION_DESERT_COAST_DRY_HELP</zType>
-		<fi>Kartalla on rannikko, joka muistuttaa Rannikko-karttakomentosarjan rannikkoa.</fi>
+		<fi>Kartalla on rannikko, joka muistuttaa Rannikko-karttatyypin rannikkoa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MAP_OPTION_DESERT_COAST_LUSH</zType>

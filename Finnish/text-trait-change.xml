@@ -251,7 +251,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_FOOLISH_GAIN_2</zType>
-		<fi>Henkilön {0_character} arvostelukyky on huono ja hänen puheissaan on harvoin järkeä. Hän on {lowercase:{1_trait}}!</fi>
+		<fi>{0,1_character} arvostelukyky on huono ja hänen puheissaan on harvoin järkeä. Hän on {lowercase:{1_trait}}!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_PROSPEROUS</zType>
@@ -647,7 +647,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_FIERCE_GAIN_1</zType>
-		<fi>Monet kutsuisivat hyökkäävää henkilöä {0_character} ominaisuudella {lowercase:{1_trait}}, elleivät pelkäisi hänen loukkaantuvan!</fi>
+		<fi>Monet kutsuisivat hyökkäävää {0,2_character} ominaisuudella {lowercase:{1_trait}}, elleivät pelkäisi hänen loukkaantuvan!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_HORSEBANE</zType>
@@ -695,7 +695,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_TIMID_GAIN_1</zType>
-		<fi>Riskejä ja jopa virheitä pelkäävästä henkilöstä {0_character} on tullut {lowercase:{1_trait}}!</fi>
+		<fi>Riskejä ja jopa virheitä pelkäävästä {0,4_character} on tullut {lowercase:{1_trait}}!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_GRACIOUS</zType>
@@ -1007,7 +1007,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_ILL_GAIN_5</zType>
-		<fi>Henkilön {0_character} terveys on alkanut heiketä, ja hän on nyt {lowercase:{1_trait}}.</fi>
+		<fi>{0,1_character} terveys on alkanut heiketä, ja hän on nyt {lowercase:{1_trait}}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_ILL_LOSS_1</zType>
@@ -1047,7 +1047,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_SEVERELY_ILL_GAIN_5</zType>
-		<fi>Henkilön {0_character} terveys on vakavasti heikentynyt, ja hän on nyt {lowercase:{1_trait}}.</fi>
+		<fi>{0,1_character} terveys on vakavasti heikentynyt, ja hän on nyt {lowercase:{1_trait}}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_SEVERELY_ILL_GAIN_6</zType>
@@ -1447,7 +1447,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_MOURNING_LOSS_1</zType>
-		<fi>Henkilön {0_character} suruaika on päättynyt. Hän ei enää ole {lowercase:{1_trait}}.</fi>
+		<fi>{0,1_character} suruaika on päättynyt. Hän ei enää ole {lowercase:{1_trait}}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_PROPHET</zType>
@@ -1755,7 +1755,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_MASTER_STRATEGIST_GAIN_1</zType>
-		<fi>Vihollisen {lowercase:link(TRAIT_BATTLE_DIARY,1)} huolellinen tutkiminen on tehnyt henkilöstä {0_character} {lowercase:link(TRAIT_MASTER_STRATEGIST,1)}.</fi>
+		<fi>Vihollisen {lowercase:link(TRAIT_BATTLE_DIARY,1)} huolellinen tutkiminen on tehnyt {0,4_character} {lowercase:link(TRAIT_MASTER_STRATEGIST,1)}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_TRAIT_BOW_OF_PLENTY</zType>

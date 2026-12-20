@@ -182,7 +182,7 @@ Pyhäköt voivat olla erittäin voimakkaita, ja haluat luultavasti ainakin muuta
 		<zType>TEXT_DIVINERULE_LEGALCODE_LAW_STRATNOTES</zType>
 		<fi>Valinta lakien {lowercase:link(LAW_DIVINE_RULE)} ja {lowercase:link(LAW_LEGAL_CODE)} välillä on valinta {lowercase:link(CONCEPT_PAGAN_RELIGION,14)} saatavien {lowercase:link(YIELD_ORDERS,12)} ja laeista saatavan {lowercase:link(YIELD_CIVICS,1)} välillä.
 
-Jos {lowercase:link(YIELD_CIVICS,2)} on jatkuvasti liian vähän tai et ole panostanut {lowercase:link(IMPROVEMENTCLASS_SHRINE,15)}, {lowercase:link(LAW_LEGAL_CODE)} voi olla helppo valinta. Jos taas olet levittänyt {lowercase:link(CONCEPT_PAGAN_RELIGION,2)} pitkään voimassa olleen lain {lowercase:link(LAW_POLYTHEISM)} avulla, {lowercase:link(LAW_DIVINE_RULE)} voi lisätä {lowercase:link(YIELD_ORDERS,13)} huomattavasti.
+Jos {lowercase:link(YIELD_CIVICS,2)} on jatkuvasti liian vähän tai et ole panostanut {lowercase:link(IMPROVEMENTCLASS_SHRINE,16)}, {lowercase:link(LAW_LEGAL_CODE)} voi olla helppo valinta. Jos taas olet levittänyt {lowercase:link(CONCEPT_PAGAN_RELIGION,2)} pitkään voimassa olleen lain {lowercase:link(LAW_POLYTHEISM)} avulla, {lowercase:link(LAW_DIVINE_RULE)} voi lisätä {lowercase:link(YIELD_ORDERS,13)} huomattavasti.
 		</fi>
 	</Entry>
 	<Entry>
@@ -231,7 +231,7 @@ Kuten orjuudessa, omavaraisuuden +20 % tuotto vastaa noin yhtä lisätuottoa kut
 	</Entry>
 	<Entry>
 		<zType>TEXT_COINDEBASEMENT_MONETARYREFORM_LAW_STRATNOTES</zType>
-		<fi>Valinta lakien {lowercase:link(LAW_COIN_DEBASEMENT)} ja {lowercase:link(LAW_MONETARY_REFORM)} välillä on valinta mahdollisuuden ostaa ja myydä {lowercase:link(YIELD_ORDERS,13)} TAI kaikkien kaupunkien vuorokohtaisen +2 {lowercase:link(YIELD_HAPPINESS,1)} ja {lowercase:link(CONCEPT_HURRY,14)} aiheutuvan {lowercase:link(YIELD_DISCONTENT,1)} poistumisen välillä.
+		<fi>Valinta lakien {lowercase:link(LAW_COIN_DEBASEMENT)} ja {lowercase:link(LAW_MONETARY_REFORM)} välillä on valinta mahdollisuuden ostaa ja myydä {lowercase:link(YIELD_ORDERS,13)} TAI kaikkien kaupunkien vuorokohtaisen +2 {lowercase:link(YIELD_HAPPINESS,1)} ja {lowercase:link(CONCEPT_HURRY,4)} aiheutuvan {lowercase:link(YIELD_DISCONTENT,1)} poistumisen välillä.
        
 Rahanhuononnus mahdollisimman monien {lowercase:link(YIELD_ORDERS,12)} saamiseksi on luultavasti joustavampi vaihtoehto, mutta jos haluat käytännössä poistaa {lowercase:link(YIELD_DISCONTENT,1)} ongelmana loppupelin ajaksi, rahauudistus on siihen lopullinen ratkaisu. Rahanhuononnuksen vuorokohtainen ylläpito maksetaan käyttämällä {lowercase:link(YIELD_MONEY,2)}, rahauudistuksen taas käyttämällä {lowercase:link(YIELD_CIVICS,2)}.</fi>
 	</Entry>

@@ -69,7 +69,7 @@ Suvut, jotka ovat {lowercase:link(FAMILYCLASS_CHAMPIONS)}, {lowercase:link(FAMIL
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_SCIENCE_HELP</zType>
-		<fi>{YIELD_SCIENCE}Tiede nopeuttaa kansakuntasi {lowercase:link(CONCEPT_NATION)} uusien teknologioiden löytämistä. {YIELD_SCIENCE}Tieteen tuotantoa voi lisätä rakentamalla {lowercase:link(PROJECT_ARCHIVE_1,13)} ja kouluttamalla {lowercase:link(CONCEPT_SPECIALIST,13)} kaupungeissasi. Myös lait kuten {lowercase:link(LAW_CENTRALIZATION)} ja jotkin uskonnolliset {lowercase:link(CONCEPT_THEOLOGY,11)} voivat auttaa tuottamaan enemmän {YIELD_SCIENCE}tiedettä. Myös {lowercase:link(CONCEPT_COURT,1)} jäsenet, joilla on korkea {lowercase:link(RATING_WISDOM)}, lisäävät {YIELD_SCIENCE}tieteen tuotantoa.</fi>
+		<fi>{YIELD_SCIENCE}Tiede nopeuttaa {lowercase:link[kansakuntasi](CONCEPT_NATION)} uusien teknologioiden löytämistä. {YIELD_SCIENCE}Tieteen tuotantoa voi lisätä rakentamalla {lowercase:link(PROJECT_ARCHIVE_1,13)} ja kouluttamalla {lowercase:link(CONCEPT_SPECIALIST,13)} kaupungeissasi. Myös lait kuten {lowercase:link(LAW_CENTRALIZATION)} ja jotkin uskonnolliset {lowercase:link(CONCEPT_THEOLOGY,11)} voivat auttaa tuottamaan enemmän {YIELD_SCIENCE}tiedettä. Myös {lowercase:link(CONCEPT_COURT,1)} jäsenet, joilla on korkea {lowercase:link(RATING_WISDOM)}, lisäävät {YIELD_SCIENCE}tieteen tuotantoa.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_MONEY</zType>
@@ -121,7 +121,7 @@ Suvut, jotka ovat {lowercase:link(FAMILYCLASS_CHAMPIONS)}, {lowercase:link(FAMIL
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_IRON_HELP</zType>
-		<fi>Tärkein {YIELD_IRON}raudan lähde ovat {lowercase:link(IMPROVEMENT_MINE,11)}, jotka tuottavat eniten luonnonvaran {lowercase:link(RESOURCE_ORE)} päällä ja {lowercase:link(HEIGHT_HILL,14)}. {YIELD_IRON}Rautaa tarvitaan monien sotilasyksiköiden, kuten {lowercase:link(UNIT_WARRIOR,12)} ja {lowercase:link(UNIT_AXEMAN,12)}, rakentamiseen. Nämä tarvitsevat myös joka vuorolla hieman {YIELD_IRON}rautaa ylläpitoon. {TEXT_YIELD_DEFICIT_HELP}</fi>
+		<fi>Tärkein {YIELD_IRON}raudan lähde ovat {lowercase:link(IMPROVEMENT_MINE,11)}, jotka tuottavat eniten luonnonvaran {lowercase:link(RESOURCE_ORE)} päällä ja {lowercase:link(HEIGHT_HILL,17)}. {YIELD_IRON}Rautaa tarvitaan monien sotilasyksiköiden, kuten {lowercase:link(UNIT_WARRIOR,12)} ja {lowercase:link(UNIT_AXEMAN,12)}, rakentamiseen. Nämä tarvitsevat myös joka vuorolla hieman {YIELD_IRON}rautaa ylläpitoon. {TEXT_YIELD_DEFICIT_HELP}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_YIELD_STONE</zType>

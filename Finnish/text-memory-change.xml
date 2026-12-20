@@ -55,7 +55,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYTRIBE_ATTACKED_SETTLEMENT</zType>
-		<fi>Hyökkäsi paikkojihimme</fi>
+		<fi>Hyökkäsi paikkoihimme</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYTRIBE_ATTACKED_ENEMY</zType>
@@ -963,7 +963,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYCHARACTER_ASSASSINATE_FAIL</zType>
-		<fi>Yritti link(MISSION_ASSASSINATE,1) minut</fi>
+		<fi>Yritti salamurhata minut</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYCHARACTER_MATCH_PREVENT</zType>
@@ -1711,7 +1711,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYCHARACTER_INTIMIDATE_FAIL</zType>
-		<fi>Yritti link(MISSION_INTIMIDATE,1) minut</fi>
+		<fi>Yritti uhkailla minua</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYCHARACTER_LEAD_DELEGATION</zType>
@@ -2463,7 +2463,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYFAMILY_DEFIED_BARBARIAN</zType>
-		<fi>Uhmassa barbaarien hallitsijaa vastaan</fi>
+		<fi>Uhmasi barbaarien hallitsijaa</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYFAMILY_ALLIED_WITH_BARBARIAN</zType>

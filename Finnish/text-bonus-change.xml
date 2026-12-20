@@ -43,19 +43,19 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_FINISHED_WONDER_WEAK</zType>
-		<fi>Rakensin {lowercase:link(CULTURE_WEAK)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
+		<fi>Rakensin {lowercase:link(CULTURE_WEAK,1)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_FINISHED_WONDER_DEVELOPING</zType>
-		<fi>Rakensin {lowercase:link(CULTURE_DEVELOPING)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
+		<fi>Rakensin {lowercase:link(CULTURE_DEVELOPING,1)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_FINISHED_WONDER_STRONG</zType>
-		<fi>Rakensin {lowercase:link(CULTURE_STRONG)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
+		<fi>Rakensin {lowercase:link(CULTURE_STRONG,1)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_FINISHED_WONDER_LEGENDARY</zType>
-		<fi>Rakensin {lowercase:link(CULTURE_LEGENDARY)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
+		<fi>Rakensin {lowercase:link(CULTURE_LEGENDARY,1)} {lowercase:link(CONCEPT_WONDER,1)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_INSPIRED_BY_WONDER</zType>
@@ -1075,7 +1075,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_EVENTOPTION_WINNING_FAVOR_OPTION_2_CHARACTER_2</zType>
-		<fi>Uhkaisin sukua</fi>
+		<fi>Uhkasin sukua</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_EVENTOPTION_WINNING_FAVOR_OPTION_0_PLOTTING_AGAINST</zType>
@@ -1615,7 +1615,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_EVENTOPTION_RELATIONSHIP_YOUR_SPOUSES_WEDDING_OPTION_2_CHARACTER_0</zType>
-		<fi>Loukkaisin vieraan maan hallitsijaa tämän hääpäivänä</fi>
+		<fi>Loukkasin vieraan maan hallitsijaa tämän hääpäivänä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_BYPASSED_RIGHTFUL_HEIR</zType>
