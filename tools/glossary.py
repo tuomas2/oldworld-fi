@@ -4,6 +4,8 @@
 Usage:
   .venv/bin/python tools/glossary.py generate   # fill the forms column (needs uralicNLP)
   python3 tools/glossary.py apply                # write glossary terms into translations/fi
+  (generate/apply take --only batch.tsv: restrict to that batch; the full run
+   overwrites later PO fixes such as capitalisation, so use --only for new terms)
   python3 tools/glossary.py review > docs/glossary-review.md
   python3 tools/glossary.py add batch.tsv        # merge ztype<TAB>fi<TAB>notes[<TAB>layout]
 
@@ -354,11 +356,25 @@ def generate_forms(fi, layout):
     return "~".join(forms), missing
 
 
-def cmd_generate():
+def only_keys(argv):
+    """`--only batch.tsv` limits generate/apply to the ztypes of that batch.
+
+    The full commands regenerate/overwrite every term; later fixes made directly in
+    the PO files (capitalisation, lowercase wraps) are then lost. Use --only for
+    new batches.
+    """
+    if "--only" not in argv:
+        return None
+    path = argv[argv.index("--only") + 1]
+    with open(path, encoding="utf-8") as fh:
+        return {line.split("\t")[0].strip() for line in fh if line.strip()}
+
+
+def cmd_generate(only=None):
     rows = read_terms()
     problems = 0
     for r in rows:
-        if r.get("locked") == "1":
+        if r.get("locked") == "1" or (only is not None and r["ztype"] not in only):
             continue
         forms, missing = generate_forms(r["fi"], r.get("layout") or "noun")
         r["forms"] = forms
@@ -374,9 +390,10 @@ def cmd_generate():
 # Apply to PO files and review table
 # ---------------------------------------------------------------------------
 
-def cmd_apply():
+def cmd_apply(only=None):
     rows = read_terms()
-    by_type = {r["ztype"]: r for r in rows if r.get("forms") or r.get("fi")}
+    by_type = {r["ztype"]: r for r in rows if (r.get("forms") or r.get("fi"))
+               and (only is None or r["ztype"] in only)}
     changed = 0
     for path in sorted(os.listdir(ow.PO_DIR)):
         full = os.path.join(ow.PO_DIR, path)
@@ -466,9 +483,9 @@ def main():
         cmd_add(sys.argv[2])
         return
     if cmd == "generate":
-        cmd_generate()
+        cmd_generate(only_keys(sys.argv))
     elif cmd == "apply":
-        cmd_apply()
+        cmd_apply(only_keys(sys.argv))
     elif cmd == "review":
         cmd_review()
     else:

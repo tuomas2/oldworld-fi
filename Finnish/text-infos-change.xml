@@ -1627,11 +1627,11 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_GOAL_TWO_HEAVY_CHARIOT</zType>
-		<fi>Omista kaksi link(UNIT_HITTITE_CHARIOT_1,2)</fi>
+		<fi>Omista kaksi {lowercase:link(UNIT_HITTITE_CHARIOT_1,2)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GOAL_TWO_THREE_MAN_CHARIOT</zType>
-		<fi>Omista kaksi link(UNIT_HITTITE_CHARIOT_2,2)</fi>
+		<fi>Omista kaksi {lowercase:link(UNIT_HITTITE_CHARIOT_2,2)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_GOAL_TWO_COURTIERS</zType>

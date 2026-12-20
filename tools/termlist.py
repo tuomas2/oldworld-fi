@@ -48,7 +48,7 @@ def candidates():
                 continue
             if ctx.endswith("_F") and en_of.get(ctx[:-2]) == en:
                 continue  # twin, gets the base translation
-            if po_name in GROUP_FILES and "~" in en:
+            if re.sub(r"-(btt|sap|wog|eoti|hittite(-2)?|wd)(?=\.po$)", "", po_name) in GROUP_FILES and "~" in en:
                 layout = "group"
             elif ctx in targets or "~" in en:
                 layout = "noun"

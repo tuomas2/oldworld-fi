@@ -2821,19 +2821,19 @@ Jos olet tutkinut teknologian {lowercase:link(TECH_PORTCULLIS)} ja hovissasi on 
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_CHANCELLOR</zType>
 		<fi>Voit käyttää {lowercase:link(COUNCIL_CHANCELLOR,2)} valtakuntasi hallintaan erityisten tehtävien avulla. Valitse {lowercase:link(COUNCIL_CHANCELLOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa.
 
-link(COUNCIL_CHANCELLOR) voi antaa link(MISSION_FAMILY_GIFT,1) parantaakseen suhteita vaikutusvaltaisiin {lowercase:link(CONCEPT_FAMILY,13)}, vähentää {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,2)} tehtävällä link(MISSION_PACIFY_CITY) ja jopa suorittaa tehtävän link(MISSION_IMPRISON) hankalille henkilöille!
+link(COUNCIL_CHANCELLOR) voi antaa link(MISSION_FAMILY_GIFT) parantaakseen suhteita vaikutusvaltaisiin {lowercase:link(CONCEPT_FAMILY,13)}, vähentää {YIELD_DISCONTENT}{lowercase:link(YIELD_DISCONTENT,2)} tehtävällä link(MISSION_PACIFY_CITY) ja jopa suorittaa tehtävän link(MISSION_IMPRISON) hankalille henkilöille!
 	
 Jos olet tutkinut teknologian {lowercase:link(TECH_SPOKED_WHEEL)} ja hovissasi on sopiva ehdokas, jolla on ominaisuus {lowercase:link(TRAIT_ZEALOT_ARCHETYPE)}, {lowercase:link(TRAIT_JUDGE_ARCHETYPE)} tai {lowercase:link(TRAIT_BUILDER_ARCHETYPE)}, voit nimittää {lowercase:link(COUNCIL_CHANCELLOR,1)} ruudun oikeassa yläkulmassa olevalla hehkuvalla sulkakynäkuvakkeella icon(COUNCIL_CHANCELLOR).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_AMBASSADOR</zType>
-		<fi>Voit käyttää {lowercase:link(COUNCIL_AMBASSADOR,2)} diplomaattisiin tehtäviin. Valitse {lowercase:link(COUNCIL_AMBASSADOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa. link(COUNCIL_AMBASSADOR) voi solmia {lowercase:link(DIPLOMACY_PEACE,1)} {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} kanssa, perustaa {lowercase:link(MISSION_TRADE_MISSION,1)}, tarjota ja vaatia tribuuttia ja paljon muuta!	
+		<fi>Voit käyttää {lowercase:link(COUNCIL_AMBASSADOR,2)} diplomaattisiin tehtäviin. Valitse {lowercase:link(COUNCIL_AMBASSADOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissään olevat toimet alla olevassa paneelissa. link(COUNCIL_AMBASSADOR) voi solmia {lowercase:link(DIPLOMACY_PEACE,1)} {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} kanssa, perustaa {lowercase:link(MISSION_TRADE_MISSION)}, tarjota ja vaatia tribuuttia ja paljon muuta!	
 	
 Kun olet tutkinut teknologian {lowercase:link(TECH_ARISTOCRACY)} ja hovissasi on sopiva ehdokas, jolla on ominaisuus {lowercase:link(TRAIT_ORATOR_ARCHETYPE)}, {lowercase:link(TRAIT_DIPLOMAT_ARCHETYPE)} tai {lowercase:link(TRAIT_COMMANDER_ARCHETYPE)}, voit nimittää {lowercase:link(COUNCIL_AMBASSADOR,1)} ruudun oikeassa yläkulmassa olevalla hehkuvalla käärökuvakkeella icon(COUNCIL_AMBASSADOR).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_HELPTEXT_LINK_HELP_TUTORIAL_GRAND_VIZIER</zType>
-		<fi>link(COUNCIL_GRAND_VIZIER) on erityisvirka, jolla on valtavasti valtaa kaupunkiesi hallinnossa. link(TRAIT_RISING_STAR) omaa virkaan tarvittavan poliittisen vallan, samoin jokainen riittävän link(TRAIT_POWER_HUNGRY) henkilö. Kun virassa on link(COUNCIL_GRAND_VIZIER), et voi itse hallita tuotantoa kaupungeissa, joissa ei ole {lowercase:link(CONCEPT_GOVERNOR,2)}. Virkaan kelpaavat henkilöt eivät myöskään luovu tällaisesta vallasta helposti. 
+		<fi>link(COUNCIL_GRAND_VIZIER) on erityisvirka, jolla on valtavasti valtaa kaupunkiesi hallinnossa. link(TRAIT_RISING_STAR) omaa virkaan tarvittavan poliittisen vallan, samoin jokainen riittävän {lowercase:link(TRAIT_POWER_HUNGRY)} henkilö. Kun virassa on link(COUNCIL_GRAND_VIZIER), et voi itse hallita tuotantoa kaupungeissa, joissa ei ole {lowercase:link(CONCEPT_GOVERNOR,2)}. Virkaan kelpaavat henkilöt eivät myöskään luovu tällaisesta vallasta helposti. 
 		
 Toisaalta link(COUNCIL_GRAND_VIZIER) voi tuoda merkittäviä etuja hallinnoimilleen kaupungeille. Kuten käskynhaltijoillakin, edut perustuvat suurvisiirin {lowercase:link(CONCEPT_RATING,16)} ja ominaisuuksiin.
 	 </fi>

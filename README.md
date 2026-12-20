@@ -2,13 +2,13 @@
 
 Suomenkielinen käännösmodi Mohawk Gamesin strategiapeliin [*Old World*](https://store.steampowered.com/app/597180/Old_World/) (peruspeli).
 
-*Finnish translation mod for Old World (base game). English summary at the end.*
+*Finnish translation mod for Old World (base game and DLCs). English summary at the end.*
 
 ## Tila
 
-* Kaikki peruspelin tekstit käännetty: noin 31 000 tekstiriviä, noin 340 000 englanninkielistä sanaa.
+* Peruspelin ja kaikkien lisäosien tekstit käännetty: noin 38 800 tekstiriviä. Lisäosien käännös näkyy vain, jos omistat lisäosan.
 * Nimet (kaupungit, joet, vuoret, kansat, henkilöt) taipuvat suomen 11 sijamuodossa, ja lauseet käyttävät oikeita sijamuotoja (*Ateenassa*, *Rooman kanssa*).
-* Lisäosat (DLC) ja tutoriaaliskenaariot eivät ole mukana. Tutoriaaleja ei voi kääntää, koska peli ei lataa käännösmodeja skenaarioissa.
+* Tutoriaali- ja historialliset skenaariot jäävät englanniksi, koska peli ei lataa käännösmodeja skenaarioissa.
 * Käännös on tehty tekoälyavusteisesti (sanasto ja kielioppi käsin suunniteltu, massakäännös kielimalleilla, automaattiset tarkistukset ja korjauskierrokset). Tarinateksteissä voi olla kömpelöitä lauseita – palaute on tervetullutta.
 
 ## Asennus
@@ -47,4 +47,4 @@ Työkalut tarvitsevat pelin `Reference`-kansion (pelin asennuksesta) polkuun `so
 
 ## English
 
-Unofficial Finnish translation of *Old World* (base game, ~31,000 strings) with full Finnish case inflection of names and terms. AI-assisted: hand-designed glossary and grammar, bulk translation by language models, automated lint and review passes. Install the `Finnish` folder into `<user folder>/OldWorld/Translations/` and pick **Suomi** in the options. Translation under CC BY 4.0, tools under MIT. Issues and corrections welcome.
+Unofficial Finnish translation of *Old World* (base game and all DLCs, ~38,800 strings) with full Finnish case inflection of names and terms. AI-assisted: hand-designed glossary and grammar, bulk translation by language models, automated lint and review passes. Install the `Finnish` folder into `<user folder>/OldWorld/Translations/` and pick **Suomi** in the options. Translation under CC BY 4.0, tools under MIT. Issues and corrections welcome.

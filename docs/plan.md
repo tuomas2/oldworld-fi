@@ -188,3 +188,17 @@ enable it in Mods -> Translations, choose Suomi in Options. (Windows:
   ways that clash with case endings. Mitigation: phase 3 tests in game.
 * Machine translation quality in events. Mitigation: glossary, style guide,
   review pass, user samples; mod can ship with events partly in English.
+
+## 11c. Playtest fixes, grammar passes and DLC (2026-12-20)
+
+* Playtest fixes (maineikas, karttatyyppi, imperative objects, opinion duration).
+* Grammar pass A (UI/help/terms, 177 fixes) and B (stories, 302 fixes) by sonnet
+  proofreaders; 662 `henkilö {CHARACTER}` appositions replaced by inflected names
+  (check.py lints the apposition now).
+* Q32: all DLC texts in scope (7,777 entries): glossary batches 13-14, 209 names,
+  chunks SD01-SD07 (sol) and TD01-TD02 (terra), grammar pass C (157 fixes).
+  English keys that pack two concepts (Coalition~Supremacy, Family Control~Control)
+  use 0-10 / 11-21 in Finnish.
+* `glossary.py generate/apply` must be run with `--only batch.tsv`: a full run
+  overwrites later PO fixes.
+* Total 38,750 translated entries, check.py 0 errors.

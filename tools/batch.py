@@ -38,13 +38,28 @@ INFOS = os.path.join(ow.ROOT, "source", "Reference", "XML", "Infos")
 # Routing decided by the user (Q18 b): stories and short flavour lists go to the
 # cheap model, rules / UI / descriptions to the standard model. Proper names
 # (tier 4) are done by the generator in the main session and are not batched.
-SOL_FILES = {
-    "text-eventStory.po", "text-eventOption.po", "text-eventStoryTitle.po",
-    "text-project-event.po", "text-memory.po", "text-achievement.po",
-    "text-achievementTitle.po", "text-audio.po",
+SOL_BASES = {
+    "eventStory", "eventOption", "eventStoryTitle", "project-event", "memory",
+    "achievement", "achievementTitle", "audio", "calamities-events",
+    "wonders-dynasties-events",
 }
-EVENT_FILES = ["text-eventStoryTitle.po", "text-eventStory.po", "text-eventOption.po"]
-EXCLUDED_FILES = {"text-name.po", "text-cityName.po", "text-mapElementNames.po"}
+EVENT_BASES = ["eventStoryTitle", "eventStory", "eventOption"]
+EXCLUDED_BASES = {"name", "cityName", "mapElementNames"}
+
+
+def po_base(fname):
+    """'text-eventStory-btt.po' -> 'eventStory' (DLC marker stripped)."""
+    return ow.classify(fname[:-len(".po")] + ".xml")[1]
+
+
+def is_sol(fname):
+    return po_base(fname) in SOL_BASES
+
+
+def event_files(all_po):
+    return [f for b in EVENT_BASES for f in sorted(all_po) if po_base(f) == b]
+
+
 # Glossary categories that are not game concepts in running text.
 SKIP_EN_MATCH = (r"TEXT_(HOTKEY|DIFFICULTY|MAPSIZE|MAPCLASS|COOLDOWN|TERRAIN_TARGET|STAT|"
                  r"COLORCLASS|VICTORYPOINT|DEVELOPMENT|UNITCYCLE|SUBJECTCLASS|"
@@ -67,17 +82,22 @@ def todo(e):
 
 def event_groups(all_po):
     """Story groups: title, text and option texts of one event, in XML order."""
-    keys = {f: {e.ctx for e in all_po[f] if todo(e)} for f in EVENT_FILES}
+    files = event_files(all_po)
+    keys = {f: {e.ctx for e in all_po[f] if todo(e)} for f in files}
     where = {k: f for f, ks in keys.items() for k in ks}
     taken = set()
     groups = []
 
     options = {}
-    for entry in ET.parse(os.path.join(INFOS, "eventOption.xml")).getroot().findall("Entry"):
-        texts = [entry.findtext(t) for t in ("Text", "HelpText")]
-        options[(entry.findtext("zType") or "").strip()] = [t.strip() for t in texts if t]
+    for path in sorted(glob.glob(os.path.join(INFOS, "eventOption*.xml"))):
+        for entry in ET.parse(path).getroot().findall("Entry"):
+            texts = [entry.findtext(t) for t in ("Text", "HelpText")]
+            options[(entry.findtext("zType") or "").strip()] = [t.strip() for t in texts if t]
 
-    for entry in ET.parse(os.path.join(INFOS, "eventStory.xml")).getroot().findall("Entry"):
+    stories = []
+    for path in sorted(glob.glob(os.path.join(INFOS, "eventStory*.xml"))):
+        stories += ET.parse(path).getroot().findall("Entry")
+    for entry in stories:
         texts = [entry.findtext(t) for t in ("Name", "Text", "TutorialText")]
         opts = entry.find("aeOptions")
         if opts is not None:
@@ -92,7 +112,7 @@ def event_groups(all_po):
         if group:
             groups.append(group)
     # Leftovers (texts used only by code or other files) in file order.
-    for f in EVENT_FILES:
+    for f in files:
         rest = [(f, e.ctx) for e in all_po[f] if todo(e) and e.ctx not in taken]
         for i in range(0, len(rest), 40):
             groups.append(rest[i:i + 40])
@@ -120,14 +140,16 @@ def cmd_plan(args):
     routes = {"sol": [], "terra": []}
     routes["sol"] += event_groups(all_po)
     for f in sorted(all_po):
-        if f in EXCLUDED_FILES or f in EVENT_FILES:
+        if po_base(f) in EXCLUDED_BASES or po_base(f) in EVENT_BASES:
             continue
-        route = "sol" if f in SOL_FILES else "terra"
+        if f.startswith("text-learnToPlay"):
+            continue
+        route = "sol" if is_sol(f) else "terra"
         routes[route] += file_groups(all_po, f)
 
     rows = []
     for route, groups in routes.items():
-        prefix = "S" if route == "sol" else "T"
+        prefix = ("S" if route == "sol" else "T") + args.tag
         n, size = 1, 0
         for g in groups:
             w = sum(words(text[k]) for k in g)
@@ -370,7 +392,7 @@ def cmd_rework(args):
                        if c.startswith("check-ignore:")]
             errs = [m for lvl, m in check.check_entry(e, ctx["form_counts"], ctx["glossary"], f, ctx["keys"])
                     if lvl == "error" and not any(m.startswith(i) for i in ignored)]
-            review = (args.group_adjectives and f in SOL_FILES and GROUP_ADJ.search(e.msgstr)
+            review = (args.group_adjectives and is_sol(f) and GROUP_ADJ.search(e.msgstr)
                       and e.ctx not in exclude)
             if not errs and not review:
                 continue
@@ -424,7 +446,8 @@ def cmd_status(args):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("plan")
+    p = sub.add_parser("plan")
+    p.add_argument("--tag", default="", help="chunk name infix, e.g. D -> SD01, TD01")
     sub.add_parser("status")
     p = sub.add_parser("next")
     p.add_argument("chunk")

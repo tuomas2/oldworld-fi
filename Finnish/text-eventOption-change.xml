@@ -26335,23 +26335,23 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AGENT_INSURRECTION_MISSION_NO</zType>
-		<fi>En halua lietsoa link(MISSION_INSURRECTION,2) {CITY-1,3}.</fi>
+		<fi>En halua lietsoa link(MISSION_INSURRECTION) {CITY-1,3}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AGENT_INSURRECTION_MISSION_YES</zType>
-		<fi>Annamme {CHARACTER-0,8} tehtäväksi lietsoa link(MISSION_INSURRECTION,2) hänen {lowercase:link(CONCEPT_AGENT_NETWORK,1)} kautta {CITY-1,3}.</fi>
+		<fi>Annamme {CHARACTER-0,8} tehtäväksi lietsoa link(MISSION_INSURRECTION) hänen {lowercase:link(CONCEPT_AGENT_NETWORK,1)} kautta {CITY-1,3}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AGENT_TREACHERY_MISSION_NO</zType>
-		<fi>En halua turvautua link(MISSION_TREACHERY,5) {CITY-1,3}.</fi>
+		<fi>En halua turvautua link(MISSION_TREACHERY) {CITY-1,3}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AGENT_TREACHERY_MISSION_YES</zType>
-		<fi>Annamme {CHARACTER-0,8} tehtäväksi toteuttaa link(MISSION_TREACHERY,2) hänen {lowercase:link(CONCEPT_AGENT_NETWORK,1)} kautta {CITY-1,3}.</fi>
+		<fi>Annamme {CHARACTER-0,8} tehtäväksi toteuttaa link(MISSION_TREACHERY) hänen {lowercase:link(CONCEPT_AGENT_NETWORK,1)} kautta {CITY-1,3}.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AMBASSADOR_TRADE_MISSION_YES</zType>
-		<fi>Haluan vahvistaa diplomaattisia suhteita {lowercase:link(MISSION_TRADE_MISSION,1)} avulla.</fi>
+		<fi>Haluan vahvistaa diplomaattisia suhteita {lowercase:link(MISSION_TRADE_MISSION)} avulla.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AMBASSADOR_TRIBE_PEACE_MISSION_YES</zType>
@@ -26367,7 +26367,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AMBASSADOR_HIGH_SYNOD_MISSION_YES</zType>
-		<fi>Haluan parantaa suhteita {RELIGION-0,23} kanssa link(MISSION_HIGH_SYNOD,1) tehtävällä.</fi>
+		<fi>Haluan parantaa suhteita {RELIGION-0,23} kanssa link(MISSION_HIGH_SYNOD) tehtävällä.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTOPTION_AMBASSADOR_HIGH_SYNOD_MISSION_NO</zType>

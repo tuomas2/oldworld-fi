@@ -83,7 +83,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_PROPAGANDA</zType>
-		<fi>Propaganda</fi>
+		<fi>Propaganda~Propagandan~Propagandaa~Propagandassa~Propagandasta~Propagandaan~Propagandalla~Propagandalta~Propagandalle~Propagandana~Propagandaksi~Propagandat~Propagandojen~Propagandoja~Propagandoissa~Propagandoista~Propagandoihin~Propagandoilla~Propagandoilta~Propagandoille~Propagandoina~Propagandoiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_CHILD_LABOR</zType>
@@ -107,7 +107,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_GLADIATORS</zType>
-		<fi>Gladiaattorit</fi>
+		<fi>Gladiaattorit~Gladiaattorien~Gladiaattoreja~Gladiaattoreissa~Gladiaattoreista~Gladiaattoreihin~Gladiaattoreilla~Gladiaattoreilta~Gladiaattoreille~Gladiaattoreina~Gladiaattoreiksi~Gladiaattorit~Gladiaattorien~Gladiaattoreja~Gladiaattoreissa~Gladiaattoreista~Gladiaattoreihin~Gladiaattoreilla~Gladiaattoreilta~Gladiaattoreille~Gladiaattoreina~Gladiaattoreiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_PLAYS</zType>
@@ -147,7 +147,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_FOREIGN_FIGHTERS</zType>
-		<fi>Ulkomaiset taistelijat</fi>
+		<fi>Ulkomaiset taistelijat~Ulkomaisten taistelijoiden~Ulkomaisia taistelijoita~Ulkomaisissa taistelijoissa~Ulkomaisista taistelijoista~Ulkomaisiin taistelijoihin~Ulkomaisilla taistelijoilla~Ulkomaisilta taistelijoilta~Ulkomaisille taistelijoille~Ulkomaisina taistelijoina~Ulkomaisiksi taistelijoiksi~Ulkomaiset taistelijat~Ulkomaisten taistelijoiden~Ulkomaisia taistelijoita~Ulkomaisissa taistelijoissa~Ulkomaisista taistelijoista~Ulkomaisiin taistelijoihin~Ulkomaisilla taistelijoilla~Ulkomaisilta taistelijoilta~Ulkomaisille taistelijoille~Ulkomaisina taistelijoina~Ulkomaisiksi taistelijoiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_WAR_COUNCIL</zType>
@@ -239,7 +239,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_LABYRINTH</zType>
-		<fi>Labyrintti</fi>
+		<fi>Labyrintti~Labyrintin~Labyrinttiä~Labyrintissä~Labyrintistä~Labyrinttiin~Labyrintillä~Labyrintiltä~Labyrintille~Labyrinttinä~Labyrintiksi~Labyrintit~Labyrinttien~Labyrinttejä~Labyrinteissä~Labyrinteistä~Labyrintteihin~Labyrinteillä~Labyrinteiltä~Labyrinteille~Labyrintteinä~Labyrinteiksi</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_PROJECT_WORK_OF_ART</zType>

@@ -12,14 +12,22 @@ Indusjoki -> Indusjoen, Rio Grande -joki -> Rio Grande -joen.
 """
 
 import csv
+import glob
 import os
 import re
 import sys
 
 import owtext as ow
 
-FILES = ["text-name.po", "text-cityName.po", "text-mapElementNames.po"]
-MAP_FILE = "text-mapElementNames.po"
+BASES = ("text-name", "text-cityName", "text-mapElementNames")
+# Base-game files plus their DLC variants (text-name-wd.po, ...).
+FILES = sorted(os.path.basename(p) for b in BASES
+               for p in glob.glob(os.path.join(ow.PO_DIR, b + "*.po"))
+               if re.fullmatch(re.escape(b) + r"(-[a-z0-9-]+)?\.po", os.path.basename(p)))
+
+
+def is_map(f):
+    return f.startswith("text-mapElementNames")
 PROPOSALS = os.path.join(ow.ROOT, "work", "names", "proposals.tsv")
 CASES = ["Nom", "Gen", "Par", "Ine", "Ela", "Ill", "Ade", "Abl", "All", "Ess", "Tra"]
 
@@ -138,7 +146,7 @@ def cmd_propose():
         for e in ow.read_po(os.path.join(ow.PO_DIR, f))[1]:
             if e.obsolete or e.msgstr or not e.msgid.strip():
                 continue
-            if f == MAP_FILE:
+            if is_map(f):
                 fi, rule = propose_map(e.msgid, g)
             else:
                 fi, rule = e.msgid, "keep"
@@ -166,7 +174,7 @@ def cmd_apply():
             r = items.get(e.ctx)
             if not r or e.obsolete or not r["fi"].strip():
                 continue
-            e.msgstr = "~".join(name_paradigm(r["fi"].strip(), f == MAP_FILE))
+            e.msgstr = "~".join(name_paradigm(r["fi"].strip(), is_map(f)))
             done += 1
         ow.write_po(path, entries, header)
     print(f"applied {done} name paradigms")

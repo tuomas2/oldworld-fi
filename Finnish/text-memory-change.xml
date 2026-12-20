@@ -3215,11 +3215,11 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYFAMILY_HIGH_SYNOD_SUCCESS</zType>
-		<fi>Järjesti onnistuneen link(MISSION_HIGH_SYNOD,1)</fi>
+		<fi>Järjesti onnistuneen link(MISSION_HIGH_SYNOD)</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYFAMILY_HIGH_SYNOD_FAILURE</zType>
-		<fi>Piti epäonnistuneen link(MISSION_HIGH_SYNOD,1)</fi>
+		<fi>Piti epäonnistuneen link(MISSION_HIGH_SYNOD)</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_MEMORYRELIGION_MADE_OFFERINGS</zType>

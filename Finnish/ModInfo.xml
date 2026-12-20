@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <ModInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <displayName>Suomi (Finnish Translation)</displayName>
-  <description>Suomenkielinen käännös (beta): kaikki peruspelin tekstit, nimet ja termit taivutettuina. Tekoälyavusteinen käännös – palaute: github.com/tuomas2/oldworld-fi. / Finnish translation (beta) of the base game, AI-assisted.</description>
+  <description>Suomenkielinen käännös (beta): peruspeli ja kaikki lisäosat, nimet ja termit taivutettuina. Tekoälyavusteinen käännös – palaute: github.com/tuomas2/oldworld-fi. / Finnish translation (beta) of the base game and all DLCs, AI-assisted.</description>
   <author>oldworld-fi</author>
   <modversion>0.9.0</modversion>
   <tags />

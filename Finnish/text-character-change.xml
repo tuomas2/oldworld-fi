@@ -110,6 +110,10 @@
 		<fi>Oligarkki~Oligarkin~Oligarkkia~Oligarkissa~Oligarkista~Oligarkkiin~Oligarkilla~Oligarkilta~Oligarkille~Oligarkkina~Oligarkiksi~Oligarkit~Oligarkkien~Oligarkkeja~Oligarkeissa~Oligarkeista~Oligarkkeihin~Oligarkeilla~Oligarkeilta~Oligarkeille~Oligarkkeina~Oligarkeiksi</fi>
 	</Entry>
 	<Entry>
+		<zType>TEXT_CHARACTER_POSSESSIVE_SUFFIX</zType>
+		<fi>:n</fi>
+	</Entry>
+	<Entry>
 		<zType>TEXT_CHARACTER_TITLE_OLIGARCH_F</zType>
 		<fi>Oligarkki~Oligarkin~Oligarkkia~Oligarkissa~Oligarkista~Oligarkkiin~Oligarkilla~Oligarkilta~Oligarkille~Oligarkkina~Oligarkiksi~Oligarkit~Oligarkkien~Oligarkkeja~Oligarkeissa~Oligarkeista~Oligarkkeihin~Oligarkeilla~Oligarkeilta~Oligarkeille~Oligarkkeina~Oligarkeiksi</fi>
 	</Entry>

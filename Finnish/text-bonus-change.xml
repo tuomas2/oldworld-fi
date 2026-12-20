@@ -1795,7 +1795,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_EVENTOPTION_GLADIATOR_GAMES_SOLDIER</zType>
-		<fi>Koulutin henkilökohtaisesti kohortillisen link(PROJECT_GLADIATORS,13)</fi>
+		<fi>Koulutin henkilökohtaisesti kohortillisen {lowercase:link(PROJECT_GLADIATORS,13)}</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_BONUS_EVENTOPTION_THE_OLYMPIAD_SPEECH</zType>

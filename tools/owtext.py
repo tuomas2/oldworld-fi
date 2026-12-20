@@ -101,11 +101,11 @@ TUTORIAL_GLOB = os.path.join(ROOT, "source", "Reference", "XML", "Mods", "LearnT
 
 
 def in_scope_files(src=SOURCE_DIR):
-    """Base-game files that are translated (tier 1-4), plus the tutorial scenarios."""
+    """Base-game and DLC files that are translated (tier 1-4), plus the tutorial scenarios."""
     out = []
     for path in source_files(src):
         dlc, _, tier = classify(os.path.basename(path))
-        if dlc == "base" and tier != 0:
+        if tier != 0:  # DLC included since Q32 (2026-12-20)
             out.append(path)
     if src == SOURCE_DIR:
         out += sorted(glob.glob(TUTORIAL_GLOB))

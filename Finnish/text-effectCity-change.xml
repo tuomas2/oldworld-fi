@@ -527,7 +527,7 @@
 	</Entry>
 	<Entry>
 		<zType>TEXT_EFFECTCITY_STELE_2_SAGES</zType>
-		<fi>link(YIELD_CULTURE)lisä</fi>
+		<fi>Link(YIELD_CULTURE)lisä</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EFFECTCITY_STELE_3_SAGES</zType>

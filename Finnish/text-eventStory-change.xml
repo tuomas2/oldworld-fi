@@ -672,31 +672,31 @@ Hän on laatinut teknologista vakoilua koskevan suunnitelman kuroakseen umpeen {
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_SUSPICIOUS_OF_NEIGHBOR</zType>
-		<fi>{sentencecase:{CHARACTER-3}} on alkanut epäillä {PLAYER-2,23} johtajaa {CHARACTER-SHORT-1,2}. {CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_INFILTRATE,1) tehtävälle selvittämään, mitä tämä suunnittelee.
+		<fi>{sentencecase:{CHARACTER-3}} on alkanut epäillä {PLAYER-2,23} johtajaa {CHARACTER-SHORT-1,2}. {CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_INFILTRATE) tehtävälle selvittämään, mitä tämä suunnittelee.
 
 Siunauksellasi {CHARACTER-4} on valmis suorittamaan tehtävän.	</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_PLOTTING_AGAINST_NEIGHBOR</zType>
-		<fi>{sentencecase:{CHARACTER-3}} juonittelee {PLAYER-2,23} johtajaa {CHARACTER-SHORT-1,2} vastaan ja haluaa apuamme hankkeisiinsa. {CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_SLANDER,1) tehtävälle tuhoamaan {CHARACTER-SHORT-1,1} maineen.
+		<fi>{sentencecase:{CHARACTER-3}} juonittelee {PLAYER-2,23} johtajaa {CHARACTER-SHORT-1,2} vastaan ja haluaa apuamme hankkeisiinsa. {CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_SLANDER) tehtävälle tuhoamaan {CHARACTER-SHORT-1,1} maineen.
 
 Lähetätkö {CHARACTER-4,1} tahraamaan {PLAYER-2,23} hyvän nimen?	</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_LEADER_PLOTTING_AGAINST_NEIGHBOR</zType>
-		<fi>Seuraat varoen {PLAYER-2,23} johtajan {CHARACTER-SHORT-1,1} mahtiasemaa. {sentencecase:{CHARACTER-3}} on tarjoutunut auttamaan sinua juonittelussa kilpailijaasi vastaan ja toteuttamaan link(MISSION_SLANDER,1) tehtävän tuhotakseen {CHARACTER-SHORT-1,1} ja hänen kansansa maineen.
+		<fi>Seuraat varoen {PLAYER-2,23} johtajan {CHARACTER-SHORT-1,1} mahtiasemaa. {sentencecase:{CHARACTER-3}} on tarjoutunut auttamaan sinua juonittelussa kilpailijaasi vastaan ja toteuttamaan link(MISSION_SLANDER) tehtävän tuhotakseen {CHARACTER-SHORT-1,1} ja hänen kansansa maineen.
 
 Lähetätkö {CHARACTER-3,1} tahraamaan {PLAYER-2,23} hyvän nimen?	</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_LEADER_VENGEFUL_AGAINST_NEIGHBOR</zType>
-		<fi>Et pidä lainkaan {CHARACTER-1,1} luonteesta. Tyytymättömyydestäsi tietoinen {CHARACTER-3} on tarjoutunut auttamaan kilpailijasi halventamisessa ja toteuttamaan link(MISSION_SLANDER,1) tehtävän tuhotakseen {CHARACTER-SHORT-1,1} ja hänen kansansa maineen.
+		<fi>Et pidä lainkaan {CHARACTER-1,1} luonteesta. Tyytymättömyydestäsi tietoinen {CHARACTER-3} on tarjoutunut auttamaan kilpailijasi halventamisessa ja toteuttamaan link(MISSION_SLANDER) tehtävän tuhotakseen {CHARACTER-SHORT-1,1} ja hänen kansansa maineen.
 
 Lähetätkö {CHARACTER-3,1} tahraamaan {PLAYER-2,23} hyvän nimen?	</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_VENGEFUL_AGAINST_NEIGHBOR</zType>
-		<fi>{sentencecase:{CHARACTER-3}} ei voi sietää {PLAYER-2,23} johtajaa {CHARACTER-SHORT-1,2}. Hän vaatii, että autamme häntä halventamaan {CHARACTER-SHORT-1,2} julkisesti. {sentencecase:{CHARACTER-3}} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_SLANDER,1) tehtävälle tuhoamaan ilkeyttään {CHARACTER-SHORT-1,1} maineen.
+		<fi>{sentencecase:{CHARACTER-3}} ei voi sietää {PLAYER-2,23} johtajaa {CHARACTER-SHORT-1,2}. Hän vaatii, että autamme häntä halventamaan {CHARACTER-SHORT-1,2} julkisesti. {sentencecase:{CHARACTER-3}} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_SLANDER) tehtävälle tuhoamaan ilkeyttään {CHARACTER-SHORT-1,1} maineen.
 
 Autatko {CHARACTER-3,2} panettelemaan {PLAYER-2,24}?	</fi>
 	</Entry>
@@ -704,14 +704,14 @@ Autatko {CHARACTER-3,2} panettelemaan {PLAYER-2,24}?	</fi>
 		<zType>TEXT_EVENTSTORY_PLOTTING_NEIGHBOR</zType>
 		<fi>{sentencecase:{CHARACTER-3}} on saanut vihiä siitä, että {CHARACTER-1} punoo juonia meitä vastaan!
 
-{CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_INFILTRATE,1) tehtävälle selvittämään, onko huhuissa perää. Siunauksellasi {CHARACTER-SHORT-4} on valmis suorittamaan tehtävän.
+{CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_INFILTRATE) tehtävälle selvittämään, onko huhuissa perää. Siunauksellasi {CHARACTER-SHORT-4} on valmis suorittamaan tehtävän.
 </fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_VENGEFUL_NEIGHBOR</zType>
 		<fi>{sentencecase:{CHARACTER-3}} on saanut selville, että {CHARACTER-1} hakee kostoa meiltä menneistä vääryyksistä!
 
-{CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_INFILTRATE,1) tehtävälle selvittämään, millaisia kostosuunnitelmia hänellä on. Siunauksellasi {CHARACTER-SHORT-4} on valmis suorittamaan tehtävän.
+{CHARACTER-SHORT-3} ehdottaa, että lähetämme {CHARACTER-4,1} link(MISSION_INFILTRATE) tehtävälle selvittämään, millaisia kostosuunnitelmia hänellä on. Siunauksellasi {CHARACTER-SHORT-4} on valmis suorittamaan tehtävän.
 </fi>
 	</Entry>
 	<Entry>
@@ -1984,7 +1984,7 @@ Nuorena karkotettuna olet palannut kotiin kosto mielessäsi ja hävittänyt vanh
 		<zType>TEXT_EVENTSTORY_START_AKSUM_MAKEDA</zType>
 		<fi>Olet {CHARACTER-SHORT-1}, joka tunnetaan taruissa Saban kuningattarena.
 
-{PLAYER-0} on kotisi, mutta vaikutusvallallasi ei ole rajoja. Päätät itse, käytätkö tehtävää link(MISSION_LEAD_DELEGATION,1) vahvistaaksesi suhteita naapureihisi vai murskaatko heidät sotavoimalla.
+{PLAYER-0} on kotisi, mutta vaikutusvallallasi ei ole rajoja. Päätät itse, käytätkö tehtävää link(MISSION_LEAD_DELEGATION) vahvistaaksesi suhteita naapureihisi vai murskaatko heidät sotavoimalla.
 
 Nuori kansakuntasi odottaa ensimmäistä käskyäsi.</fi>
 	</Entry>
@@ -10808,7 +10808,7 @@ Kun papit aloittavat rukouksensa ylimmällä tasanteella, he pyytävät siunaust
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_GLADIATOR_GAMES</zType>
-		<fi>Kun {lowercase:link(IMPROVEMENT_THEATER_3)} valmistuu {CITY-1,5}, {FAMILY-2,1} suvun johtaja {CHARACTER-SHORT-3} kannustaa meitä järjestämään kaupungissa kisat, joissa link(PROJECT_GLADIATORS) viihdyttävät kaikkia.</fi>
+		<fi>Kun {lowercase:link(IMPROVEMENT_THEATER_3)} valmistuu {CITY-1,5}, {FAMILY-2,1} suvun johtaja {CHARACTER-SHORT-3} kannustaa meitä järjestämään kaupungissa kisat, joissa {lowercase:link(PROJECT_GLADIATORS)} viihdyttävät kaikkia.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_OEDIPUS_TYRANNUS</zType>
@@ -14409,7 +14409,7 @@ Kaupunki on väkivallan vallassa, ja {PLAYER-2,24} ylimyksiä murhataan kaduilla
 		<zType>TEXT_EVENTSTORY_INSURRECTION_OUT_OF_TOUCH</zType>
 		<fi>Yhteydenpito {CHARACTER-1,1} kanssa on ollut useiden viikkojen ajan hidasta huonon sään ja viestinviejien puutteen vuoksi.
 
-Vasta tuoreimman viestin saavuttua saamme tietää totuuden: {CHARACTER-SHORT-1} on loikannut {PLAYER-2,1} hoviin. link(CONCEPT_AGENT,1) menetys vie mukanaan myös suunnitelman link(MISSION_INSURRECTION,4).</fi>
+Vasta tuoreimman viestin saavuttua saamme tietää totuuden: {CHARACTER-SHORT-1} on loikannut {PLAYER-2,1} hoviin. link(CONCEPT_AGENT,1) menetys vie mukanaan myös suunnitelman link(MISSION_INSURRECTION).</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_INSURRECTION_EAGER_PLAYER</zType>
@@ -14698,7 +14698,7 @@ Runsaalla {lowercase:link(YIELD_STONE,1)} lahjoituksella voimme lepyttää neuvo
 		<zType>TEXT_EVENTSTORY_HIGH_SYNOD_PEACE_AMONG_THE_FAITHFUL</zType>
 		<fi>{sentencecase:{CHARACTER-2}} on vieraillut {RELIGION-0,1} ylimmässä synodissa, mutta {RELIGION-0,23} neuvosto ei ole meihin kovin tyytyväinen. {sentencecase:{RELIGION-0,23}} vanhimmat haluavat rauhaa uskovien välille, mutta suhteemme {PLAYER-1,23} kanssa eivät ole kovin ystävälliset.
 
-{sentencecase:{RELIGION-0,23}} vanhimmat vaativatkin, että yritämme päästä sovintoon {PLAYER-1,23} kanssa ja lähestymme heitä link(MISSION_PLAYER_PEACE,1) tarjouksella.</fi>
+{sentencecase:{RELIGION-0,23}} vanhimmat vaativatkin, että yritämme päästä sovintoon {PLAYER-1,23} kanssa ja lähestymme heitä link(MISSION_PLAYER_PEACE) tarjouksella.</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_ORIGINAL_OWNER_UPSET</zType>
@@ -15124,13 +15124,13 @@ Jos {lowercase:link(CONCEPT_FAMILY)} on sinulle {lowercase:link(OPINIONFAMILY_AN
 		<zType>TEXT_EVENTSTORY_TUTORIAL_USE_AMBASSADOR</zType>
 		<fi>Voit käyttää {lowercase:link(COUNCIL_AMBASSADOR,2)} diplomaattisten tehtävien suorittamiseen. Valitse {lowercase:link(COUNCIL_AMBASSADOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissä olevat toimensa alla olevassa paneelissa.
 
-link(COUNCIL_AMBASSADOR) voi solmia {lowercase:link(DIPLOMACY_PEACE,1)} {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} kanssa, tehdä {lowercase:link(MISSION_TRADE_MISSION,1)}, tarjota ja vaatia veroa sekä paljon muuta!</fi>
+link(COUNCIL_AMBASSADOR) voi solmia {lowercase:link(DIPLOMACY_PEACE,1)} {lowercase:link(CONCEPT_NATION,12)} ja {lowercase:link(CONCEPT_TRIBE,12)} kanssa, tehdä {lowercase:link(MISSION_TRADE_MISSION)}, tarjota ja vaatia veroa sekä paljon muuta!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_TUTORIAL_USE_CHANCELLOR</zType>
 		<fi>Voit käyttää {lowercase:link(COUNCIL_CHANCELLOR,2)} valtakuntasi hallintaan erityisten tehtävien avulla. Valitse {lowercase:link(COUNCIL_CHANCELLOR,1)} muotokuva oikeasta yläkulmasta, niin näet hänen käytettävissä olevat toimensa alla olevassa paneelissa.
 
-link(COUNCIL_CHANCELLOR) voi antaa link(MISSION_FAMILY_GIFT,1) parantaakseen suhteita mahtaviin {lowercase:link(CONCEPT_FAMILY,16)}, vähentää {lowercase:link(YIELD_DISCONTENT,2)} tehtävällä link(MISSION_PACIFY_CITY) ja jopa suorittaa link(MISSION_IMPRISON) -tehtävän hankalille hahmoille!</fi>
+link(COUNCIL_CHANCELLOR) voi antaa link(MISSION_FAMILY_GIFT) parantaakseen suhteita mahtaviin {lowercase:link(CONCEPT_FAMILY,16)}, vähentää {lowercase:link(YIELD_DISCONTENT,2)} tehtävällä link(MISSION_PACIFY_CITY) ja jopa suorittaa link(MISSION_IMPRISON) -tehtävän hankalille hahmoille!</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_TUTORIAL_USE_SPYMASTER</zType>
@@ -15296,19 +15296,19 @@ Mitä tahdot meidän tekevän?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_AMBASSADOR_TRADE_MISSION</zType>
-		<fi>Lähettiläs {CHARACTER-SHORT-3} uskoo, että voimme vahvistaa diplomaattisia suhteitamme {PLAYER-1,23} kanssa kaupankäynnillä, ja on laatinut suunnitelman {lowercase:link(MISSION_TRADE_MISSION,4)} heidän pääkaupunkiinsa.
+		<fi>Lähettiläs {CHARACTER-SHORT-3} uskoo, että voimme vahvistaa diplomaattisia suhteitamme {PLAYER-1,23} kanssa kaupankäynnillä, ja on laatinut suunnitelman {lowercase:link(MISSION_TRADE_MISSION)} heidän pääkaupunkiinsa.
 
 Hyväksymmekö hänen suunnitelmansa kauppasopimuksen solmimiseksi?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_AMBASSADOR_HIGH_SYNOD_MISSION</zType>
-		<fi>{sentencecase:{CHARACTER-1}} uskoo, että voimme saavuttaa uskonnollisen sovun {RELIGION-0,23} kanssa kokoamalla heidän uskonnolliset johtajansa link(MISSION_HIGH_SYNOD,5).
+		<fi>{sentencecase:{CHARACTER-1}} uskoo, että voimme saavuttaa uskonnollisen sovun {RELIGION-0,23} kanssa kokoamalla heidän uskonnolliset johtajansa link(MISSION_HIGH_SYNOD).
 
 Hyväksymmekö hänen suunnitelmansa lähestyä {RELIGION-0,24}?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_HIGH_SYNOD</zType>
-		<fi>{sentencecase:{CHARACTER-1}} on käynyt {RELIGION-0,1} link(MISSION_HIGH_SYNOD,3) ja tarjonnut tukea heidän uskonnolleen. {sentencecase:{RELIGION-0,23}} neuvosto on tyytyväinen siihen, että olemme viimein tunnustaneet heidän uskonsa oikeutuksen.
+		<fi>{sentencecase:{CHARACTER-1}} on käynyt {RELIGION-0,1} link(MISSION_HIGH_SYNOD) ja tarjonnut tukea heidän uskonnolleen. {sentencecase:{RELIGION-0,23}} neuvosto on tyytyväinen siihen, että olemme viimein tunnustaneet heidän uskonsa oikeutuksen.
 
 Itse asiassa {RELIGION-0,23} johtajat näyttävät olevan vastaanottavaisia lisämielistelylle.</fi>
 	</Entry>
@@ -15340,43 +15340,43 @@ Jumalallinen valo loistaa yhä kirkkaammin!”
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_CHANCELLOR_PACIFY_CITY_MISSION</zType>
-		<fi>link(YIELD_DISCONTENT) {CITY-0,3} saattaa pian riistäytyä käsistä. {sentencecase:{CHARACTER-1}} uskoo, että voimme hillitä levottomuuksia {CITY-0,3} link(MISSION_PACIFY_CITY,1) tehtävällä.
+		<fi>link(YIELD_DISCONTENT) {CITY-0,3} saattaa pian riistäytyä käsistä. {sentencecase:{CHARACTER-1}} uskoo, että voimme hillitä levottomuuksia {CITY-0,3} link(MISSION_PACIFY_CITY) tehtävällä.
 
 Lähetämmekö {CHARACTER-1,1} kuulemaan {CITY-0,1} asukkaiden valituksia?	</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_AGENT_INSURRECTION_MISSION</zType>
-		<fi>{sentencecase:{CHARACTER-0}}, {lowercase:link(CONCEPT_AGENT)}, agenttimme {CITY-1,3}, on perustanut kaupunkiin {lowercase:link(CONCEPT_AGENT_NETWORK,1)} ja on nyt valmis suorittamaan link(MISSION_INSURRECTION,1) tehtävän.
+		<fi>{sentencecase:{CHARACTER-0}}, {lowercase:link(CONCEPT_AGENT)}, agenttimme {CITY-1,3}, on perustanut kaupunkiin {lowercase:link(CONCEPT_AGENT_NETWORK,1)} ja on nyt valmis suorittamaan link(MISSION_INSURRECTION) tehtävän.
 
-Hyväksymmekö hänen suunnitelmansa lietsoa link(MISSION_INSURRECTION,2) {CITY-1,3}?	</fi>
+Hyväksymmekö hänen suunnitelmansa lietsoa link(MISSION_INSURRECTION) {CITY-1,3}?	</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_AGENT_TREACHERY_MISSION</zType>
-		<fi>{sentencecase:{CHARACTER-0}}, {lowercase:link(CONCEPT_AGENT)}, agenttimme {CITY-1,3}, on perustanut kaupunkiin {lowercase:link(CONCEPT_AGENT_NETWORK,1)} ja on nyt valmis toteuttamaan siellä link(MISSION_TREACHERY,2)!
+		<fi>{sentencecase:{CHARACTER-0}}, {lowercase:link(CONCEPT_AGENT)}, agenttimme {CITY-1,3}, on perustanut kaupunkiin {lowercase:link(CONCEPT_AGENT_NETWORK,1)} ja on nyt valmis toteuttamaan siellä link(MISSION_TREACHERY)!
 
-Hyväksymmekö hänen suunnitelmansa heikentää {CITY-1,1} puolustusta link(MISSION_TREACHERY,1) avulla?</fi>
+Hyväksymmekö hänen suunnitelmansa heikentää {CITY-1,1} puolustusta link(MISSION_TREACHERY) avulla?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_CHANCELLOR_PACIFY_RELIGIOUS_CITY_MISSION</zType>
-		<fi>link(YIELD_DISCONTENT) {RELIGION-3,23} keskuudessa {CITY-0,3} on purkautunut väkivaltaisiksi mielenosoituksiksi! {sentencecase:{CHARACTER-1}} uskoo, että voimme hillitä uskonnollisten väkijoukkojen vihaa {CITY-0,3} link(MISSION_PACIFY_CITY,1) tehtävällä.
+		<fi>link(YIELD_DISCONTENT) {RELIGION-3,23} keskuudessa {CITY-0,3} on purkautunut väkivaltaisiksi mielenosoituksiksi! {sentencecase:{CHARACTER-1}} uskoo, että voimme hillitä uskonnollisten väkijoukkojen vihaa {CITY-0,3} link(MISSION_PACIFY_CITY) tehtävällä.
 
 Lähetämmekö {CHARACTER-1,1} käsittelemään {RELIGION-3,23} valituksia {CITY-0,3}?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_FOREIGN_TRIBE_COURTIER_PEACE_MISSION</zType>
-		<fi>{CHARACTER-SHORT-5}, {TRIBE-1,11} hovimme jäsen, haluaa kovasti laajentaa diplomaattisia suhteitamme kansaansa. Hän haluaa, että lähetämme {CHARACTER-3,1} link(MISSION_TRIBE_PEACE,1) tehtävälle {TRIBE-1,8}.
+		<fi>{CHARACTER-SHORT-5}, {TRIBE-1,11} hovimme jäsen, haluaa kovasti laajentaa diplomaattisia suhteitamme kansaansa. Hän haluaa, että lähetämme {CHARACTER-3,1} link(MISSION_TRIBE_PEACE) tehtävälle {TRIBE-1,8}.
 
 Hyväksymmekö hänen suunnitelmansa tarjota {lowercase:link(DIPLOMACY_PEACE,2)}?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_FOREIGN_NATION_COURTIER_TRADE_MISSION</zType>
-		<fi>{CHARACTER-SHORT-5}, {PLAYER-1,11} hovimme jäsen, haluaa kovasti laajentaa diplomaattisia suhteitamme kansaansa. Hän haluaa, että lähetämme {CHARACTER-3,1} {lowercase:link(MISSION_TRADE_MISSION,1)} tehtävälle {PLAYER-1,5}.
+		<fi>{CHARACTER-SHORT-5}, {PLAYER-1,11} hovimme jäsen, haluaa kovasti laajentaa diplomaattisia suhteitamme kansaansa. Hän haluaa, että lähetämme {CHARACTER-3,1} {lowercase:link(MISSION_TRADE_MISSION)} tehtävälle {PLAYER-1,5}.
 
-Hyväksymmekö hänen suunnitelmansa toteuttaa {lowercase:link(MISSION_TRADE_MISSION,1)}?</fi>
+Hyväksymmekö hänen suunnitelmansa toteuttaa {lowercase:link(MISSION_TRADE_MISSION)}?</fi>
 	</Entry>
 	<Entry>
 		<zType>TEXT_EVENTSTORY_FOREIGN_NATION_COURTIER_PEACE_MISSION</zType>
-		<fi>{CHARACTER-SHORT-5}, {PLAYER-1,11} hovimme jäsen, haluaa kovasti laajentaa diplomaattisia suhteitamme kansaansa. Hän haluaa, että lähetämme {CHARACTER-3,1} link(MISSION_PLAYER_PEACE,1) tehtävälle {PLAYER-1,5}.
+		<fi>{CHARACTER-SHORT-5}, {PLAYER-1,11} hovimme jäsen, haluaa kovasti laajentaa diplomaattisia suhteitamme kansaansa. Hän haluaa, että lähetämme {CHARACTER-3,1} link(MISSION_PLAYER_PEACE) tehtävälle {PLAYER-1,5}.
 
 Hyväksymmekö hänen suunnitelmansa tarjota {lowercase:link(DIPLOMACY_PEACE,2)}?</fi>
 	</Entry>
