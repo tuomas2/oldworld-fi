@@ -14,10 +14,12 @@ Suomenkielinen käännösmodi Mohawk Gamesin strategiapeliin [*Old World*](https
 ## Asennus
 
 1. Lataa tämä repo (*Code → Download ZIP*) tai pelkkä `Finnish`-kansio.
-2. Kopioi `Finnish`-kansio pelin käyttäjäkansion `Translations`-kansioon:
+2. Kopioi `Finnish`-kansio pelin käyttäjäkansion **`Translations`**-kansioon (luo kansio, jos sitä ei ole):
    * **Windows:** `Documents\My Games\OldWorld\Translations\Finnish`
    * **macOS:** `~/Library/Application Support/OldWorld/Translations/Finnish`
-3. Käynnistä peli, ota käännös käyttöön valikosta **Mods → Translations** ja valitse kieleksi **Suomi** asetuksista.
+
+   ⚠️ **Ei `Mods`-kansioon.** Peli tunnistaa käännösmodin kansion perusteella: `Mods`-kansiossa käännös näkyy kyllä modivalikossa, mutta kieli ei vaihdu eikä Suomi tule kielivalikkoon. Tarkista myös, ettei kansio jäänyt ZIPin purussa sisäkkäin: `ModInfo.xml`-tiedoston pitää olla suoraan `Translations\Finnish`-kansiossa (ei esim. `Translations\Finnish\Finnish`).
+3. Käynnistä peli ja ota käännös käyttöön valikosta **Mods → Translations**. Jos kieli ei vaihdu itsestään, valitse kieleksi **Suomi** asetuksista.
 
 Käännös toimii myös vanhoissa tallennuksissa.
 
